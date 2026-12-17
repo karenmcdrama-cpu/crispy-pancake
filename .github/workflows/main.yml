@@ -2,7 +2,8 @@ name: Sengi - Download, Encode & Upload to FileMirage
 
 on:
   workflow_dispatch:
-  
+  branches:
+      - Ffpup    
     inputs:
       target_kbps:
         description: "Target video bitrate in kb/s (auto CRF test per video)"
