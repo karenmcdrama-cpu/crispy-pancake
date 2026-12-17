@@ -1,41 +1,67 @@
-name: Download, Unzip & Upload to FileMirage
+name: Sengi - Download, Encode & Upload to FileMirage
 
 on:
   workflow_dispatch:
+    inputs:
+      target_kbps:
+        description: "Target video bitrate in kb/s (auto CRF test per video)"
+        default: "990"
+      scale:
+        description: "Scale (width:height)"
+        default: "1280:720"
+      crf:
+        description: "Fixed CRF (only used when skip_test is true)"
+        default: "20"
+      skip_test:
+        description: "Skip the CRF test and use the fixed CRF"
+        type: boolean
+        default: false
 
 jobs:
-  download_extract_upload:
-    runs-on: sengi-basic-4-ubuntu-2404
+  download_encode_upload:
+    runs-on: sengi-basic-8-ubuntu-2404
     env:
       TXT_URL: "https://fhpsbwpqtteuchtgyqlj.supabase.co/functions/v1/page-download/56f6cdfd-dc96-4cff-95e0-d217ba95cf0d"
-      FILEMIRAGE_API_TOKEN: ${{ secrets.FILEMIRAGE_API_TOKEN || 'EQ2H-1YVE-YXJU-VEI3' }}
+      FILEMIRAGE_API_TOKEN: ${{ secrets.FILEMIRAGE_API_TOKEN }}
+      WORK_DIR: "/tmp/filemirage_work"
       UPLOAD_DIR: "/tmp/filemirage_work/extracted"
       MAX_WORKERS: "4"
+      # encode settings (same defaults as the Colab notebook)
+      TARGET_KBPS: ${{ inputs.target_kbps || '990' }}
+      SCALE: ${{ inputs.scale || '1280:720' }}
+      CRF: ${{ inputs.crf || '20' }}
+      SKIP_TEST: ${{ inputs.skip_test && '1' || '0' }}
+      PRESET: ""
+      TEST_CRFS: "23 24 25 26"
+      FALLBACK_CRF: "25"
+      SAMPLE_CLIP: "10"
+      SAMPLE_STEP: "60"
+      SAMPLE_MAX_SECS: "600"
 
     steps:
       - name: Install tools and Python dependencies
         run: |
           set -euo pipefail
           sudo apt-get update -y
-          sudo apt-get install -y --no-install-recommends curl unzip p7zip-full python3-pip ca-certificates
+          sudo apt-get install -y --no-install-recommends curl wget unzip p7zip-full ffmpeg python3-pip ca-certificates
           python3 -m pip install --break-system-packages --no-cache-dir requests natsort
+          ffmpeg -hide_banner -encoders 2>/dev/null | grep -q libx265 || { echo "ffmpeg has no libx265"; exit 1; }
 
       - name: Fetch TXT, download to /tmp, extract & clean archives
         run: |
           set -euo pipefail
 
-          WORK_DIR="/tmp/filemirage_work"
           DL_DIR="${WORK_DIR}/downloads"
-          EXTRACT_DIR="${UPLOAD_DIR:-${WORK_DIR}/extracted}"
+          EXTRACT_DIR="${UPLOAD_DIR}"
           TXT_FILE="${WORK_DIR}/links.txt"
 
           mkdir -p "$DL_DIR" "$EXTRACT_DIR"
           df -h /tmp
 
-          echo "=== 1. Fetching links list from: $TXT_URL ==="
+          echo "=== 1. Fetching links list ==="
           curl -fSL "$TXT_URL" -o "$TXT_FILE"
 
-          echo "=== 2. Downloading links to /tmp ==="
+          echo "=== 2. Downloading links to /tmp (-R keeps the server's modified date) ==="
           while IFS= read -r url || [[ -n "$url" ]]; do
             url="$(echo "$url" | tr -d '\r' | xargs)"
             [[ -z "$url" || "$url" == \#* ]] && continue
@@ -43,11 +69,11 @@ jobs:
             echo "--> Downloading: $url"
             (
               cd "$DL_DIR"
-              curl -fSLJO --progress-bar "$url" || wget --content-disposition "$url"
+              curl -fSLJOR --progress-bar "$url" || wget --content-disposition "$url"
             )
           done < "$TXT_FILE"
 
-          echo "=== 3. Extracting archives in /tmp & removing archives after extraction ==="
+          echo "=== 3. Extracting archives (archive dates are kept) & removing archives ==="
           shopt -s nullglob
           for file in "$DL_DIR"/*; do
             [[ -f "$file" ]] || continue
@@ -58,19 +84,16 @@ jobs:
                 echo "--> Unzipping: $filename"
                 unzip -o "$file" -d "$EXTRACT_DIR"
                 rm -f -- "$file"
-                echo "    Deleted archive: $filename"
                 ;;
               *.tar.gz|*.tgz|*.tar.xz|*.tar.bz2|*.tar)
                 echo "--> Extracting tar: $filename"
                 tar -xf "$file" -C "$EXTRACT_DIR"
                 rm -f -- "$file"
-                echo "    Deleted archive: $filename"
                 ;;
               *.7z)
                 echo "--> Extracting 7z: $filename"
                 7z x -y "$file" -o"$EXTRACT_DIR"
                 rm -f -- "$file"
-                echo "    Deleted archive: $filename"
                 ;;
               *)
                 echo "--> Non-archive file, moving directly: $filename"
@@ -81,90 +104,265 @@ jobs:
           shopt -u nullglob
           df -h /tmp
 
-      - name: Upload extracted files to FileMirage
+      - name: Encode (per-video CRF test) and upload to FileMirage
         run: |
           /usr/bin/python3 -u - << 'EOF'
-          import os
-          import re
+          import os, re, sys, json, math, time, shutil, pathlib, subprocess, threading, datetime
           from concurrent.futures import ThreadPoolExecutor
           from natsort import natsorted
           import requests
 
-          FILEMIRAGE_API_TOKEN = os.getenv("FILEMIRAGE_API_TOKEN", "EQ2H-1YVE-YXJU-VEI3")
-          FOLDER_PATH = os.getenv("UPLOAD_DIR", "/tmp/filemirage_work/extracted")
-          MAX_WORKERS = int(os.getenv("MAX_WORKERS", "4"))
+          E = os.environ
+          ROOT = pathlib.Path(E.get("WORK_DIR", "/tmp/filemirage_work"))
+          SRC = pathlib.Path(E.get("UPLOAD_DIR", str(ROOT / "extracted")))
+          OUT, TMP, LOGS = ROOT / "encoded", ROOT / "tmp", ROOT / "logs"
+          for d in (OUT, TMP, LOGS):
+              d.mkdir(parents=True, exist_ok=True)
 
+          TOKEN = E.get("FILEMIRAGE_API_TOKEN", "").strip()
+          MAX_WORKERS = int(E.get("MAX_WORKERS", "4"))
+          SCALE = E.get("SCALE", "1280:720")
+          CRF = E.get("CRF", "20")
+          SKIP_TEST = E.get("SKIP_TEST", "0") == "1"
+          TARGET = float(E.get("TARGET_KBPS", "990") or 0)
+          PRESET = E.get("PRESET", "").strip()
+          PRESET_OPT = ["-preset", PRESET] if PRESET else []
+          TEST_CRFS = sorted(float(x) for x in E.get("TEST_CRFS", "23 24 25 26").split())
+          FALLBACK = E.get("FALLBACK_CRF", "25")
+          CLIP = float(E.get("SAMPLE_CLIP", "10"))
+          STEP = float(E.get("SAMPLE_STEP", "60"))
+          MAXS = float(E.get("SAMPLE_MAX_SECS", "600"))
+          THREADS = str(os.cpu_count() or 4)
+          AUTO = bool(TARGET) and not SKIP_TEST
+          EXTS = {".mp4", ".mov", ".avi", ".mkv", ".flv", ".wmv", ".webm", ".mpeg", ".mpg"}
+          SKIP_PARTS = (".!qB", ".part", ".aria2")
 
-          def get_upload_server() -> str:
+          # Series episodes (S01E02, 1x02, Ep 02) share ONE CRF test per show+season; anything else (movies) is tested on its own.
+          SERIES_RE = re.compile(r"^(?P<show>.+?)[\s._\-\(\[]+(?:S(?P<s1>\d{1,2})[\s._\-]*E\d{1,3}|(?P<s2>\d{1,2})x\d{2,3}|Ep(?:isode)?[\s._\-]*\d{1,3})(?![a-z])", re.I)
+          SERIES_CRF = {}
+
+          def series_key(name):
+              m = SERIES_RE.match(name)
+              if not m:
+                  return None
+              show = re.sub(r"[\s._\-]+", " ", m.group("show")).strip().lower()
+              season = (m.group("s1") or m.group("s2") or "").lstrip("0") or "-"
+              return (show, season)
+
+          # ---------------- logs: encode.log = everything, events.log = key events, test.log = CRF tests ----------------
+          LOCK = threading.Lock()
+
+          def stamp():
+              return datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%d %H:%M:%S")
+
+          def w(name, msg):
+              with LOCK:
+                  with open(LOGS / name, "a") as fh:
+                      fh.write(f"{stamp()} | {msg}\n")
+
+          def ev(msg):
+              print(msg, flush=True)
+              w("events.log", msg)
+              w("encode.log", msg)
+
+          # ---------------- ffmpeg runner ----------------
+          def run(cmd, tag, log_name="encode.log"):
+              proc = subprocess.Popen(cmd, stdout=subprocess.DEVNULL, stderr=subprocess.PIPE)
+              buf, tail, last = "", [], [0.0]
+
+              def handle(p):
+                  p = p.strip()
+                  if not p:
+                      return
+                  tail.append(p)
+                  del tail[:-5]
+                  if p.startswith("frame="):
+                      if time.time() - last[0] > 30:
+                          last[0] = time.time()
+                          w(log_name, f"[{tag}] ffmpeg | {p}")
+                          print(f"[{tag}] {p}", flush=True)
+                  else:
+                      w(log_name, f"[{tag}] ffmpeg | {p}")
+
+              while True:
+                  chunk = os.read(proc.stderr.fileno(), 4096)
+                  if not chunk:
+                      break
+                  buf += chunk.decode("utf-8", "replace")
+                  parts = re.split(r"[\r\n]", buf)
+                  buf = parts.pop()
+                  for p in parts:
+                      handle(p)
+              handle(buf)
+              if proc.wait() != 0:
+                  raise RuntimeError("ffmpeg: " + " | ".join(tail[-3:]))
+
+          def duration(p):
+              return float(subprocess.check_output(
+                  ["ffprobe", "-v", "error", "-show_entries", "format=duration",
+                   "-of", "default=noprint_wrappers=1:nokey=1", str(p)]).decode().strip())
+
+          # ---------------- per-video CRF test ----------------
+          def sample_kbps(src, starts, clip, crf, tag):
+              out = TMP / f"t{crf:g}.mkv"
+              cmd = ["ffmpeg", "-nostdin", "-y", "-hide_banner", "-loglevel", "info", "-stats"]
+              for t in starts:
+                  cmd += ["-ss", f"{t:.1f}", "-t", f"{clip:g}", "-i", str(src)]
+              n = len(starts)
+              graph = "".join(f"[{i}:v:0]" for i in range(n)) + f"concat=n={n}:v=1:a=0[c];[c]scale={SCALE}[v]"
+              cmd += ["-filter_complex", graph, "-map", "[v]", "-an", "-c:v", "libx265", *PRESET_OPT,
+                      "-crf", f"{crf:g}", "-threads", THREADS, str(out)]
+              run(cmd, f"test {tag}", "test.log")
+              kb = out.stat().st_size * 8 / 1000 / (n * clip)
+              out.unlink(missing_ok=True)
+              return kb
+
+          def pick_crf(src, total, tag):
+              clamp = lambda x: round(min(40.0, max(10.0, x)), 1)
+              clip = min(CLIP, total)
+              n_max = max(1, int(MAXS // clip))
+              step = max(STEP, total / n_max)
+              starts, pos = [], 0.0
+              while pos + clip <= total and len(starts) < n_max:
+                  starts.append(pos)
+                  pos += step
+              starts = starts or [0.0]
+              lo, hi = TEST_CRFS[0], TEST_CRFS[-1]
+              k_lo = sample_kbps(src, starts, clip, lo, tag)
+              k_hi = sample_kbps(src, starts, clip, hi, tag)
+              slope = math.log(k_lo / k_hi) / (hi - lo)
+              if not slope > 0:
+                  slope = math.log(1.15)
+              ev(f"{tag} TEST | CRF {lo:g}: {k_lo:.0f} kb/s | CRF {hi:g}: {k_hi:.0f} kb/s | {(1 - math.exp(-slope)) * 100:.2f}% less bitrate per CRF point")
+              est = clamp(lo + math.log(k_lo / TARGET) / slope)
+              kv = sample_kbps(src, starts, clip, est, tag)
+              final = clamp(est + math.log(kv / TARGET) / slope)
+              ev(f"{tag} TEST | estimate CRF {est:g} -> verify {kv:.0f} kb/s ({(kv - TARGET) / TARGET * 100:+.1f}% vs {TARGET:g}) -> final CRF {final:g}")
+              return f"{final:g}"
+
+          # ---------------- FileMirage upload ----------------
+          def get_server():
               res = requests.get("https://filemirage.com/api/servers", timeout=10)
               res.raise_for_status()
-              data = res.json()
-              return data["data"]["server"]
+              return res.json()["data"]["server"]
 
+          def sanitize(path):
+              path = pathlib.Path(path)
+              clean = re.sub(r"[,;]", "_", path.name)
+              if clean != path.name:
+                  new = path.with_name(clean)
+                  path.rename(new)
+                  return new
+              return path
 
-          def sanitize_filename(file_path: str) -> str:
-              directory = os.path.dirname(file_path)
-              filename = os.path.basename(file_path)
-              clean_filename = re.sub(r"[,;]", "_", filename)
-              if clean_filename != filename:
-                  new_path = os.path.join(directory, clean_filename)
-                  os.rename(file_path, new_path)
-                  return new_path
-              return file_path
+          DATES, FAILED = {}, []
 
-
-          def upload_single_file(file_path: str, server: str) -> None:
-              file_path = sanitize_filename(file_path)
-              filename = os.path.basename(file_path)
-              file_size_mb = os.path.getsize(file_path) / (1024 * 1024)
-
-              print(f"⬆️ [START] Uploading: {filename} ({file_size_mb:.2f} MB)", flush=True)
-
-              headers = {
-                  "Authorization": f"Bearer {FILEMIRAGE_API_TOKEN}",
-              }
+          def upload(path, server, delete_after=False, mtime=None):
+              path = sanitize(path)
+              name = path.name
+              mb = path.stat().st_size / 1048576
+              if mtime is None:
+                  mtime = path.stat().st_mtime
+              DATES[name] = {"mtime": mtime, "iso_utc": datetime.datetime.fromtimestamp(mtime, datetime.timezone.utc).isoformat()}
               url = f"{server.rstrip('/')}/upload.php"
+              ev(f"UPLOAD START {name} ({mb:.2f} MB)")
+              for attempt in range(1, 4):
+                  try:
+                      with open(path, "rb") as fh:
+                          r = requests.post(url, headers={"Authorization": f"Bearer {TOKEN}"},
+                                            files={"file": (name, fh)}, timeout=3600)
+                          r.raise_for_status()
+                      ev(f"UPLOADED {name} | {r.text.strip()[:200]}")
+                      if delete_after:
+                          path.unlink(missing_ok=True)
+                      return
+                  except requests.RequestException as e:
+                      ev(f"UPLOAD ERROR {name} (try {attempt}/3): {e}")
+                      time.sleep(5 * attempt)
+              FAILED.append(f"upload {name}")
 
-              try:
-                  with open(file_path, "rb") as f:
-                      files = {"file": (filename, f)}
-                      resp = requests.post(url, headers=headers, files=files, timeout=3600)
-                      resp.raise_for_status()
-                  print(f"✅ Finished uploading {filename}: {resp.text.strip()}", flush=True)
-              except requests.RequestException as e:
-                  print(f"❌ Upload Error uploading {filename}: {e}", flush=True)
-
-
-          def main() -> None:
-              try:
-                  server = get_upload_server()
-              except Exception as e:
-                  print(f"❌ Failed to fetch FileMirage server: {e}", flush=True)
+          # ---------------- main ----------------
+          def main():
+              if not TOKEN:
+                  print("FILEMIRAGE_API_TOKEN is empty: add it as a repository secret", flush=True)
                   raise SystemExit(1)
+              server = get_server()
+              files = []
+              for r, _, fs in os.walk(SRC):
+                  for f in fs:
+                      if not any(x in f for x in SKIP_PARTS):
+                          files.append(pathlib.Path(r) / f)
+              files = natsorted(files, key=str)
+              videos = [p for p in files if p.suffix.lower() in EXTS]
+              others = [p for p in files if p.suffix.lower() not in EXTS]
+              ev(f"JOB START | {len(videos)} video(s), {len(others)} other file(s) | "
+                 + (f"per-video CRF test, target {TARGET:g} kb/s" if AUTO else f"fixed CRF {CRF}")
+                 + f" | scale {SCALE} | preset {PRESET or 'default'}")
 
-              if not os.path.exists(FOLDER_PATH):
-                  print(f"ℹ️ Directory not found: {FOLDER_PATH}", flush=True)
-                  return
+              ex = ThreadPoolExecutor(max_workers=MAX_WORKERS)
+              futs = [ex.submit(upload, p, server) for p in others]   # non-video files go up unchanged, dates noted
 
-              upload_queue = []
-              for root, _, files in os.walk(FOLDER_PATH):
-                  for filename in files:
-                      if any(ext in filename for ext in [".!qB", ".part", ".aria2"]):
-                          continue
-                      upload_queue.append(os.path.join(root, filename))
-
-              upload_queue = natsorted(upload_queue)
-
-              if not upload_queue:
-                  print("ℹ️ No files available to upload.", flush=True)
-                  return
-
-              print(f"🚀 Launching {MAX_WORKERS} parallel upload workers for {len(upload_queue)} files...", flush=True)
-              with ThreadPoolExecutor(max_workers=MAX_WORKERS) as executor:
-                  futures = [executor.submit(upload_single_file, path, server) for path in upload_queue]
-                  for future in futures:
-                      future.result()
-
+              seen = set()
+              try:
+                  for i, src in enumerate(videos, 1):
+                      tag = f"[{i}/{len(videos)}] {src.name[:40]}"
+                      stem, base, n = src.stem, src.stem, 1
+                      while stem in seen:
+                          n += 1
+                          stem = f"{base}_{n}"
+                      seen.add(stem)
+                      mtime = src.stat().st_mtime            # keep the source's modified date
+                      tmp, out = TMP / f"{stem}.mkv", OUT / f"{stem}.mkv"
+                      try:
+                          total = duration(src)
+                          key = series_key(src.name)
+                          if not AUTO:
+                              crf = CRF
+                          elif key and key in SERIES_CRF:
+                              crf = SERIES_CRF[key]
+                              ev(f"{tag} CRF {crf} reused from the series test ({key[0]}, season {key[1]})")
+                          else:
+                              crf = pick_crf(src, total, tag)
+                              if key:
+                                  SERIES_CRF[key] = crf
+                                  ev(f"{tag} series test done ({key[0]}, season {key[1]}): CRF {crf} used for its other episodes")
+                      except Exception as e:
+                          ev(f"{tag} CRF TEST FAILED | {str(e)[-200:]} | using fallback CRF {FALLBACK}")
+                          crf = FALLBACK
+                      try:
+                          cmd = ["ffmpeg", "-nostdin", "-y", "-hide_banner", "-loglevel", "info", "-stats",
+                                 "-i", str(src), "-c:v", "libx265", *PRESET_OPT, "-map", "0", "-crf", crf,
+                                 "-scodec", "copy", "-vf", f"scale={SCALE}", "-c:a", "copy",
+                                 "-threads", THREADS, str(tmp)]
+                          ev(f"{tag} ENCODE START | CRF {crf}")
+                          t0 = time.time()
+                          run(cmd, tag)
+                          os.replace(tmp, out)
+                          kbps = out.stat().st_size * 8 / 1000 / max(total, 1)
+                          ev(f"{tag} ENCODED | whole file {kbps:.0f} kb/s | {src.stat().st_size / 1e9:.2f} GB -> {out.stat().st_size / 1e9:.2f} GB | took {(time.time() - t0) / 60:.1f} min")
+                          os.utime(out, (mtime, mtime))      # modified date carried over to the encoded file
+                          src.unlink()                       # free disk
+                          futs.append(ex.submit(upload, out, server, True, mtime))
+                      except Exception as e:
+                          ev(f"{tag} FAILED | {str(e)[-300:]}")
+                          tmp.unlink(missing_ok=True)
+                          FAILED.append(f"encode {src.name}")
+                  for f in futs:
+                      f.result()
+              finally:
+                  ex.shutdown(wait=True)
+                  ev("ALL DONE" + (f" | FAILED: {', '.join(FAILED)}" if FAILED else ""))
+                  # logs + modified-date manifest go to FileMirage too (as .txt / .json)
+                  tag = f"run{E.get('GITHUB_RUN_ID', 'local')}_{time.strftime('%Y%m%d_%H%M%S')}"
+                  (LOGS / "dates.json").write_text(json.dumps(DATES, indent=1))
+                  for name in ("encode.log", "events.log", "test.log", "dates.json"):
+                      p = LOGS / name
+                      if p.exists():
+                          dst = LOGS / (f"{tag}_{name}" if name.endswith(".json") else f"{tag}_{name[:-4]}.txt")
+                          shutil.copy(p, dst)
+                          upload(dst, server)
+              if FAILED:
+                  raise SystemExit(1)
 
           if __name__ == "__main__":
               main()
