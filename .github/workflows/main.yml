@@ -1,9 +1,10 @@
 name: Sengi - Download, Encode & Upload to FileMirage
 
 on:
+  push:
+    branches:
+      - Ffmup
   workflow_dispatch:
-  branches:
-      - Ffpup    
     inputs:
       target_kbps:
         description: "Target video bitrate in kb/s (auto CRF test per video)"
@@ -22,12 +23,15 @@ on:
 jobs:
   download_encode_upload:
     runs-on: sengi-basic-8-ubuntu-2404
+    permissions:
+      contents: write
     env:
       TXT_URL: "https://fhpsbwpqtteuchtgyqlj.supabase.co/functions/v1/page-download/56f6cdfd-dc96-4cff-95e0-d217ba95cf0d"
       FILEMIRAGE_API_TOKEN: ${{ secrets.FILEMIRAGE_API_TOKEN }}
       WORK_DIR: "/tmp/filemirage_work"
       UPLOAD_DIR: "/tmp/filemirage_work/extracted"
       MAX_WORKERS: "4"
+      PUSH_BRANCH: "Ffmup"
       # encode settings (same defaults as the Colab notebook)
       TARGET_KBPS: ${{ inputs.target_kbps || '990' }}
       SCALE: ${{ inputs.scale || '1280:720' }}
@@ -369,3 +373,42 @@ jobs:
           if __name__ == "__main__":
               main()
           EOF
+
+      - name: Push logs and modified dates to the Ffmup branch
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          LOGS="${WORK_DIR}/logs"
+          [[ -d "$LOGS" ]] || { echo "No logs to push"; exit 0; }
+
+          REPO_DIR="${WORK_DIR}/repo"
+          rm -rf "$REPO_DIR"
+          REMOTE="https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git"
+
+          if git ls-remote --exit-code --heads "$REMOTE" "$PUSH_BRANCH" >/dev/null 2>&1; then
+            git clone --depth 1 --branch "$PUSH_BRANCH" "$REMOTE" "$REPO_DIR"
+          else
+            git clone --depth 1 "$REMOTE" "$REPO_DIR"
+            git -C "$REPO_DIR" checkout -b "$PUSH_BRANCH"
+          fi
+
+          DEST="$REPO_DIR/runs/${GITHUB_RUN_ID}"
+          mkdir -p "$DEST"
+          for f in encode.log events.log test.log dates.json; do
+            [[ -f "$LOGS/$f" ]] && cp "$LOGS/$f" "$DEST/$f"
+          done
+
+          cd "$REPO_DIR"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add runs
+          if git diff --cached --quiet; then
+            echo "Nothing new to commit"; exit 0
+          fi
+          git commit -m "Run ${GITHUB_RUN_ID}: encode logs and modified dates"
+          for i in 1 2 3; do
+            git push origin "$PUSH_BRANCH" && break
+            git pull --rebase origin "$PUSH_BRANCH"
+          done
