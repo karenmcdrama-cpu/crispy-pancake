@@ -1,11 +1,17 @@
-name: Sengi - Download, Encode & Upload to FileMirage
+name: Sengi - Download, Encode & Upload to Oracle
 
 on:
   push:
     branches:
-      - Ffmup
+      - onsn
   workflow_dispatch:
     inputs:
+      runner:
+        description: "Runner label (blacksmith-8vcpu-ubuntu-2404, blacksmith-4vcpu-ubuntu-2404, ubuntu-24.04, sengi-basic-4-ubuntu-2404)"
+        default: "sengi-basic-4-ubuntu-2404"
+      threads:
+        description: "Encoder threads (empty = half the CPUs, min 2)"
+        default: ""
       target_kbps:
         description: "Target video bitrate in kb/s (auto CRF test per video)"
         default: "990"
@@ -22,17 +28,25 @@ on:
 
 jobs:
   download_encode_upload:
-    runs-on: sengi-basic-4-ubuntu-2404
+    runs-on: ${{ inputs.runner || 'blacksmith-8vcpu-ubuntu-2404' }}
     permissions:
       contents: write
     env:
       TXT_URL: "https://fhpsbwpqtteuchtgyqlj.supabase.co/functions/v1/page-download/56f6cdfd-dc96-4cff-95e0-d217ba95cf0d"
-      FILEMIRAGE_API_TOKEN: ${{ secrets.FILEMIRAGE_API_TOKEN }}
+      # Oracle Object Storage: either OCI_PAR_URL, or the 5 S3-compatible values below
+      OCI_PAR_URL: ${{ secrets.OCI_PAR_URL }}
+      OCI_NAMESPACE: ${{ secrets.OCI_NAMESPACE }}
+      OCI_REGION: ${{ secrets.OCI_REGION }}
+      OCI_BUCKET: ${{ secrets.OCI_BUCKET }}
+      OCI_ACCESS_KEY: ${{ secrets.OCI_ACCESS_KEY }}
+      OCI_SECRET_KEY: ${{ secrets.OCI_SECRET_KEY }}
+      OCI_PREFIX: ${{ vars.OCI_PREFIX }}
       WORK_DIR: "/tmp/filemirage_work"
       UPLOAD_DIR: "/tmp/filemirage_work/extracted"
       MAX_WORKERS: "4"
       PUSH_BRANCH: "Ffmup"
       # encode settings (same defaults as the Colab notebook)
+      ENC_THREADS: ${{ inputs.threads }}
       TARGET_KBPS: ${{ inputs.target_kbps || '990' }}
       SCALE: ${{ inputs.scale || '1280:720' }}
       CRF: ${{ inputs.crf || '20' }}
@@ -45,12 +59,18 @@ jobs:
       SAMPLE_MAX_SECS: "600"
 
     steps:
+      - name: Free disk space (GitHub-hosted runners only)
+        if: runner.environment == 'github-hosted'
+        run: |
+          sudo rm -rf /usr/share/dotnet /usr/local/lib/android /opt/ghc /opt/hostedtoolcache/CodeQL /usr/local/share/boost || true
+          df -h /
+
       - name: Install tools and Python dependencies
         run: |
           set -euo pipefail
           sudo apt-get update -y
           sudo apt-get install -y --no-install-recommends curl wget unzip p7zip-full ffmpeg python3-pip ca-certificates
-          python3 -m pip install --break-system-packages --no-cache-dir requests natsort
+          python3 -m pip install --break-system-packages --no-cache-dir requests natsort boto3
           ffmpeg -hide_banner -encoders 2>/dev/null | grep -q libx265 || { echo "ffmpeg has no libx265"; exit 1; }
 
       - name: Fetch TXT, download to /tmp, extract & clean archives
@@ -110,10 +130,10 @@ jobs:
           shopt -u nullglob
           df -h /tmp
 
-      - name: Encode (per-video CRF test) and upload to FileMirage
+      - name: Encode (per-video CRF test) and upload to Oracle
         run: |
           /usr/bin/python3 -u - << 'EOF'
-          import os, re, sys, json, math, time, shutil, pathlib, subprocess, threading, datetime
+          import os, re, sys, json, math, time, shutil, pathlib, subprocess, threading, datetime, urllib.parse
           from concurrent.futures import ThreadPoolExecutor
           from natsort import natsorted
           import requests
@@ -125,7 +145,11 @@ jobs:
           for d in (OUT, TMP, LOGS):
               d.mkdir(parents=True, exist_ok=True)
 
-          TOKEN = E.get("FILEMIRAGE_API_TOKEN", "").strip()
+          PAR_URL = E.get("OCI_PAR_URL", "").strip()
+          NAMESPACE, REGION, BUCKET = (E.get(k, "").strip() for k in ("OCI_NAMESPACE", "OCI_REGION", "OCI_BUCKET"))
+          ACCESS, SECRET = E.get("OCI_ACCESS_KEY", "").strip(), E.get("OCI_SECRET_KEY", "").strip()
+          PREFIX = E.get("OCI_PREFIX", "").strip().strip("/")
+          PREFIX = PREFIX + "/" if PREFIX else ""
           MAX_WORKERS = int(E.get("MAX_WORKERS", "4"))
           SCALE = E.get("SCALE", "1280:720")
           CRF = E.get("CRF", "20")
@@ -138,7 +162,8 @@ jobs:
           CLIP = float(E.get("SAMPLE_CLIP", "10"))
           STEP = float(E.get("SAMPLE_STEP", "60"))
           MAXS = float(E.get("SAMPLE_MAX_SECS", "600"))
-          THREADS = str(os.cpu_count() or 4)
+          THREADS = str(int(E.get("ENC_THREADS") or max(2, (os.cpu_count() or 4) // 2)))
+          X265P = f"pools={THREADS}:frame-threads={min(2, int(THREADS))}"   # caps x265 worker pool + frames in flight (memory)
           AUTO = bool(TARGET) and not SKIP_TEST
           EXTS = {".mp4", ".mov", ".avi", ".mkv", ".flv", ".wmv", ".webm", ".mpeg", ".mpg"}
           SKIP_PARTS = (".!qB", ".part", ".aria2")
@@ -174,20 +199,30 @@ jobs:
           # ---------------- ffmpeg runner ----------------
           def run(cmd, tag, log_name="encode.log"):
               proc = subprocess.Popen(cmd, stdout=subprocess.DEVNULL, stderr=subprocess.PIPE)
-              buf, tail, last = "", [], [0.0]
+              buf, tail, last, lastprog = "", [], [0.0], [""]
+
+              def rss():
+                  try:
+                      for line in open(f"/proc/{proc.pid}/status"):
+                          if line.startswith("VmRSS:"):
+                              return f"rss={int(line.split()[1]) // 1024}MB"
+                  except Exception:
+                      pass
+                  return ""
 
               def handle(p):
                   p = p.strip()
                   if not p:
                       return
-                  tail.append(p)
-                  del tail[:-12]
                   if p.startswith("frame="):
+                      lastprog[0] = p
                       if time.time() - last[0] > 30:
                           last[0] = time.time()
-                          w(log_name, f"[{tag}] ffmpeg | {p}")
-                          print(f"[{tag}] {p}", flush=True)
+                          w(log_name, f"[{tag}] ffmpeg | {p} {rss()}")
+                          print(f"[{tag}] {p} {rss()}", flush=True)
                   else:
+                      tail.append(p)
+                      del tail[:-8]
                       w(log_name, f"[{tag}] ffmpeg | {p}")
 
               while True:
@@ -202,8 +237,12 @@ jobs:
               handle(buf)
               rc = proc.wait()
               if rc != 0:
-                  hint = " (killed by the system, usually out of memory)" if rc in (-9, 137) else ""
-                  raise RuntimeError(f"ffmpeg exit {rc}{hint}: " + " | ".join(tail))
+                  names = {-9: "SIGKILL: killed from outside, usually out of memory", 137: "SIGKILL: killed from outside, usually out of memory",
+                           -11: "SIGSEGV: ffmpeg/x265 crashed", 139: "SIGSEGV: ffmpeg/x265 crashed",
+                           -15: "SIGTERM: asked to stop", 143: "SIGTERM: asked to stop"}
+                  hint = f" ({names[rc]})" if rc in names else ""
+                  ev(f"{tag} FFMPEG EXIT CODE {rc}{hint}")
+                  raise RuntimeError(f"exit {rc}{hint} | " + " | ".join(tail) + " | last progress: " + lastprog[0])
 
           def duration(p):
               return float(subprocess.check_output(
@@ -219,7 +258,7 @@ jobs:
               n = len(starts)
               graph = "".join(f"[{i}:v:0]" for i in range(n)) + f"concat=n={n}:v=1:a=0[c];[c]scale={SCALE}[v]"
               cmd += ["-filter_complex", graph, "-map", "[v]", "-an", "-c:v", "libx265", *PRESET_OPT,
-                      "-crf", f"{crf:g}", "-threads", THREADS, str(out)]
+                      "-crf", f"{crf:g}", "-threads", THREADS, "-x265-params", X265P, str(out)]
               run(cmd, f"test {tag}", "test.log")
               kb = out.stat().st_size * 8 / 1000 / (n * clip)
               out.unlink(missing_ok=True)
@@ -250,6 +289,7 @@ jobs:
 
           def snapshot(tag):
               for c in (["free", "-m"], ["df", "-h", "/tmp"],
+                        ["bash", "-c", "for f in memory.max memory.peak memory.current memory.events; do echo \"$f: $(cat /sys/fs/cgroup/$f 2>/dev/null)\"; done; cat /sys/fs/cgroup/memory/memory.limit_in_bytes /sys/fs/cgroup/memory/memory.max_usage_in_bytes 2>/dev/null"],
                         ["bash", "-c", "sudo -n dmesg 2>/dev/null | grep -iE 'out of memory|killed process' | tail -3"]):
                   try:
                       out = subprocess.run(c, capture_output=True, text=True, timeout=20).stdout.strip()
@@ -258,11 +298,19 @@ jobs:
                   except Exception:
                       pass
 
-          # ---------------- FileMirage upload ----------------
-          def get_server():
-              res = requests.get("https://filemirage.com/api/servers", timeout=10)
-              res.raise_for_status()
-              return res.json()["data"]["server"]
+          # ---------------- Oracle Object Storage upload ----------------
+          def make_client():
+              if PAR_URL:
+                  return None                      # pre-authenticated request: plain HTTP PUT
+              import boto3
+              from botocore.config import Config
+              kw = dict(signature_version="s3v4", s3={"addressing_style": "path"}, retries={"max_attempts": 5, "mode": "standard"})
+              try:
+                  cfg = Config(request_checksum_calculation="when_required", response_checksum_validation="when_required", **kw)
+              except TypeError:
+                  cfg = Config(**kw)
+              return boto3.client("s3", region_name=REGION, aws_access_key_id=ACCESS, aws_secret_access_key=SECRET, config=cfg,
+                                  endpoint_url=f"https://{NAMESPACE}.compat.objectstorage.{REGION}.oraclecloud.com")
 
           def sanitize(path):
               path = pathlib.Path(path)
@@ -275,36 +323,40 @@ jobs:
 
           DATES, FAILED = {}, []
 
-          def upload(path, server, delete_after=False, mtime=None):
+          def upload(path, client, delete_after=False, mtime=None, folder=""):
               path = sanitize(path)
               name = path.name
               mb = path.stat().st_size / 1048576
               if mtime is None:
                   mtime = path.stat().st_mtime
-              DATES[name] = {"mtime": mtime, "iso_utc": datetime.datetime.fromtimestamp(mtime, datetime.timezone.utc).isoformat()}
-              url = f"{server.rstrip('/')}/upload.php"
-              ev(f"UPLOAD START {name} ({mb:.2f} MB)")
+              iso = datetime.datetime.fromtimestamp(mtime, datetime.timezone.utc).isoformat()
+              DATES[name] = {"mtime": mtime, "iso_utc": iso}
+              key = f"{PREFIX}{folder}{name}"
+              ev(f"UPLOAD START {key} ({mb:.2f} MB)")
               for attempt in range(1, 4):
                   try:
-                      with open(path, "rb") as fh:
-                          r = requests.post(url, headers={"Authorization": f"Bearer {TOKEN}"},
-                                            files={"file": (name, fh)}, timeout=3600)
-                          r.raise_for_status()
-                      ev(f"UPLOADED {name} | {r.text.strip()[:200]}")
+                      if client is None:
+                          with open(path, "rb") as fh:
+                              r = requests.put(PAR_URL.rstrip("/") + "/" + urllib.parse.quote(key), data=fh, timeout=3600,
+                                               headers={"opc-meta-mtime": str(int(mtime)), "opc-meta-mtime-iso": iso})
+                              r.raise_for_status()
+                      else:
+                          client.upload_file(str(path), BUCKET, key, ExtraArgs={"Metadata": {"mtime": str(int(mtime)), "mtime-iso": iso}})
+                      ev(f"UPLOADED {key} ({mb:.2f} MB)")
                       if delete_after:
                           path.unlink(missing_ok=True)
                       return
-                  except requests.RequestException as e:
-                      ev(f"UPLOAD ERROR {name} (try {attempt}/3): {e}")
+                  except Exception as e:
+                      ev(f"UPLOAD ERROR {key} (try {attempt}/3): {str(e)[:300]}")
                       time.sleep(5 * attempt)
               FAILED.append(f"upload {name}")
 
           # ---------------- main ----------------
           def main():
-              if not TOKEN:
-                  print("FILEMIRAGE_API_TOKEN is empty: add it as a repository secret", flush=True)
+              if not (PAR_URL or (NAMESPACE and REGION and BUCKET and ACCESS and SECRET)):
+                  print("Oracle upload is not configured: add OCI_PAR_URL, or OCI_NAMESPACE + OCI_REGION + OCI_BUCKET + OCI_ACCESS_KEY + OCI_SECRET_KEY, as repository secrets", flush=True)
                   raise SystemExit(1)
-              server = get_server()
+              client = make_client()
               files = []
               for r, _, fs in os.walk(SRC):
                   for f in fs:
@@ -313,12 +365,12 @@ jobs:
               files = natsorted(files, key=str)
               videos = [p for p in files if p.suffix.lower() in EXTS]
               others = [p for p in files if p.suffix.lower() not in EXTS]
-              ev(f"JOB START | {len(videos)} video(s), {len(others)} other file(s) | "
+              ev(f"JOB START | threads {THREADS} (x265 {X265P}) | {len(videos)} video(s), {len(others)} other file(s) | "
                  + (f"per-video CRF test, target {TARGET:g} kb/s" if AUTO else f"fixed CRF {CRF}")
                  + f" | scale {SCALE} | preset {PRESET or 'default'}")
 
               ex = ThreadPoolExecutor(max_workers=MAX_WORKERS)
-              futs = [ex.submit(upload, p, server) for p in others]   # non-video files go up unchanged, dates noted
+              futs = [ex.submit(upload, p, client) for p in others]   # non-video files go up unchanged, dates noted
 
               seen = set()
               try:
@@ -351,7 +403,7 @@ jobs:
                           cmd = ["ffmpeg", "-nostdin", "-y", "-hide_banner", "-loglevel", "info", "-stats",
                                  "-i", str(src), "-c:v", "libx265", *PRESET_OPT, "-map", "0", "-crf", crf,
                                  "-scodec", "copy", "-vf", f"scale={SCALE}", "-c:a", "copy",
-                                 "-threads", THREADS, str(tmp)]
+                                 "-threads", THREADS, "-x265-params", X265P, str(tmp)]
                           ev(f"{tag} ENCODE START | CRF {crf}")
                           t0 = time.time()
                           run(cmd, tag)
@@ -360,9 +412,9 @@ jobs:
                           ev(f"{tag} ENCODED | whole file {kbps:.0f} kb/s | {src.stat().st_size / 1e9:.2f} GB -> {out.stat().st_size / 1e9:.2f} GB | took {(time.time() - t0) / 60:.1f} min")
                           os.utime(out, (mtime, mtime))      # modified date carried over to the encoded file
                           src.unlink()                       # free disk
-                          futs.append(ex.submit(upload, out, server, True, mtime))
+                          futs.append(ex.submit(upload, out, client, True, mtime))
                       except Exception as e:
-                          ev(f"{tag} FAILED | {str(e)[-900:]}")
+                          ev(f"{tag} FAILED | {str(e)[:900]}")
                           snapshot(tag)
                           tmp.unlink(missing_ok=True)
                           FAILED.append(f"encode {src.name}")
@@ -371,7 +423,7 @@ jobs:
               finally:
                   ex.shutdown(wait=True)
                   ev("ALL DONE" + (f" | FAILED: {', '.join(FAILED)}" if FAILED else ""))
-                  # logs + modified-date manifest go to FileMirage too (as .txt / .json)
+                  # logs + modified-date manifest go to Oracle too (as .txt / .json)
                   tag = f"run{E.get('GITHUB_RUN_ID', 'local')}_{time.strftime('%Y%m%d_%H%M%S')}"
                   (LOGS / "dates.json").write_text(json.dumps(DATES, indent=1))
                   for name in ("encode.log", "events.log", "test.log", "dates.json"):
@@ -379,7 +431,7 @@ jobs:
                       if p.exists():
                           dst = LOGS / (f"{tag}_{name}" if name.endswith(".json") else f"{tag}_{name[:-4]}.txt")
                           shutil.copy(p, dst)
-                          upload(dst, server)
+                          upload(dst, client, folder="logs/")
               if FAILED:
                   raise SystemExit(1)
 
