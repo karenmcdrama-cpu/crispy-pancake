@@ -1,0 +1,16 @@
+2026-12-18 19:36:15 | JOB START | threads 3 (x265 pools=3:frame-threads=2) | 1 video(s), 0 other file(s) | per-video CRF test, target 990 kb/s | scale 1280:720 | preset default
+2026-12-18 19:45:55 | [1/1] Spinned.2026.1080p.ANGL.WEB-DL.AAC.2.0.H TEST | CRF 23: 1485 kb/s | CRF 26: 977 kb/s | 13.03% less bitrate per CRF point
+2026-12-18 19:50:37 | [1/1] Spinned.2026.1080p.ANGL.WEB-DL.AAC.2.0.H TEST | estimate CRF 25.9 -> verify 995 kb/s (+0.5% vs 990) -> final CRF 25.9
+2026-12-18 19:50:37 | [1/1] Spinned.2026.1080p.ANGL.WEB-DL.AAC.2.0.H ENCODE START | CRF 25.9
+2026-12-18 20:30:59 | [1/1] Spinned.2026.1080p.ANGL.WEB-DL.AAC.2.0.H ENCODED | whole file 1056 kb/s | 2.75 GB -> 0.76 GB | took 40.4 min
+2026-12-18 20:30:59 | UPLOAD START Spinned.2026.1080p.ANGL.WEB-DL.AAC.2.0.H264-ARCHIVED.mkv (726.13 MB)
+2026-12-18 20:31:33 | UPLOADED Spinned.2026.1080p.ANGL.WEB-DL.AAC.2.0.H264-ARCHIVED.mkv | {"success":true,"message":"","data":{"url":"https:\/\/filemirage.com\/file\/surmxq3e"}}
+2026-12-18 20:31:33 | ALL DONE
+2026-12-18 20:31:33 | UPLOAD START run50372550492_20261218_203133_encode.txt (0.02 MB)
+2026-12-18 20:31:34 | UPLOADED run50372550492_20261218_203133_encode.txt | {"success":true,"message":"","data":{"url":"https:\/\/filemirage.com\/file\/6riuryjq"}}
+2026-12-18 20:31:34 | UPLOAD START run50372550492_20261218_203133_events.txt (0.00 MB)
+2026-12-18 20:31:36 | UPLOADED run50372550492_20261218_203133_events.txt | {"success":true,"message":"","data":{"url":"https:\/\/filemirage.com\/file\/67alicpr"}}
+2026-12-18 20:31:36 | UPLOAD START run50372550492_20261218_203133_test.txt (0.51 MB)
+2026-12-18 20:31:37 | UPLOADED run50372550492_20261218_203133_test.txt | {"success":true,"message":"","data":{"url":"https:\/\/filemirage.com\/file\/ezjtd8cv"}}
+2026-12-18 20:31:37 | UPLOAD START run50372550492_20261218_203133_dates.json (0.00 MB)
+2026-12-18 20:31:38 | UPLOADED run50372550492_20261218_203133_dates.json | {"success":true,"message":"","data":{"url":"https:\/\/filemirage.com\/file\/ghzdyffz"}}

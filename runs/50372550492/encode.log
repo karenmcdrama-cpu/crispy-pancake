@@ -1,0 +1,173 @@
+2026-12-18 19:36:15 | JOB START | threads 3 (x265 pools=3:frame-threads=2) | 1 video(s), 0 other file(s) | per-video CRF test, target 990 kb/s | scale 1280:720 | preset default
+2026-12-18 19:45:55 | [1/1] Spinned.2026.1080p.ANGL.WEB-DL.AAC.2.0.H TEST | CRF 23: 1485 kb/s | CRF 26: 977 kb/s | 13.03% less bitrate per CRF point
+2026-12-18 19:50:37 | [1/1] Spinned.2026.1080p.ANGL.WEB-DL.AAC.2.0.H TEST | estimate CRF 25.9 -> verify 995 kb/s (+0.5% vs 990) -> final CRF 25.9
+2026-12-18 19:50:37 | [1/1] Spinned.2026.1080p.ANGL.WEB-DL.AAC.2.0.H ENCODE START | CRF 25.9
+2026-12-18 19:50:37 | [[1/1] Spinned.2026.1080p.ANGL.WEB-DL.AAC.2.0.H] ffmpeg | Input #0, matroska,webm, from '/tmp/filemirage_work/extracted/Spinned.2026.1080p.ANGL.WEB-DL.AAC.2.0.H264-ARCHIVED.mkv':
+2026-12-18 19:50:37 | [[1/1] Spinned.2026.1080p.ANGL.WEB-DL.AAC.2.0.H] ffmpeg | Metadata:
+2026-12-18 19:50:37 | [[1/1] Spinned.2026.1080p.ANGL.WEB-DL.AAC.2.0.H] ffmpeg | MINOR_VERSION   : 1
+2026-12-18 19:50:37 | [[1/1] Spinned.2026.1080p.ANGL.WEB-DL.AAC.2.0.H] ffmpeg | COMPATIBLE_BRANDS: isomavc1mp42iso5
+2026-12-18 19:50:37 | [[1/1] Spinned.2026.1080p.ANGL.WEB-DL.AAC.2.0.H] ffmpeg | MAJOR_BRAND     : isom
+2026-12-18 19:50:37 | [[1/1] Spinned.2026.1080p.ANGL.WEB-DL.AAC.2.0.H] ffmpeg | ENCODER         : Lavf61.7.103
+2026-12-18 19:50:37 | [[1/1] Spinned.2026.1080p.ANGL.WEB-DL.AAC.2.0.H] ffmpeg | Duration: 01:36:06.02, start: 0.000000, bitrate: 3819 kb/s
+2026-12-18 19:50:37 | [[1/1] Spinned.2026.1080p.ANGL.WEB-DL.AAC.2.0.H] ffmpeg | Stream #0:0: Video: h264 (High), yuv420p(tv, bt709, progressive), 1920x1010 [SAR 1:1 DAR 192:101], 23.98 fps, 23.98 tbr, 1k tbn (default)
+2026-12-18 19:50:37 | [[1/1] Spinned.2026.1080p.ANGL.WEB-DL.AAC.2.0.H] ffmpeg | Metadata:
+2026-12-18 19:50:37 | [[1/1] Spinned.2026.1080p.ANGL.WEB-DL.AAC.2.0.H] ffmpeg | HANDLER_NAME    : Bento4 Video Handler
+2026-12-18 19:50:37 | [[1/1] Spinned.2026.1080p.ANGL.WEB-DL.AAC.2.0.H] ffmpeg | VENDOR_ID       : [0][0][0][0]
+2026-12-18 19:50:37 | [[1/1] Spinned.2026.1080p.ANGL.WEB-DL.AAC.2.0.H] ffmpeg | DURATION        : 01:36:06.010000000
+2026-12-18 19:50:37 | [[1/1] Spinned.2026.1080p.ANGL.WEB-DL.AAC.2.0.H] ffmpeg | Stream #0:1(eng): Audio: aac (LC), 48000 Hz, stereo, fltp (default)
+2026-12-18 19:50:37 | [[1/1] Spinned.2026.1080p.ANGL.WEB-DL.AAC.2.0.H] ffmpeg | Metadata:
+2026-12-18 19:50:37 | [[1/1] Spinned.2026.1080p.ANGL.WEB-DL.AAC.2.0.H] ffmpeg | HANDLER_NAME    : Bento4 Sound Handler
+2026-12-18 19:50:37 | [[1/1] Spinned.2026.1080p.ANGL.WEB-DL.AAC.2.0.H] ffmpeg | VENDOR_ID       : [0][0][0][0]
+2026-12-18 19:50:37 | [[1/1] Spinned.2026.1080p.ANGL.WEB-DL.AAC.2.0.H] ffmpeg | DURATION        : 01:36:06.016000000
+2026-12-18 19:50:37 | [[1/1] Spinned.2026.1080p.ANGL.WEB-DL.AAC.2.0.H] ffmpeg | Stream #0:2(eng): Subtitle: subrip
+2026-12-18 19:50:37 | [[1/1] Spinned.2026.1080p.ANGL.WEB-DL.AAC.2.0.H] ffmpeg | Metadata:
+2026-12-18 19:50:37 | [[1/1] Spinned.2026.1080p.ANGL.WEB-DL.AAC.2.0.H] ffmpeg | title           : English
+2026-12-18 19:50:37 | [[1/1] Spinned.2026.1080p.ANGL.WEB-DL.AAC.2.0.H] ffmpeg | ENCODER         : Lavc61.19.101 srt
+2026-12-18 19:50:37 | [[1/1] Spinned.2026.1080p.ANGL.WEB-DL.AAC.2.0.H] ffmpeg | DURATION        : 01:33:12.454000000
+2026-12-18 19:50:37 | [[1/1] Spinned.2026.1080p.ANGL.WEB-DL.AAC.2.0.H] ffmpeg | Stream mapping:
+2026-12-18 19:50:37 | [[1/1] Spinned.2026.1080p.ANGL.WEB-DL.AAC.2.0.H] ffmpeg | Stream #0:0 -> #0:0 (h264 (native) -> hevc (libx265))
+2026-12-18 19:50:37 | [[1/1] Spinned.2026.1080p.ANGL.WEB-DL.AAC.2.0.H] ffmpeg | Stream #0:1 -> #0:1 (copy)
+2026-12-18 19:50:37 | [[1/1] Spinned.2026.1080p.ANGL.WEB-DL.AAC.2.0.H] ffmpeg | Stream #0:2 -> #0:2 (copy)
+2026-12-18 19:50:37 | [[1/1] Spinned.2026.1080p.ANGL.WEB-DL.AAC.2.0.H] ffmpeg | x265 [info]: HEVC encoder version 3.5+1-f0c1022b6
+2026-12-18 19:50:37 | [[1/1] Spinned.2026.1080p.ANGL.WEB-DL.AAC.2.0.H] ffmpeg | x265 [info]: build info [Linux][GCC 13.2.0][64 bit] 8bit+10bit+12bit
+2026-12-18 19:50:37 | [[1/1] Spinned.2026.1080p.ANGL.WEB-DL.AAC.2.0.H] ffmpeg | x265 [info]: using cpu capabilities: MMX2 SSE2Fast LZCNT SSSE3 SSE4.2 AVX FMA3 BMI2 AVX2
+2026-12-18 19:50:37 | [[1/1] Spinned.2026.1080p.ANGL.WEB-DL.AAC.2.0.H] ffmpeg | x265 [info]: Main profile, Level-3.1 (Main tier)
+2026-12-18 19:50:37 | [[1/1] Spinned.2026.1080p.ANGL.WEB-DL.AAC.2.0.H] ffmpeg | x265 [info]: Thread pool created using 3 threads
+2026-12-18 19:50:37 | [[1/1] Spinned.2026.1080p.ANGL.WEB-DL.AAC.2.0.H] ffmpeg | x265 [info]: Slices                              : 1
+2026-12-18 19:50:37 | [[1/1] Spinned.2026.1080p.ANGL.WEB-DL.AAC.2.0.H] ffmpeg | x265 [info]: frame threads / pool features       : 2 / wpp(12 rows)
+2026-12-18 19:50:37 | [[1/1] Spinned.2026.1080p.ANGL.WEB-DL.AAC.2.0.H] ffmpeg | x265 [info]: Coding QT: max CU size, min CU size : 64 / 8
+2026-12-18 19:50:37 | [[1/1] Spinned.2026.1080p.ANGL.WEB-DL.AAC.2.0.H] ffmpeg | x265 [info]: Residual QT: max TU size, max depth : 32 / 1 inter / 1 intra
+2026-12-18 19:50:37 | [[1/1] Spinned.2026.1080p.ANGL.WEB-DL.AAC.2.0.H] ffmpeg | x265 [info]: ME / range / subpel / merge         : hex / 57 / 2 / 3
+2026-12-18 19:50:37 | [[1/1] Spinned.2026.1080p.ANGL.WEB-DL.AAC.2.0.H] ffmpeg | x265 [info]: Keyframe min / max / scenecut / bias  : 23 / 250 / 40 / 5.00
+2026-12-18 19:50:37 | [[1/1] Spinned.2026.1080p.ANGL.WEB-DL.AAC.2.0.H] ffmpeg | x265 [info]: Lookahead / bframes / badapt        : 20 / 4 / 2
+2026-12-18 19:50:37 | [[1/1] Spinned.2026.1080p.ANGL.WEB-DL.AAC.2.0.H] ffmpeg | x265 [info]: b-pyramid / weightp / weightb       : 1 / 1 / 0
+2026-12-18 19:50:37 | [[1/1] Spinned.2026.1080p.ANGL.WEB-DL.AAC.2.0.H] ffmpeg | x265 [info]: References / ref-limit  cu / depth  : 3 / off / on
+2026-12-18 19:50:37 | [[1/1] Spinned.2026.1080p.ANGL.WEB-DL.AAC.2.0.H] ffmpeg | x265 [info]: AQ: mode / str / qg-size / cu-tree  : 2 / 1.0 / 32 / 1
+2026-12-18 19:50:37 | [[1/1] Spinned.2026.1080p.ANGL.WEB-DL.AAC.2.0.H] ffmpeg | x265 [info]: Rate Control / qCompress            : CRF-25.9 / 0.60
+2026-12-18 19:50:37 | [[1/1] Spinned.2026.1080p.ANGL.WEB-DL.AAC.2.0.H] ffmpeg | x265 [info]: tools: rd=3 psy-rd=2.00 early-skip rskip mode=1 signhide tmvp
+2026-12-18 19:50:37 | [[1/1] Spinned.2026.1080p.ANGL.WEB-DL.AAC.2.0.H] ffmpeg | x265 [info]: tools: b-intra strong-intra-smoothing lslices=4 deblock sao
+2026-12-18 19:50:37 | [[1/1] Spinned.2026.1080p.ANGL.WEB-DL.AAC.2.0.H] ffmpeg | Output #0, matroska, to '/tmp/filemirage_work/tmp/Spinned.2026.1080p.ANGL.WEB-DL.AAC.2.0.H264-ARCHIVED.mkv':
+2026-12-18 19:50:37 | [[1/1] Spinned.2026.1080p.ANGL.WEB-DL.AAC.2.0.H] ffmpeg | Metadata:
+2026-12-18 19:50:37 | [[1/1] Spinned.2026.1080p.ANGL.WEB-DL.AAC.2.0.H] ffmpeg | MINOR_VERSION   : 1
+2026-12-18 19:50:37 | [[1/1] Spinned.2026.1080p.ANGL.WEB-DL.AAC.2.0.H] ffmpeg | COMPATIBLE_BRANDS: isomavc1mp42iso5
+2026-12-18 19:50:37 | [[1/1] Spinned.2026.1080p.ANGL.WEB-DL.AAC.2.0.H] ffmpeg | MAJOR_BRAND     : isom
+2026-12-18 19:50:37 | [[1/1] Spinned.2026.1080p.ANGL.WEB-DL.AAC.2.0.H] ffmpeg | encoder         : Lavf60.16.100
+2026-12-18 19:50:37 | [[1/1] Spinned.2026.1080p.ANGL.WEB-DL.AAC.2.0.H] ffmpeg | Stream #0:0: Video: hevc, yuv420p(tv, bt709, progressive), 1280x720 [SAR 108:101 DAR 192:101], q=2-31, 23.98 fps, 1k tbn (default)
+2026-12-18 19:50:37 | [[1/1] Spinned.2026.1080p.ANGL.WEB-DL.AAC.2.0.H] ffmpeg | Metadata:
+2026-12-18 19:50:37 | [[1/1] Spinned.2026.1080p.ANGL.WEB-DL.AAC.2.0.H] ffmpeg | HANDLER_NAME    : Bento4 Video Handler
+2026-12-18 19:50:37 | [[1/1] Spinned.2026.1080p.ANGL.WEB-DL.AAC.2.0.H] ffmpeg | VENDOR_ID       : [0][0][0][0]
+2026-12-18 19:50:37 | [[1/1] Spinned.2026.1080p.ANGL.WEB-DL.AAC.2.0.H] ffmpeg | DURATION        : 01:36:06.010000000
+2026-12-18 19:50:37 | [[1/1] Spinned.2026.1080p.ANGL.WEB-DL.AAC.2.0.H] ffmpeg | encoder         : Lavc60.31.102 libx265
+2026-12-18 19:50:37 | [[1/1] Spinned.2026.1080p.ANGL.WEB-DL.AAC.2.0.H] ffmpeg | Side data:
+2026-12-18 19:50:37 | [[1/1] Spinned.2026.1080p.ANGL.WEB-DL.AAC.2.0.H] ffmpeg | cpb: bitrate max/min/avg: 0/0/0 buffer size: 0 vbv_delay: N/A
+2026-12-18 19:50:37 | [[1/1] Spinned.2026.1080p.ANGL.WEB-DL.AAC.2.0.H] ffmpeg | Stream #0:1(eng): Audio: aac (LC) ([255][0][0][0] / 0x00FF), 48000 Hz, stereo, fltp (default)
+2026-12-18 19:50:37 | [[1/1] Spinned.2026.1080p.ANGL.WEB-DL.AAC.2.0.H] ffmpeg | Metadata:
+2026-12-18 19:50:37 | [[1/1] Spinned.2026.1080p.ANGL.WEB-DL.AAC.2.0.H] ffmpeg | HANDLER_NAME    : Bento4 Sound Handler
+2026-12-18 19:50:37 | [[1/1] Spinned.2026.1080p.ANGL.WEB-DL.AAC.2.0.H] ffmpeg | VENDOR_ID       : [0][0][0][0]
+2026-12-18 19:50:37 | [[1/1] Spinned.2026.1080p.ANGL.WEB-DL.AAC.2.0.H] ffmpeg | DURATION        : 01:36:06.016000000
+2026-12-18 19:50:37 | [[1/1] Spinned.2026.1080p.ANGL.WEB-DL.AAC.2.0.H] ffmpeg | Stream #0:2(eng): Subtitle: subrip
+2026-12-18 19:50:37 | [[1/1] Spinned.2026.1080p.ANGL.WEB-DL.AAC.2.0.H] ffmpeg | Metadata:
+2026-12-18 19:50:37 | [[1/1] Spinned.2026.1080p.ANGL.WEB-DL.AAC.2.0.H] ffmpeg | title           : English
+2026-12-18 19:50:37 | [[1/1] Spinned.2026.1080p.ANGL.WEB-DL.AAC.2.0.H] ffmpeg | ENCODER         : Lavc61.19.101 srt
+2026-12-18 19:50:37 | [[1/1] Spinned.2026.1080p.ANGL.WEB-DL.AAC.2.0.H] ffmpeg | DURATION        : 01:33:12.454000000
+2026-12-18 19:50:37 | [[1/1] Spinned.2026.1080p.ANGL.WEB-DL.AAC.2.0.H] ffmpeg | frame=    0 fps=0.0 q=0.0 size=       4kB time=00:00:00.36 bitrate=  79.1kbits/s speed=40.3x rss=121MB
+2026-12-18 19:51:07 | [[1/1] Spinned.2026.1080p.ANGL.WEB-DL.AAC.2.0.H] ffmpeg | frame= 2249 fps= 74 q=24.6 size=    6912kB time=00:01:35.36 bitrate= 593.8kbits/s speed=3.13x rss=364MB
+2026-12-18 19:51:37 | [[1/1] Spinned.2026.1080p.ANGL.WEB-DL.AAC.2.0.H] ffmpeg | frame= 3714 fps= 61 q=31.1 size=   15104kB time=00:02:36.45 bitrate= 790.8kbits/s speed=2.59x rss=370MB
+2026-12-18 19:52:08 | [[1/1] Spinned.2026.1080p.ANGL.WEB-DL.AAC.2.0.H] ffmpeg | frame= 5475 fps= 60 q=21.6 size=   21760kB time=00:03:49.90 bitrate= 775.3kbits/s speed=2.53x rss=375MB
+2026-12-18 19:52:38 | [[1/1] Spinned.2026.1080p.ANGL.WEB-DL.AAC.2.0.H] ffmpeg | frame= 6817 fps= 56 q=29.6 size=   30208kB time=00:04:45.84 bitrate= 865.7kbits/s speed=2.36x rss=379MB
+2026-12-18 19:53:08 | [[1/1] Spinned.2026.1080p.ANGL.WEB-DL.AAC.2.0.H] ffmpeg | frame= 7880 fps= 52 q=33.0 size=   37888kB time=00:05:30.17 bitrate= 940.0kbits/s speed=2.18x rss=389MB
+2026-12-18 19:53:39 | [[1/1] Spinned.2026.1080p.ANGL.WEB-DL.AAC.2.0.H] ffmpeg | frame= 9582 fps= 53 q=26.3 size=   46336kB time=00:06:41.15 bitrate= 946.2kbits/s speed= 2.2x rss=391MB
+2026-12-18 19:54:09 | [[1/1] Spinned.2026.1080p.ANGL.WEB-DL.AAC.2.0.H] ffmpeg | frame=11039 fps= 52 q=25.9 size=   54016kB time=00:07:41.93 bitrate= 957.9kbits/s speed=2.18x rss=392MB
+2026-12-18 19:54:39 | [[1/1] Spinned.2026.1080p.ANGL.WEB-DL.AAC.2.0.H] ffmpeg | frame=13322 fps= 55 q=32.9 size=   62976kB time=00:09:17.18 bitrate= 925.9kbits/s speed= 2.3x rss=392MB
+2026-12-18 19:55:09 | [[1/1] Spinned.2026.1080p.ANGL.WEB-DL.AAC.2.0.H] ffmpeg | frame=15595 fps= 57 q=31.7 size=   70400kB time=00:10:51.94 bitrate= 884.6kbits/s speed=2.39x rss=392MB
+2026-12-18 19:55:40 | [[1/1] Spinned.2026.1080p.ANGL.WEB-DL.AAC.2.0.H] ffmpeg | frame=17497 fps= 58 q=29.9 size=   81152kB time=00:12:11.28 bitrate= 909.1kbits/s speed=2.42x rss=392MB
+2026-12-18 19:56:10 | [[1/1] Spinned.2026.1080p.ANGL.WEB-DL.AAC.2.0.H] ffmpeg | frame=19676 fps= 59 q=32.9 size=   89600kB time=00:13:42.16 bitrate= 892.8kbits/s speed=2.47x rss=392MB
+2026-12-18 19:56:40 | [[1/1] Spinned.2026.1080p.ANGL.WEB-DL.AAC.2.0.H] ffmpeg | frame=21658 fps= 60 q=29.7 size=   97536kB time=00:15:04.83 bitrate= 883.1kbits/s speed=2.49x rss=392MB
+2026-12-18 19:57:10 | [[1/1] Spinned.2026.1080p.ANGL.WEB-DL.AAC.2.0.H] ffmpeg | frame=23641 fps= 60 q=32.3 size=  106752kB time=00:16:27.54 bitrate= 885.5kbits/s speed=2.51x rss=392MB
+2026-12-18 19:57:40 | [[1/1] Spinned.2026.1080p.ANGL.WEB-DL.AAC.2.0.H] ffmpeg | frame=25280 fps= 60 q=32.7 size=  112896kB time=00:17:35.89 bitrate= 875.9kbits/s speed=2.49x rss=392MB
+2026-12-18 19:58:11 | [[1/1] Spinned.2026.1080p.ANGL.WEB-DL.AAC.2.0.H] ffmpeg | frame=26198 fps= 58 q=32.1 size=  118528kB time=00:18:14.18 bitrate= 887.4kbits/s speed=2.41x rss=392MB
+2026-12-18 19:58:41 | [[1/1] Spinned.2026.1080p.ANGL.WEB-DL.AAC.2.0.H] ffmpeg | frame=27573 fps= 57 q=26.7 size=  123904kB time=00:19:11.53 bitrate= 881.5kbits/s speed=2.38x rss=392MB
+2026-12-18 19:59:11 | [[1/1] Spinned.2026.1080p.ANGL.WEB-DL.AAC.2.0.H] ffmpeg | frame=28932 fps= 56 q=26.5 size=  129536kB time=00:20:08.25 bitrate= 878.3kbits/s speed=2.35x rss=393MB
+2026-12-18 19:59:41 | [[1/1] Spinned.2026.1080p.ANGL.WEB-DL.AAC.2.0.H] ffmpeg | frame=30687 fps= 56 q=32.9 size=  141312kB time=00:21:21.45 bitrate= 903.4kbits/s speed=2.35x rss=393MB
+2026-12-18 20:00:11 | [[1/1] Spinned.2026.1080p.ANGL.WEB-DL.AAC.2.0.H] ffmpeg | frame=32955 fps= 57 q=32.8 size=  150784kB time=00:22:56.00 bitrate= 897.7kbits/s speed= 2.4x rss=393MB
+2026-12-18 20:00:41 | [[1/1] Spinned.2026.1080p.ANGL.WEB-DL.AAC.2.0.H] ffmpeg | frame=34929 fps= 58 q=32.7 size=  160768kB time=00:24:18.38 bitrate= 903.1kbits/s speed=2.41x rss=393MB
+2026-12-18 20:01:12 | [[1/1] Spinned.2026.1080p.ANGL.WEB-DL.AAC.2.0.H] ffmpeg | frame=37140 fps= 58 q=32.4 size=  169216kB time=00:25:50.59 bitrate= 894.0kbits/s speed=2.44x rss=393MB
+2026-12-18 20:01:42 | [[1/1] Spinned.2026.1080p.ANGL.WEB-DL.AAC.2.0.H] ffmpeg | frame=39506 fps= 59 q=32.8 size=  176896kB time=00:27:29.28 bitrate= 878.6kbits/s speed=2.48x rss=393MB
+2026-12-18 20:02:12 | [[1/1] Spinned.2026.1080p.ANGL.WEB-DL.AAC.2.0.H] ffmpeg | frame=42021 fps= 60 q=24.8 size=  184576kB time=00:29:14.13 bitrate= 862.0kbits/s speed=2.52x rss=393MB
+2026-12-18 20:02:43 | [[1/1] Spinned.2026.1080p.ANGL.WEB-DL.AAC.2.0.H] ffmpeg | frame=44053 fps= 61 q=30.8 size=  193024kB time=00:30:38.89 bitrate= 859.9kbits/s speed=2.53x rss=393MB
+2026-12-18 20:03:13 | [[1/1] Spinned.2026.1080p.ANGL.WEB-DL.AAC.2.0.H] ffmpeg | frame=45162 fps= 60 q=30.0 size=  199168kB time=00:31:25.14 bitrate= 865.5kbits/s speed=2.49x rss=393MB
+2026-12-18 20:03:43 | [[1/1] Spinned.2026.1080p.ANGL.WEB-DL.AAC.2.0.H] ffmpeg | frame=46375 fps= 59 q=30.9 size=  206848kB time=00:32:15.78 bitrate= 875.4kbits/s speed=2.46x rss=393MB
+2026-12-18 20:04:13 | [[1/1] Spinned.2026.1080p.ANGL.WEB-DL.AAC.2.0.H] ffmpeg | frame=47662 fps= 58 q=29.6 size=  218112kB time=00:33:09.41 bitrate= 898.1kbits/s speed=2.44x rss=393MB
+2026-12-18 20:04:44 | [[1/1] Spinned.2026.1080p.ANGL.WEB-DL.AAC.2.0.H] ffmpeg | frame=48867 fps= 58 q=32.8 size=  229120kB time=00:33:59.72 bitrate= 920.2kbits/s speed=2.41x rss=393MB
+2026-12-18 20:05:14 | [[1/1] Spinned.2026.1080p.ANGL.WEB-DL.AAC.2.0.H] ffmpeg | frame=50730 fps= 58 q=32.6 size=  240128kB time=00:35:17.37 bitrate= 929.0kbits/s speed=2.41x rss=393MB
+2026-12-18 20:05:44 | [[1/1] Spinned.2026.1080p.ANGL.WEB-DL.AAC.2.0.H] ffmpeg | frame=52253 fps= 58 q=32.5 size=  249088kB time=00:36:20.94 bitrate= 935.6kbits/s speed= 2.4x rss=393MB
+2026-12-18 20:06:14 | [[1/1] Spinned.2026.1080p.ANGL.WEB-DL.AAC.2.0.H] ffmpeg | frame=53889 fps= 57 q=32.8 size=  259072kB time=00:37:29.13 bitrate= 943.6kbits/s speed= 2.4x rss=393MB
+2026-12-18 20:06:45 | [[1/1] Spinned.2026.1080p.ANGL.WEB-DL.AAC.2.0.H] ffmpeg | frame=55276 fps= 57 q=32.8 size=  269824kB time=00:38:27.02 bitrate= 958.1kbits/s speed=2.38x rss=393MB
+2026-12-18 20:07:15 | [[1/1] Spinned.2026.1080p.ANGL.WEB-DL.AAC.2.0.H] ffmpeg | frame=56880 fps= 57 q=32.8 size=  276736kB time=00:39:33.93 bitrate= 955.0kbits/s speed=2.38x rss=393MB
+2026-12-18 20:07:45 | [[1/1] Spinned.2026.1080p.ANGL.WEB-DL.AAC.2.0.H] ffmpeg | frame=57812 fps= 56 q=25.1 size=  286464kB time=00:40:12.80 bitrate= 972.6kbits/s speed=2.35x rss=397MB
+2026-12-18 20:08:15 | [[1/1] Spinned.2026.1080p.ANGL.WEB-DL.AAC.2.0.H] ffmpeg | frame=59020 fps= 56 q=32.6 size=  301312kB time=00:41:03.18 bitrate=1002.1kbits/s speed=2.33x rss=397MB
+2026-12-18 20:08:45 | [[1/1] Spinned.2026.1080p.ANGL.WEB-DL.AAC.2.0.H] ffmpeg | frame=60556 fps= 56 q=22.2 size=  317184kB time=00:42:07.21 bitrate=1028.2kbits/s speed=2.32x rss=397MB
+2026-12-18 20:09:16 | [[1/1] Spinned.2026.1080p.ANGL.WEB-DL.AAC.2.0.H] ffmpeg | frame=62534 fps= 56 q=23.6 size=  329472kB time=00:43:29.74 bitrate=1034.2kbits/s speed=2.33x rss=397MB
+2026-12-18 20:09:46 | [[1/1] Spinned.2026.1080p.ANGL.WEB-DL.AAC.2.0.H] ffmpeg | frame=63943 fps= 56 q=32.7 size=  343296kB time=00:44:28.50 bitrate=1053.9kbits/s speed=2.32x rss=401MB
+2026-12-18 20:10:16 | [[1/1] Spinned.2026.1080p.ANGL.WEB-DL.AAC.2.0.H] ffmpeg | frame=65354 fps= 55 q=30.4 size=  353024kB time=00:45:27.36 bitrate=1060.4kbits/s speed=2.31x rss=401MB
+2026-12-18 20:10:46 | [[1/1] Spinned.2026.1080p.ANGL.WEB-DL.AAC.2.0.H] ffmpeg | frame=66984 fps= 55 q=32.7 size=  365312kB time=00:46:35.30 bitrate=1070.6kbits/s speed=2.31x rss=401MB
+2026-12-18 20:11:17 | [[1/1] Spinned.2026.1080p.ANGL.WEB-DL.AAC.2.0.H] ffmpeg | frame=69277 fps= 56 q=23.6 size=  373248kB time=00:48:10.94 bitrate=1057.7kbits/s speed=2.33x rss=401MB
+2026-12-18 20:11:47 | [[1/1] Spinned.2026.1080p.ANGL.WEB-DL.AAC.2.0.H] ffmpeg | frame=70886 fps= 56 q=31.8 size=  382464kB time=00:49:18.08 bitrate=1059.2kbits/s speed=2.33x rss=401MB
+2026-12-18 20:12:17 | [[1/1] Spinned.2026.1080p.ANGL.WEB-DL.AAC.2.0.H] ffmpeg | frame=72579 fps= 56 q=30.6 size=  394240kB time=00:50:28.69 bitrate=1066.3kbits/s speed=2.33x rss=401MB
+2026-12-18 20:12:47 | [[1/1] Spinned.2026.1080p.ANGL.WEB-DL.AAC.2.0.H] ffmpeg | frame=74496 fps= 56 q=24.3 size=  402688kB time=00:51:48.65 bitrate=1061.2kbits/s speed=2.34x rss=401MB
+2026-12-18 20:13:17 | [[1/1] Spinned.2026.1080p.ANGL.WEB-DL.AAC.2.0.H] ffmpeg | frame=76312 fps= 56 q=32.5 size=  415488kB time=00:53:04.40 bitrate=1068.9kbits/s speed=2.34x rss=401MB
+2026-12-18 20:13:48 | [[1/1] Spinned.2026.1080p.ANGL.WEB-DL.AAC.2.0.H] ffmpeg | frame=77516 fps= 56 q=29.8 size=  424960kB time=00:53:54.58 bitrate=1076.3kbits/s speed=2.33x rss=401MB
+2026-12-18 20:14:18 | [[1/1] Spinned.2026.1080p.ANGL.WEB-DL.AAC.2.0.H] ffmpeg | frame=78944 fps= 56 q=23.4 size=  433152kB time=00:54:54.14 bitrate=1077.2kbits/s speed=2.32x rss=401MB
+2026-12-18 20:14:48 | [[1/1] Spinned.2026.1080p.ANGL.WEB-DL.AAC.2.0.H] ffmpeg | frame=80988 fps= 56 q=20.4 size=  445440kB time=00:56:19.43 bitrate=1079.8kbits/s speed=2.33x rss=401MB
+2026-12-18 20:15:19 | [[1/1] Spinned.2026.1080p.ANGL.WEB-DL.AAC.2.0.H] ffmpeg | frame=82524 fps= 56 q=29.2 size=  455680kB time=00:57:23.49 bitrate=1084.1kbits/s speed=2.32x rss=401MB
+2026-12-18 20:15:49 | [[1/1] Spinned.2026.1080p.ANGL.WEB-DL.AAC.2.0.H] ffmpeg | frame=83718 fps= 55 q=32.0 size=  468480kB time=00:58:13.29 bitrate=1098.6kbits/s speed=2.31x rss=401MB
+2026-12-18 20:16:19 | [[1/1] Spinned.2026.1080p.ANGL.WEB-DL.AAC.2.0.H] ffmpeg | frame=84852 fps= 55 q=32.2 size=  476160kB time=00:59:00.54 bitrate=1101.7kbits/s speed= 2.3x rss=401MB
+2026-12-18 20:16:50 | [[1/1] Spinned.2026.1080p.ANGL.WEB-DL.AAC.2.0.H] ffmpeg | frame=86223 fps= 55 q=32.8 size=  483072kB time=00:59:57.78 bitrate=1099.9kbits/s speed=2.29x rss=401MB
+2026-12-18 20:17:20 | [[1/1] Spinned.2026.1080p.ANGL.WEB-DL.AAC.2.0.H] ffmpeg | frame=87286 fps= 54 q=23.7 size=  490752kB time=01:00:42.06 bitrate=1103.8kbits/s speed=2.27x rss=401MB
+2026-12-18 20:17:50 | [[1/1] Spinned.2026.1080p.ANGL.WEB-DL.AAC.2.0.H] ffmpeg | frame=88395 fps= 54 q=32.3 size=  500992kB time=01:01:28.32 bitrate=1112.7kbits/s speed=2.26x rss=401MB
+2026-12-18 20:18:21 | [[1/1] Spinned.2026.1080p.ANGL.WEB-DL.AAC.2.0.H] ffmpeg | frame=90233 fps= 54 q=25.5 size=  510720kB time=01:02:45.01 bitrate=1111.2kbits/s speed=2.26x rss=401MB
+2026-12-18 20:18:51 | [[1/1] Spinned.2026.1080p.ANGL.WEB-DL.AAC.2.0.H] ffmpeg | frame=92324 fps= 54 q=32.7 size=  519424kB time=01:04:12.20 bitrate=1104.6kbits/s speed=2.27x rss=401MB
+2026-12-18 20:19:22 | [[1/1] Spinned.2026.1080p.ANGL.WEB-DL.AAC.2.0.H] ffmpeg | frame=94474 fps= 55 q=31.8 size=  528384kB time=01:05:41.90 bitrate=1098.1kbits/s speed=2.29x rss=401MB
+2026-12-18 20:19:52 | [[1/1] Spinned.2026.1080p.ANGL.WEB-DL.AAC.2.0.H] ffmpeg | frame=95875 fps= 55 q=31.2 size=  536064kB time=01:06:40.29 bitrate=1097.8kbits/s speed=2.28x rss=401MB
+2026-12-18 20:20:22 | [[1/1] Spinned.2026.1080p.ANGL.WEB-DL.AAC.2.0.H] ffmpeg | frame=97512 fps= 55 q=32.5 size=  546560kB time=01:07:48.60 bitrate=1100.5kbits/s speed=2.28x rss=401MB
+2026-12-18 20:20:52 | [[1/1] Spinned.2026.1080p.ANGL.WEB-DL.AAC.2.0.H] ffmpeg | frame=99770 fps= 55 q=24.2 size=  555520kB time=01:09:22.79 bitrate=1093.2kbits/s speed=2.29x rss=401MB
+2026-12-18 20:21:23 | [[1/1] Spinned.2026.1080p.ANGL.WEB-DL.AAC.2.0.H] ffmpeg | frame=101994 fps= 55 q=30.0 size=  564992kB time=01:10:55.50 bitrate=1087.6kbits/s speed=2.31x rss=401MB
+2026-12-18 20:21:53 | [[1/1] Spinned.2026.1080p.ANGL.WEB-DL.AAC.2.0.H] ffmpeg | frame=103758 fps= 55 q=32.8 size=  572928kB time=01:12:09.08 bitrate=1084.2kbits/s speed=2.31x rss=401MB
+2026-12-18 20:22:24 | [[1/1] Spinned.2026.1080p.ANGL.WEB-DL.AAC.2.0.H] ffmpeg | frame=105635 fps= 55 q=29.9 size=  581120kB time=01:13:27.40 bitrate=1080.1kbits/s speed=2.31x rss=401MB
+2026-12-18 20:22:54 | [[1/1] Spinned.2026.1080p.ANGL.WEB-DL.AAC.2.0.H] ffmpeg | frame=107918 fps= 56 q=30.5 size=  589568kB time=01:15:02.59 bitrate=1072.7kbits/s speed=2.32x rss=401MB
+2026-12-18 20:23:24 | [[1/1] Spinned.2026.1080p.ANGL.WEB-DL.AAC.2.0.H] ffmpeg | frame=110116 fps= 56 q=32.9 size=  598784kB time=01:16:34.30 bitrate=1067.7kbits/s speed=2.34x rss=401MB
+2026-12-18 20:23:54 | [[1/1] Spinned.2026.1080p.ANGL.WEB-DL.AAC.2.0.H] ffmpeg | frame=111924 fps= 56 q=30.6 size=  610816kB time=01:17:49.67 bitrate=1071.6kbits/s speed=2.34x rss=401MB
+2026-12-18 20:24:25 | [[1/1] Spinned.2026.1080p.ANGL.WEB-DL.AAC.2.0.H] ffmpeg | frame=114295 fps= 56 q=26.8 size=  617472kB time=01:19:28.57 bitrate=1060.8kbits/s speed=2.35x rss=401MB
+2026-12-18 20:24:55 | [[1/1] Spinned.2026.1080p.ANGL.WEB-DL.AAC.2.0.H] ffmpeg | frame=116374 fps= 57 q=23.0 size=  626688kB time=01:20:55.31 bitrate=1057.4kbits/s speed=2.36x rss=401MB
+2026-12-18 20:25:25 | [[1/1] Spinned.2026.1080p.ANGL.WEB-DL.AAC.2.0.H] ffmpeg | frame=117784 fps= 56 q=32.2 size=  634624kB time=01:21:54.09 bitrate=1057.9kbits/s speed=2.35x rss=401MB
+2026-12-18 20:25:55 | [[1/1] Spinned.2026.1080p.ANGL.WEB-DL.AAC.2.0.H] ffmpeg | frame=119103 fps= 56 q=32.7 size=  641792kB time=01:22:49.10 bitrate=1058.0kbits/s speed=2.35x rss=401MB
+2026-12-18 20:26:25 | [[1/1] Spinned.2026.1080p.ANGL.WEB-DL.AAC.2.0.H] ffmpeg | frame=120589 fps= 56 q=32.1 size=  650240kB time=01:23:51.12 bitrate=1058.8kbits/s speed=2.34x rss=401MB
+2026-12-18 20:26:56 | [[1/1] Spinned.2026.1080p.ANGL.WEB-DL.AAC.2.0.H] ffmpeg | frame=122193 fps= 56 q=29.0 size=  659712kB time=01:24:57.98 bitrate=1060.1kbits/s speed=2.34x rss=401MB
+2026-12-18 20:27:26 | [[1/1] Spinned.2026.1080p.ANGL.WEB-DL.AAC.2.0.H] ffmpeg | frame=124222 fps= 56 q=31.6 size=  669696kB time=01:26:22.65 bitrate=1058.6kbits/s speed=2.35x rss=401MB
+2026-12-18 20:27:57 | [[1/1] Spinned.2026.1080p.ANGL.WEB-DL.AAC.2.0.H] ffmpeg | frame=126165 fps= 56 q=31.2 size=  681472kB time=01:27:43.68 bitrate=1060.6kbits/s speed=2.35x rss=401MB
+2026-12-18 20:28:27 | [[1/1] Spinned.2026.1080p.ANGL.WEB-DL.AAC.2.0.H] ffmpeg | frame=127599 fps= 56 q=31.9 size=  692736kB time=01:28:43.49 bitrate=1066.0kbits/s speed=2.35x rss=401MB
+2026-12-18 20:28:57 | [[1/1] Spinned.2026.1080p.ANGL.WEB-DL.AAC.2.0.H] ffmpeg | frame=128995 fps= 56 q=31.3 size=  702976kB time=01:29:41.71 bitrate=1070.1kbits/s speed=2.34x rss=401MB
+2026-12-18 20:29:27 | [[1/1] Spinned.2026.1080p.ANGL.WEB-DL.AAC.2.0.H] ffmpeg | frame=130057 fps= 56 q=31.2 size=  712704kB time=01:30:26.00 bitrate=1076.0kbits/s speed=2.33x rss=401MB
+2026-12-18 20:29:57 | [[1/1] Spinned.2026.1080p.ANGL.WEB-DL.AAC.2.0.H] ffmpeg | frame=132699 fps= 56 q=25.3 size=  723968kB time=01:32:16.17 bitrate=1071.3kbits/s speed=2.35x rss=401MB
+2026-12-18 20:30:28 | [[1/1] Spinned.2026.1080p.ANGL.WEB-DL.AAC.2.0.H] ffmpeg | frame=134402 fps= 56 q=31.8 size=  731648kB time=01:33:27.18 bitrate=1068.9kbits/s speed=2.35x rss=404MB
+2026-12-18 20:30:58 | [[1/1] Spinned.2026.1080p.ANGL.WEB-DL.AAC.2.0.H] ffmpeg | frame=138100 fps= 57 q=31.8 size=  742656kB time=01:36:01.42 bitrate=1056.0kbits/s speed=2.38x rss=404MB
+2026-12-18 20:30:59 | [[1/1] Spinned.2026.1080p.ANGL.WEB-DL.AAC.2.0.H] ffmpeg | [matroska,webm @ 0x558d93f2df80] File extends beyond end of segment.
+2026-12-18 20:30:59 | [[1/1] Spinned.2026.1080p.ANGL.WEB-DL.AAC.2.0.H] ffmpeg | [out#0/matroska @ 0x558d93f811c0] video:652351kB audio:88246kB subtitle:45kB other streams:0kB global headers:2kB muxing overhead: 0.393951%
+2026-12-18 20:30:59 | [[1/1] Spinned.2026.1080p.ANGL.WEB-DL.AAC.2.0.H] ffmpeg | x265 [info]: frame I:   1711, Avg QP:22.60  kb/s: 9279.67
+2026-12-18 20:30:59 | [[1/1] Spinned.2026.1080p.ANGL.WEB-DL.AAC.2.0.H] ffmpeg | x265 [info]: frame P:  36279, Avg QP:25.69  kb/s: 2161.58
+2026-12-18 20:30:59 | [[1/1] Spinned.2026.1080p.ANGL.WEB-DL.AAC.2.0.H] ffmpeg | x265 [info]: frame B: 100255, Avg QP:31.82  kb/s: 336.40
+2026-12-18 20:30:59 | [[1/1] Spinned.2026.1080p.ANGL.WEB-DL.AAC.2.0.H] ffmpeg | x265 [info]: Weighted P-Frames: Y:1.9% UV:1.2%
+2026-12-18 20:30:59 | [[1/1] Spinned.2026.1080p.ANGL.WEB-DL.AAC.2.0.H] ffmpeg | x265 [info]: consecutive B-frames: 8.7% 4.2% 12.9% 63.0% 11.2%
+2026-12-18 20:30:59 | [[1/1] Spinned.2026.1080p.ANGL.WEB-DL.AAC.2.0.H] ffmpeg | encoded 138245 frames in 2422.19s (57.07 fps), 926.06 kb/s, Avg QP:30.10
+2026-12-18 20:30:59 | [1/1] Spinned.2026.1080p.ANGL.WEB-DL.AAC.2.0.H ENCODED | whole file 1056 kb/s | 2.75 GB -> 0.76 GB | took 40.4 min
+2026-12-18 20:30:59 | UPLOAD START Spinned.2026.1080p.ANGL.WEB-DL.AAC.2.0.H264-ARCHIVED.mkv (726.13 MB)
+2026-12-18 20:31:33 | UPLOADED Spinned.2026.1080p.ANGL.WEB-DL.AAC.2.0.H264-ARCHIVED.mkv | {"success":true,"message":"","data":{"url":"https:\/\/filemirage.com\/file\/surmxq3e"}}
+2026-12-18 20:31:33 | ALL DONE
+2026-12-18 20:31:33 | UPLOAD START run50372550492_20261218_203133_encode.txt (0.02 MB)
+2026-12-18 20:31:34 | UPLOADED run50372550492_20261218_203133_encode.txt | {"success":true,"message":"","data":{"url":"https:\/\/filemirage.com\/file\/6riuryjq"}}
+2026-12-18 20:31:34 | UPLOAD START run50372550492_20261218_203133_events.txt (0.00 MB)
+2026-12-18 20:31:36 | UPLOADED run50372550492_20261218_203133_events.txt | {"success":true,"message":"","data":{"url":"https:\/\/filemirage.com\/file\/67alicpr"}}
+2026-12-18 20:31:36 | UPLOAD START run50372550492_20261218_203133_test.txt (0.51 MB)
+2026-12-18 20:31:37 | UPLOADED run50372550492_20261218_203133_test.txt | {"success":true,"message":"","data":{"url":"https:\/\/filemirage.com\/file\/ezjtd8cv"}}
+2026-12-18 20:31:37 | UPLOAD START run50372550492_20261218_203133_dates.json (0.00 MB)
+2026-12-18 20:31:38 | UPLOADED run50372550492_20261218_203133_dates.json | {"success":true,"message":"","data":{"url":"https:\/\/filemirage.com\/file\/ghzdyffz"}}
