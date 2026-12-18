@@ -8,7 +8,7 @@ on:
     inputs:
       runner:
         description: "Runner label (blacksmith-8vcpu-ubuntu-2404, blacksmith-4vcpu-ubuntu-2404, ubuntu-24.04, sengi-basic-4-ubuntu-2404)"
-        default: "sengi-basic-4-ubuntu-2404"
+        default: "sengi-basic-8-ubuntu-2404"
       threads:
         description: "Encoder threads (empty = half the CPUs, min 2)"
         default: ""
