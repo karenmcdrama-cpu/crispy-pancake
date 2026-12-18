@@ -1,0 +1,12 @@
+2026-12-18 00:34:36 | JOB START | 1 video(s), 0 other file(s) | fixed CRF 19.5 | scale 1280:720 | preset default
+2026-12-18 00:34:36 | [1/1] Night of the Hunted 2023 1080p WEB-DL DD ENCODE START | CRF 19.5
+2026-12-18 01:01:16 | [1/1] Night of the Hunted 2023 1080p WEB-DL DD FAILED | 10 bitrate=1700.9kbits/s speed=1.96x | frame=74871 fps= 47 q=27.0 size=  648448kB time=00:52:04.64 bitrate=1700.1kbits/s speed=1.96x | frame=74897 fps= 47 q=24.8 size=  648448kB time=00:52:05.63 bitrate=1699.5kbits/s speed=1.96x | frame=74922 fps= 47 q=23.1 size=  648448kB time=00:52:06.68 bitrate=1698.9kbits/s speed=1.96x | frame=74946 fps= 47 q=19.4 size=  648448kB time=00:52:07.64 bitrate=1698.4kbits/s speed=1.96x | frame=74978 fps= 47 q=23.8 size=  648448kB time=00:52:09.12 bitrate=1697.6kbits/s speed=1.96x | frame=75010 fps= 47 q=24.7 size=  648448kB time=00:52:10.43 bitrate=1696.9kbits/s speed=1.96x | frame=75046 fps= 47 q=24.0 size=  648448kB time=00:52:11.87 bitrate=1696.1kbits/s speed=1.96x | frame=75081 fps= 47 q=19.1 size=  649984kB time=00:52:13.40 bitrate=1699.3kbits/s speed=1.96x | frame=75112 fps= 47 q=21.9 size=  650240kB time=00:52:14.65 bitrate=1699.3kbits/s speed=1.96x
+2026-12-18 01:01:16 | [1/1] Night of the Hunted 2023 1080p WEB-DL DD SYSTEM | total        used        free      shared  buff/cache   available // Mem:           15992         878       12477          46        2961       15113 // Swap:           4094           0        4094
+2026-12-18 01:01:16 | [1/1] Night of the Hunted 2023 1080p WEB-DL DD SYSTEM | Filesystem      Size  Used Avail Use% Mounted on // /dev/root       145G   61G   84G  43% /
+2026-12-18 01:01:16 | ALL DONE | FAILED: encode Night of the Hunted 2023 1080p WEB-DL DDP5 1 H 264-NoRBiT.mkv
+2026-12-18 01:01:16 | UPLOAD START run50193281762_20261218_010116_encode.txt (0.02 MB)
+2026-12-18 01:01:17 | UPLOADED run50193281762_20261218_010116_encode.txt | {"success":true,"message":"","data":{"url":"https:\/\/filemirage.com\/file\/lkvneved"}}
+2026-12-18 01:01:17 | UPLOAD START run50193281762_20261218_010116_events.txt (0.00 MB)
+2026-12-18 01:01:17 | UPLOADED run50193281762_20261218_010116_events.txt | {"success":true,"message":"","data":{"url":"https:\/\/filemirage.com\/file\/0osstpsz"}}
+2026-12-18 01:01:17 | UPLOAD START run50193281762_20261218_010116_dates.json (0.00 MB)
+2026-12-18 01:01:18 | UPLOADED run50193281762_20261218_010116_dates.json | {"success":true,"message":"","data":{"url":"https:\/\/filemirage.com\/file\/y4w5p3qd"}}

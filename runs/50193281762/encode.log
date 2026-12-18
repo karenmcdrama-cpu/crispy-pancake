@@ -1,0 +1,177 @@
+2026-12-18 00:34:36 | JOB START | 1 video(s), 0 other file(s) | fixed CRF 19.5 | scale 1280:720 | preset default
+2026-12-18 00:34:36 | [1/1] Night of the Hunted 2023 1080p WEB-DL DD ENCODE START | CRF 19.5
+2026-12-18 00:34:36 | [[1/1] Night of the Hunted 2023 1080p WEB-DL DD] ffmpeg | Input #0, matroska,webm, from '/tmp/filemirage_work/extracted/Night of the Hunted 2023 1080p WEB-DL DDP5 1 H 264-NoRBiT.mkv':
+2026-12-18 00:34:36 | [[1/1] Night of the Hunted 2023 1080p WEB-DL DD] ffmpeg | Metadata:
+2026-12-18 00:34:36 | [[1/1] Night of the Hunted 2023 1080p WEB-DL DD] ffmpeg | encoder         : libebml v1.4.7 + libmatroska v1.7.2
+2026-12-18 00:34:36 | [[1/1] Night of the Hunted 2023 1080p WEB-DL DD] ffmpeg | creation_time   : 2026-11-18T01:25:38.000000Z
+2026-12-18 00:34:36 | [[1/1] Night of the Hunted 2023 1080p WEB-DL DD] ffmpeg | Duration: 01:34:43.87, start: 0.000000, bitrate: 5791 kb/s
+2026-12-18 00:34:36 | [[1/1] Night of the Hunted 2023 1080p WEB-DL DD] ffmpeg | Stream #0:0: Video: h264 (High), yuv420p(tv, bt709, progressive), 1920x800 [SAR 1:1 DAR 12:5], 23.98 fps, 23.98 tbr, 1k tbn (default)
+2026-12-18 00:34:36 | [[1/1] Night of the Hunted 2023 1080p WEB-DL DD] ffmpeg | Metadata:
+2026-12-18 00:34:36 | [[1/1] Night of the Hunted 2023 1080p WEB-DL DD] ffmpeg | BPS             : 5148972
+2026-12-18 00:34:36 | [[1/1] Night of the Hunted 2023 1080p WEB-DL DD] ffmpeg | DURATION        : 01:34:43.845000000
+2026-12-18 00:34:36 | [[1/1] Night of the Hunted 2023 1080p WEB-DL DD] ffmpeg | NUMBER_OF_FRAMES: 136276
+2026-12-18 00:34:36 | [[1/1] Night of the Hunted 2023 1080p WEB-DL DD] ffmpeg | NUMBER_OF_BYTES : 3658245167
+2026-12-18 00:34:36 | [[1/1] Night of the Hunted 2023 1080p WEB-DL DD] ffmpeg | _STATISTICS_WRITING_APP: mkvmerge v103.0 ('The Darkness') 64-bit
+2026-12-18 00:34:36 | [[1/1] Night of the Hunted 2023 1080p WEB-DL DD] ffmpeg | _STATISTICS_WRITING_DATE_UTC: 2026-11-18 01:25:38
+2026-12-18 00:34:36 | [[1/1] Night of the Hunted 2023 1080p WEB-DL DD] ffmpeg | _STATISTICS_TAGS: BPS DURATION NUMBER_OF_FRAMES NUMBER_OF_BYTES
+2026-12-18 00:34:36 | [[1/1] Night of the Hunted 2023 1080p WEB-DL DD] ffmpeg | Stream #0:1(eng): Audio: eac3, 48000 Hz, 5.1(side), fltp, 640 kb/s (default)
+2026-12-18 00:34:36 | [[1/1] Night of the Hunted 2023 1080p WEB-DL DD] ffmpeg | Metadata:
+2026-12-18 00:34:36 | [[1/1] Night of the Hunted 2023 1080p WEB-DL DD] ffmpeg | title           : English
+2026-12-18 00:34:36 | [[1/1] Night of the Hunted 2023 1080p WEB-DL DD] ffmpeg | BPS             : 640000
+2026-12-18 00:34:36 | [[1/1] Night of the Hunted 2023 1080p WEB-DL DD] ffmpeg | DURATION        : 01:34:43.872000000
+2026-12-18 00:34:36 | [[1/1] Night of the Hunted 2023 1080p WEB-DL DD] ffmpeg | NUMBER_OF_FRAMES: 177621
+2026-12-18 00:34:36 | [[1/1] Night of the Hunted 2023 1080p WEB-DL DD] ffmpeg | NUMBER_OF_BYTES : 454709760
+2026-12-18 00:34:36 | [[1/1] Night of the Hunted 2023 1080p WEB-DL DD] ffmpeg | _STATISTICS_WRITING_APP: mkvmerge v103.0 ('The Darkness') 64-bit
+2026-12-18 00:34:36 | [[1/1] Night of the Hunted 2023 1080p WEB-DL DD] ffmpeg | _STATISTICS_WRITING_DATE_UTC: 2026-11-18 01:25:38
+2026-12-18 00:34:36 | [[1/1] Night of the Hunted 2023 1080p WEB-DL DD] ffmpeg | _STATISTICS_TAGS: BPS DURATION NUMBER_OF_FRAMES NUMBER_OF_BYTES
+2026-12-18 00:34:36 | [[1/1] Night of the Hunted 2023 1080p WEB-DL DD] ffmpeg | Stream #0:2(eng): Subtitle: subrip
+2026-12-18 00:34:36 | [[1/1] Night of the Hunted 2023 1080p WEB-DL DD] ffmpeg | Metadata:
+2026-12-18 00:34:36 | [[1/1] Night of the Hunted 2023 1080p WEB-DL DD] ffmpeg | title           : English
+2026-12-18 00:34:36 | [[1/1] Night of the Hunted 2023 1080p WEB-DL DD] ffmpeg | BPS             : 33
+2026-12-18 00:34:36 | [[1/1] Night of the Hunted 2023 1080p WEB-DL DD] ffmpeg | DURATION        : 01:26:45.287000000
+2026-12-18 00:34:36 | [[1/1] Night of the Hunted 2023 1080p WEB-DL DD] ffmpeg | NUMBER_OF_FRAMES: 828
+2026-12-18 00:34:36 | [[1/1] Night of the Hunted 2023 1080p WEB-DL DD] ffmpeg | NUMBER_OF_BYTES : 21619
+2026-12-18 00:34:36 | [[1/1] Night of the Hunted 2023 1080p WEB-DL DD] ffmpeg | _STATISTICS_WRITING_APP: mkvmerge v103.0 ('The Darkness') 64-bit
+2026-12-18 00:34:36 | [[1/1] Night of the Hunted 2023 1080p WEB-DL DD] ffmpeg | _STATISTICS_WRITING_DATE_UTC: 2026-11-18 01:25:38
+2026-12-18 00:34:36 | [[1/1] Night of the Hunted 2023 1080p WEB-DL DD] ffmpeg | _STATISTICS_TAGS: BPS DURATION NUMBER_OF_FRAMES NUMBER_OF_BYTES
+2026-12-18 00:34:36 | [[1/1] Night of the Hunted 2023 1080p WEB-DL DD] ffmpeg | Stream #0:3(eng): Subtitle: subrip (hearing impaired)
+2026-12-18 00:34:36 | [[1/1] Night of the Hunted 2023 1080p WEB-DL DD] ffmpeg | Metadata:
+2026-12-18 00:34:36 | [[1/1] Night of the Hunted 2023 1080p WEB-DL DD] ffmpeg | title           : English SDH
+2026-12-18 00:34:36 | [[1/1] Night of the Hunted 2023 1080p WEB-DL DD] ffmpeg | BPS             : 36
+2026-12-18 00:34:36 | [[1/1] Night of the Hunted 2023 1080p WEB-DL DD] ffmpeg | DURATION        : 01:30:43.612000000
+2026-12-18 00:34:36 | [[1/1] Night of the Hunted 2023 1080p WEB-DL DD] ffmpeg | NUMBER_OF_FRAMES: 965
+2026-12-18 00:34:36 | [[1/1] Night of the Hunted 2023 1080p WEB-DL DD] ffmpeg | NUMBER_OF_BYTES : 24643
+2026-12-18 00:34:36 | [[1/1] Night of the Hunted 2023 1080p WEB-DL DD] ffmpeg | _STATISTICS_WRITING_APP: mkvmerge v103.0 ('The Darkness') 64-bit
+2026-12-18 00:34:36 | [[1/1] Night of the Hunted 2023 1080p WEB-DL DD] ffmpeg | _STATISTICS_WRITING_DATE_UTC: 2026-11-18 01:25:38
+2026-12-18 00:34:36 | [[1/1] Night of the Hunted 2023 1080p WEB-DL DD] ffmpeg | _STATISTICS_TAGS: BPS DURATION NUMBER_OF_FRAMES NUMBER_OF_BYTES
+2026-12-18 00:34:36 | [[1/1] Night of the Hunted 2023 1080p WEB-DL DD] ffmpeg | Stream mapping:
+2026-12-18 00:34:36 | [[1/1] Night of the Hunted 2023 1080p WEB-DL DD] ffmpeg | Stream #0:0 -> #0:0 (h264 (native) -> hevc (libx265))
+2026-12-18 00:34:36 | [[1/1] Night of the Hunted 2023 1080p WEB-DL DD] ffmpeg | Stream #0:1 -> #0:1 (copy)
+2026-12-18 00:34:36 | [[1/1] Night of the Hunted 2023 1080p WEB-DL DD] ffmpeg | Stream #0:2 -> #0:2 (copy)
+2026-12-18 00:34:36 | [[1/1] Night of the Hunted 2023 1080p WEB-DL DD] ffmpeg | Stream #0:3 -> #0:3 (copy)
+2026-12-18 00:34:36 | [[1/1] Night of the Hunted 2023 1080p WEB-DL DD] ffmpeg | x265 [info]: HEVC encoder version 3.5+1-f0c1022b6
+2026-12-18 00:34:36 | [[1/1] Night of the Hunted 2023 1080p WEB-DL DD] ffmpeg | x265 [info]: build info [Linux][GCC 13.2.0][64 bit] 8bit+10bit+12bit
+2026-12-18 00:34:36 | [[1/1] Night of the Hunted 2023 1080p WEB-DL DD] ffmpeg | x265 [info]: using cpu capabilities: MMX2 SSE2Fast LZCNT SSSE3 SSE4.2 AVX FMA3 BMI2 AVX2
+2026-12-18 00:34:36 | [[1/1] Night of the Hunted 2023 1080p WEB-DL DD] ffmpeg | x265 [info]: Main profile, Level-3.1 (Main tier)
+2026-12-18 00:34:36 | [[1/1] Night of the Hunted 2023 1080p WEB-DL DD] ffmpeg | x265 [info]: Thread pool created using 4 threads
+2026-12-18 00:34:36 | [[1/1] Night of the Hunted 2023 1080p WEB-DL DD] ffmpeg | x265 [info]: Slices                              : 1
+2026-12-18 00:34:36 | [[1/1] Night of the Hunted 2023 1080p WEB-DL DD] ffmpeg | x265 [info]: frame threads / pool features       : 4 / wpp(12 rows)
+2026-12-18 00:34:36 | [[1/1] Night of the Hunted 2023 1080p WEB-DL DD] ffmpeg | x265 [info]: Coding QT: max CU size, min CU size : 64 / 8
+2026-12-18 00:34:36 | [[1/1] Night of the Hunted 2023 1080p WEB-DL DD] ffmpeg | x265 [info]: Residual QT: max TU size, max depth : 32 / 1 inter / 1 intra
+2026-12-18 00:34:36 | [[1/1] Night of the Hunted 2023 1080p WEB-DL DD] ffmpeg | x265 [info]: ME / range / subpel / merge         : hex / 57 / 2 / 3
+2026-12-18 00:34:36 | [[1/1] Night of the Hunted 2023 1080p WEB-DL DD] ffmpeg | x265 [info]: Keyframe min / max / scenecut / bias  : 23 / 250 / 40 / 5.00
+2026-12-18 00:34:36 | [[1/1] Night of the Hunted 2023 1080p WEB-DL DD] ffmpeg | x265 [info]: Lookahead / bframes / badapt        : 20 / 4 / 2
+2026-12-18 00:34:36 | [[1/1] Night of the Hunted 2023 1080p WEB-DL DD] ffmpeg | x265 [info]: b-pyramid / weightp / weightb       : 1 / 1 / 0
+2026-12-18 00:34:36 | [[1/1] Night of the Hunted 2023 1080p WEB-DL DD] ffmpeg | x265 [info]: References / ref-limit  cu / depth  : 3 / off / on
+2026-12-18 00:34:36 | [[1/1] Night of the Hunted 2023 1080p WEB-DL DD] ffmpeg | x265 [info]: AQ: mode / str / qg-size / cu-tree  : 2 / 1.0 / 32 / 1
+2026-12-18 00:34:36 | [[1/1] Night of the Hunted 2023 1080p WEB-DL DD] ffmpeg | x265 [info]: Rate Control / qCompress            : CRF-19.5 / 0.60
+2026-12-18 00:34:36 | [[1/1] Night of the Hunted 2023 1080p WEB-DL DD] ffmpeg | x265 [info]: tools: rd=3 psy-rd=2.00 early-skip rskip mode=1 signhide tmvp
+2026-12-18 00:34:36 | [[1/1] Night of the Hunted 2023 1080p WEB-DL DD] ffmpeg | x265 [info]: tools: b-intra strong-intra-smoothing lslices=4 deblock sao
+2026-12-18 00:34:36 | [[1/1] Night of the Hunted 2023 1080p WEB-DL DD] ffmpeg | Output #0, matroska, to '/tmp/filemirage_work/tmp/Night of the Hunted 2023 1080p WEB-DL DDP5 1 H 264-NoRBiT.mkv':
+2026-12-18 00:34:36 | [[1/1] Night of the Hunted 2023 1080p WEB-DL DD] ffmpeg | Metadata:
+2026-12-18 00:34:36 | [[1/1] Night of the Hunted 2023 1080p WEB-DL DD] ffmpeg | encoder         : Lavf60.16.100
+2026-12-18 00:34:36 | [[1/1] Night of the Hunted 2023 1080p WEB-DL DD] ffmpeg | Stream #0:0: Video: hevc, yuv420p(tv, bt709, progressive), 1280x720 [SAR 27:20 DAR 12:5], q=2-31, 23.98 fps, 1k tbn (default)
+2026-12-18 00:34:36 | [[1/1] Night of the Hunted 2023 1080p WEB-DL DD] ffmpeg | Metadata:
+2026-12-18 00:34:36 | [[1/1] Night of the Hunted 2023 1080p WEB-DL DD] ffmpeg | BPS             : 5148972
+2026-12-18 00:34:36 | [[1/1] Night of the Hunted 2023 1080p WEB-DL DD] ffmpeg | DURATION        : 01:34:43.845000000
+2026-12-18 00:34:36 | [[1/1] Night of the Hunted 2023 1080p WEB-DL DD] ffmpeg | NUMBER_OF_FRAMES: 136276
+2026-12-18 00:34:36 | [[1/1] Night of the Hunted 2023 1080p WEB-DL DD] ffmpeg | NUMBER_OF_BYTES : 3658245167
+2026-12-18 00:34:36 | [[1/1] Night of the Hunted 2023 1080p WEB-DL DD] ffmpeg | _STATISTICS_WRITING_APP: mkvmerge v103.0 ('The Darkness') 64-bit
+2026-12-18 00:34:36 | [[1/1] Night of the Hunted 2023 1080p WEB-DL DD] ffmpeg | _STATISTICS_WRITING_DATE_UTC: 2026-11-18 01:25:38
+2026-12-18 00:34:36 | [[1/1] Night of the Hunted 2023 1080p WEB-DL DD] ffmpeg | _STATISTICS_TAGS: BPS DURATION NUMBER_OF_FRAMES NUMBER_OF_BYTES
+2026-12-18 00:34:36 | [[1/1] Night of the Hunted 2023 1080p WEB-DL DD] ffmpeg | encoder         : Lavc60.31.102 libx265
+2026-12-18 00:34:36 | [[1/1] Night of the Hunted 2023 1080p WEB-DL DD] ffmpeg | Side data:
+2026-12-18 00:34:36 | [[1/1] Night of the Hunted 2023 1080p WEB-DL DD] ffmpeg | cpb: bitrate max/min/avg: 0/0/0 buffer size: 0 vbv_delay: N/A
+2026-12-18 00:34:36 | [[1/1] Night of the Hunted 2023 1080p WEB-DL DD] ffmpeg | Stream #0:1(eng): Audio: eac3 ([0] [0][0] / 0x2000), 48000 Hz, 5.1(side), fltp, 640 kb/s (default)
+2026-12-18 00:34:36 | [[1/1] Night of the Hunted 2023 1080p WEB-DL DD] ffmpeg | Metadata:
+2026-12-18 00:34:36 | [[1/1] Night of the Hunted 2023 1080p WEB-DL DD] ffmpeg | title           : English
+2026-12-18 00:34:36 | [[1/1] Night of the Hunted 2023 1080p WEB-DL DD] ffmpeg | BPS             : 640000
+2026-12-18 00:34:36 | [[1/1] Night of the Hunted 2023 1080p WEB-DL DD] ffmpeg | DURATION        : 01:34:43.872000000
+2026-12-18 00:34:36 | [[1/1] Night of the Hunted 2023 1080p WEB-DL DD] ffmpeg | NUMBER_OF_FRAMES: 177621
+2026-12-18 00:34:36 | [[1/1] Night of the Hunted 2023 1080p WEB-DL DD] ffmpeg | NUMBER_OF_BYTES : 454709760
+2026-12-18 00:34:36 | [[1/1] Night of the Hunted 2023 1080p WEB-DL DD] ffmpeg | _STATISTICS_WRITING_APP: mkvmerge v103.0 ('The Darkness') 64-bit
+2026-12-18 00:34:36 | [[1/1] Night of the Hunted 2023 1080p WEB-DL DD] ffmpeg | _STATISTICS_WRITING_DATE_UTC: 2026-11-18 01:25:38
+2026-12-18 00:34:36 | [[1/1] Night of the Hunted 2023 1080p WEB-DL DD] ffmpeg | _STATISTICS_TAGS: BPS DURATION NUMBER_OF_FRAMES NUMBER_OF_BYTES
+2026-12-18 00:34:36 | [[1/1] Night of the Hunted 2023 1080p WEB-DL DD] ffmpeg | Stream #0:2(eng): Subtitle: subrip (default)
+2026-12-18 00:34:36 | [[1/1] Night of the Hunted 2023 1080p WEB-DL DD] ffmpeg | Metadata:
+2026-12-18 00:34:36 | [[1/1] Night of the Hunted 2023 1080p WEB-DL DD] ffmpeg | title           : English
+2026-12-18 00:34:36 | [[1/1] Night of the Hunted 2023 1080p WEB-DL DD] ffmpeg | BPS             : 33
+2026-12-18 00:34:36 | [[1/1] Night of the Hunted 2023 1080p WEB-DL DD] ffmpeg | DURATION        : 01:26:45.287000000
+2026-12-18 00:34:36 | [[1/1] Night of the Hunted 2023 1080p WEB-DL DD] ffmpeg | NUMBER_OF_FRAMES: 828
+2026-12-18 00:34:36 | [[1/1] Night of the Hunted 2023 1080p WEB-DL DD] ffmpeg | NUMBER_OF_BYTES : 21619
+2026-12-18 00:34:36 | [[1/1] Night of the Hunted 2023 1080p WEB-DL DD] ffmpeg | _STATISTICS_WRITING_APP: mkvmerge v103.0 ('The Darkness') 64-bit
+2026-12-18 00:34:36 | [[1/1] Night of the Hunted 2023 1080p WEB-DL DD] ffmpeg | _STATISTICS_WRITING_DATE_UTC: 2026-11-18 01:25:38
+2026-12-18 00:34:36 | [[1/1] Night of the Hunted 2023 1080p WEB-DL DD] ffmpeg | _STATISTICS_TAGS: BPS DURATION NUMBER_OF_FRAMES NUMBER_OF_BYTES
+2026-12-18 00:34:36 | [[1/1] Night of the Hunted 2023 1080p WEB-DL DD] ffmpeg | Stream #0:3(eng): Subtitle: subrip (hearing impaired)
+2026-12-18 00:34:36 | [[1/1] Night of the Hunted 2023 1080p WEB-DL DD] ffmpeg | Metadata:
+2026-12-18 00:34:36 | [[1/1] Night of the Hunted 2023 1080p WEB-DL DD] ffmpeg | title           : English SDH
+2026-12-18 00:34:36 | [[1/1] Night of the Hunted 2023 1080p WEB-DL DD] ffmpeg | BPS             : 36
+2026-12-18 00:34:36 | [[1/1] Night of the Hunted 2023 1080p WEB-DL DD] ffmpeg | DURATION        : 01:30:43.612000000
+2026-12-18 00:34:36 | [[1/1] Night of the Hunted 2023 1080p WEB-DL DD] ffmpeg | NUMBER_OF_FRAMES: 965
+2026-12-18 00:34:36 | [[1/1] Night of the Hunted 2023 1080p WEB-DL DD] ffmpeg | NUMBER_OF_BYTES : 24643
+2026-12-18 00:34:36 | [[1/1] Night of the Hunted 2023 1080p WEB-DL DD] ffmpeg | _STATISTICS_WRITING_APP: mkvmerge v103.0 ('The Darkness') 64-bit
+2026-12-18 00:34:36 | [[1/1] Night of the Hunted 2023 1080p WEB-DL DD] ffmpeg | _STATISTICS_WRITING_DATE_UTC: 2026-11-18 01:25:38
+2026-12-18 00:34:36 | [[1/1] Night of the Hunted 2023 1080p WEB-DL DD] ffmpeg | _STATISTICS_TAGS: BPS DURATION NUMBER_OF_FRAMES NUMBER_OF_BYTES
+2026-12-18 00:34:36 | [[1/1] Night of the Hunted 2023 1080p WEB-DL DD] ffmpeg | frame=    0 fps=0.0 q=0.0 size=       4kB time=00:00:00.22 bitrate= 162.0kbits/s speed=  37x
+2026-12-18 00:35:06 | [[1/1] Night of the Hunted 2023 1080p WEB-DL DD] ffmpeg | frame= 2093 fps= 69 q=19.3 size=   12800kB time=00:01:28.83 bitrate=1180.4kbits/s speed=2.92x
+2026-12-18 00:35:36 | [[1/1] Night of the Hunted 2023 1080p WEB-DL DD] ffmpeg | frame= 3128 fps= 51 q=25.1 size=   20224kB time=00:02:12.09 bitrate=1254.2kbits/s speed=2.17x
+2026-12-18 00:36:07 | [[1/1] Night of the Hunted 2023 1080p WEB-DL DD] ffmpeg | frame= 4323 fps= 48 q=24.6 size=   30208kB time=00:03:01.88 bitrate=1360.5kbits/s speed=   2x
+2026-12-18 00:36:37 | [[1/1] Night of the Hunted 2023 1080p WEB-DL DD] ffmpeg | frame= 6227 fps= 51 q=22.7 size=   44800kB time=00:04:21.28 bitrate=1404.6kbits/s speed=2.16x
+2026-12-18 00:37:07 | [[1/1] Night of the Hunted 2023 1080p WEB-DL DD] ffmpeg | frame= 8039 fps= 53 q=25.5 size=   54528kB time=00:05:36.86 bitrate=1326.0kbits/s speed=2.23x
+2026-12-18 00:37:37 | [[1/1] Night of the Hunted 2023 1080p WEB-DL DD] ffmpeg | frame=10016 fps= 55 q=20.6 size=   69120kB time=00:06:59.42 bitrate=1350.0kbits/s speed=2.31x
+2026-12-18 00:38:07 | [[1/1] Night of the Hunted 2023 1080p WEB-DL DD] ffmpeg | frame=11756 fps= 56 q=26.9 size=   87296kB time=00:08:11.93 bitrate=1453.7kbits/s speed=2.32x
+2026-12-18 00:38:37 | [[1/1] Night of the Hunted 2023 1080p WEB-DL DD] ffmpeg | frame=13249 fps= 55 q=23.9 size=  105216kB time=00:09:14.40 bitrate=1554.7kbits/s speed=2.29x
+2026-12-18 00:39:08 | [[1/1] Night of the Hunted 2023 1080p WEB-DL DD] ffmpeg | frame=14385 fps= 53 q=25.1 size=  122880kB time=00:10:01.60 bitrate=1673.3kbits/s speed=2.21x
+2026-12-18 00:39:38 | [[1/1] Night of the Hunted 2023 1080p WEB-DL DD] ffmpeg | frame=15004 fps= 50 q=20.3 size=  127744kB time=00:10:27.39 bitrate=1668.0kbits/s speed=2.07x
+2026-12-18 00:40:08 | [[1/1] Night of the Hunted 2023 1080p WEB-DL DD] ffmpeg | frame=15860 fps= 48 q=21.3 size=  137984kB time=00:11:03.16 bitrate=1704.5kbits/s speed=1.99x
+2026-12-18 00:40:39 | [[1/1] Night of the Hunted 2023 1080p WEB-DL DD] ffmpeg | frame=16759 fps= 46 q=18.9 size=  148992kB time=00:11:40.60 bitrate=1742.1kbits/s speed=1.93x
+2026-12-18 00:41:09 | [[1/1] Night of the Hunted 2023 1080p WEB-DL DD] ffmpeg | frame=17791 fps= 45 q=25.6 size=  162048kB time=00:12:23.74 bitrate=1784.9kbits/s speed=1.89x
+2026-12-18 00:41:39 | [[1/1] Night of the Hunted 2023 1080p WEB-DL DD] ffmpeg | frame=18748 fps= 44 q=24.3 size=  178176kB time=00:13:03.77 bitrate=1862.3kbits/s speed=1.85x
+2026-12-18 00:42:09 | [[1/1] Night of the Hunted 2023 1080p WEB-DL DD] ffmpeg | frame=19673 fps= 43 q=19.7 size=  191232kB time=00:13:42.24 bitrate=1905.2kbits/s speed=1.81x
+2026-12-18 00:42:40 | [[1/1] Night of the Hunted 2023 1080p WEB-DL DD] ffmpeg | frame=20836 fps= 43 q=24.8 size=  208384kB time=00:14:30.84 bitrate=1960.3kbits/s speed= 1.8x
+2026-12-18 00:43:10 | [[1/1] Night of the Hunted 2023 1080p WEB-DL DD] ffmpeg | frame=21829 fps= 42 q=25.8 size=  220160kB time=00:15:12.19 bitrate=1977.2kbits/s speed=1.77x
+2026-12-18 00:43:40 | [[1/1] Night of the Hunted 2023 1080p WEB-DL DD] ffmpeg | frame=22790 fps= 42 q=26.4 size=  232960kB time=00:15:52.22 bitrate=2004.2kbits/s speed=1.75x
+2026-12-18 00:44:10 | [[1/1] Night of the Hunted 2023 1080p WEB-DL DD] ffmpeg | frame=24099 fps= 42 q=25.9 size=  249344kB time=00:16:46.97 bitrate=2028.5kbits/s speed=1.75x
+2026-12-18 00:44:41 | [[1/1] Night of the Hunted 2023 1080p WEB-DL DD] ffmpeg | frame=25198 fps= 42 q=22.9 size=  263936kB time=00:17:32.73 bitrate=2053.9kbits/s speed=1.74x
+2026-12-18 00:45:11 | [[1/1] Night of the Hunted 2023 1080p WEB-DL DD] ffmpeg | frame=26431 fps= 42 q=23.1 size=  279296kB time=00:18:24.09 bitrate=2072.3kbits/s speed=1.74x
+2026-12-18 00:45:41 | [[1/1] Night of the Hunted 2023 1080p WEB-DL DD] ffmpeg | frame=27773 fps= 42 q=24.5 size=  293376kB time=00:19:20.16 bitrate=2071.6kbits/s speed=1.74x
+2026-12-18 00:46:12 | [[1/1] Night of the Hunted 2023 1080p WEB-DL DD] ffmpeg | frame=29057 fps= 42 q=19.5 size=  307712kB time=00:20:13.69 bitrate=2076.9kbits/s speed=1.74x
+2026-12-18 00:46:42 | [[1/1] Night of the Hunted 2023 1080p WEB-DL DD] ffmpeg | frame=30119 fps= 41 q=19.4 size=  322560kB time=00:20:58.01 bitrate=2100.5kbits/s speed=1.73x
+2026-12-18 00:47:12 | [[1/1] Night of the Hunted 2023 1080p WEB-DL DD] ffmpeg | frame=30924 fps= 41 q=19.7 size=  333056kB time=00:21:31.55 bitrate=2112.5kbits/s speed=1.71x
+2026-12-18 00:47:42 | [[1/1] Night of the Hunted 2023 1080p WEB-DL DD] ffmpeg | frame=31660 fps= 40 q=21.6 size=  346624kB time=00:22:02.14 bitrate=2147.7kbits/s speed=1.68x
+2026-12-18 00:48:12 | [[1/1] Night of the Hunted 2023 1080p WEB-DL DD] ffmpeg | frame=32526 fps= 40 q=25.8 size=  364544kB time=00:22:38.36 bitrate=2198.5kbits/s speed=1.66x
+2026-12-18 00:48:43 | [[1/1] Night of the Hunted 2023 1080p WEB-DL DD] ffmpeg | frame=34159 fps= 40 q=18.2 size=  375552kB time=00:23:46.46 bitrate=2156.7kbits/s speed=1.68x
+2026-12-18 00:49:13 | [[1/1] Night of the Hunted 2023 1080p WEB-DL DD] ffmpeg | frame=35635 fps= 41 q=24.9 size=  386048kB time=00:24:47.96 bitrate=2125.4kbits/s speed= 1.7x
+2026-12-18 00:49:43 | [[1/1] Night of the Hunted 2023 1080p WEB-DL DD] ffmpeg | frame=37202 fps= 41 q=23.0 size=  395520kB time=00:25:53.53 bitrate=2085.6kbits/s speed=1.71x
+2026-12-18 00:50:13 | [[1/1] Night of the Hunted 2023 1080p WEB-DL DD] ffmpeg | frame=38537 fps= 41 q=20.1 size=  405248kB time=00:26:49.12 bitrate=2063.1kbits/s speed=1.72x
+2026-12-18 00:50:43 | [[1/1] Night of the Hunted 2023 1080p WEB-DL DD] ffmpeg | frame=40013 fps= 41 q=17.5 size=  418048kB time=00:27:50.68 bitrate=2049.8kbits/s speed=1.73x
+2026-12-18 00:51:14 | [[1/1] Night of the Hunted 2023 1080p WEB-DL DD] ffmpeg | frame=41366 fps= 41 q=22.4 size=  424448kB time=00:28:47.23 bitrate=2013.1kbits/s speed=1.73x
+2026-12-18 00:51:44 | [[1/1] Night of the Hunted 2023 1080p WEB-DL DD] ffmpeg | frame=42637 fps= 41 q=23.4 size=  432896kB time=00:29:40.03 bitrate=1992.3kbits/s speed=1.73x
+2026-12-18 00:52:14 | [[1/1] Night of the Hunted 2023 1080p WEB-DL DD] ffmpeg | frame=43825 fps= 41 q=24.2 size=  441856kB time=00:30:29.63 bitrate=1978.4kbits/s speed=1.73x
+2026-12-18 00:52:44 | [[1/1] Night of the Hunted 2023 1080p WEB-DL DD] ffmpeg | frame=45428 fps= 42 q=22.5 size=  453376kB time=00:31:36.64 bitrate=1958.2kbits/s speed=1.74x
+2026-12-18 00:53:15 | [[1/1] Night of the Hunted 2023 1080p WEB-DL DD] ffmpeg | frame=47114 fps= 42 q=19.3 size=  465152kB time=00:32:46.75 bitrate=1937.5kbits/s speed=1.76x
+2026-12-18 00:53:45 | [[1/1] Night of the Hunted 2023 1080p WEB-DL DD] ffmpeg | frame=48568 fps= 42 q=23.2 size=  478208kB time=00:33:47.55 bitrate=1932.1kbits/s speed=1.76x
+2026-12-18 00:54:15 | [[1/1] Night of the Hunted 2023 1080p WEB-DL DD] ffmpeg | frame=49777 fps= 42 q=19.5 size=  486656kB time=00:34:37.88 bitrate=1918.6kbits/s speed=1.76x
+2026-12-18 00:54:46 | [[1/1] Night of the Hunted 2023 1080p WEB-DL DD] ffmpeg | frame=51706 fps= 43 q=24.2 size=  497408kB time=00:35:58.40 bitrate=1887.9kbits/s speed=1.78x
+2026-12-18 00:55:16 | [[1/1] Night of the Hunted 2023 1080p WEB-DL DD] ffmpeg | frame=53540 fps= 43 q=24.9 size=  508672kB time=00:37:14.75 bitrate=1864.7kbits/s speed= 1.8x
+2026-12-18 00:55:46 | [[1/1] Night of the Hunted 2023 1080p WEB-DL DD] ffmpeg | frame=55215 fps= 43 q=21.6 size=  518912kB time=00:38:24.80 bitrate=1844.4kbits/s speed=1.81x
+2026-12-18 00:56:16 | [[1/1] Night of the Hunted 2023 1080p WEB-DL DD] ffmpeg | frame=57002 fps= 44 q=22.3 size=  530944kB time=00:39:39.13 bitrate=1828.2kbits/s speed=1.83x
+2026-12-18 00:56:46 | [[1/1] Night of the Hunted 2023 1080p WEB-DL DD] ffmpeg | frame=58408 fps= 44 q=25.8 size=  540416kB time=00:40:37.95 bitrate=1815.9kbits/s speed=1.83x
+2026-12-18 00:57:17 | [[1/1] Night of the Hunted 2023 1080p WEB-DL DD] ffmpeg | frame=60658 fps= 45 q=25.3 size=  554240kB time=00:42:11.77 bitrate=1793.3kbits/s speed=1.86x
+2026-12-18 00:57:47 | [[1/1] Night of the Hunted 2023 1080p WEB-DL DD] ffmpeg | frame=62774 fps= 45 q=25.1 size=  568320kB time=00:43:39.87 bitrate=1777.1kbits/s speed=1.88x
+2026-12-18 00:58:17 | [[1/1] Night of the Hunted 2023 1080p WEB-DL DD] ffmpeg | frame=64872 fps= 46 q=19.2 size=  581632kB time=00:45:07.48 bitrate=1759.8kbits/s speed= 1.9x
+2026-12-18 00:58:47 | [[1/1] Night of the Hunted 2023 1080p WEB-DL DD] ffmpeg | frame=66942 fps= 46 q=22.2 size=  594688kB time=00:46:33.79 bitrate=1743.8kbits/s speed=1.92x
+2026-12-18 00:59:18 | [[1/1] Night of the Hunted 2023 1080p WEB-DL DD] ffmpeg | frame=68899 fps= 46 q=19.2 size=  608768kB time=00:47:55.36 bitrate=1734.4kbits/s speed=1.94x
+2026-12-18 00:59:48 | [[1/1] Night of the Hunted 2023 1080p WEB-DL DD] ffmpeg | frame=70253 fps= 46 q=22.7 size=  618496kB time=00:48:51.93 bitrate=1728.1kbits/s speed=1.94x
+2026-12-18 01:00:18 | [[1/1] Night of the Hunted 2023 1080p WEB-DL DD] ffmpeg | frame=71707 fps= 46 q=20.4 size=  629248kB time=00:49:52.54 bitrate=1722.5kbits/s speed=1.94x
+2026-12-18 01:00:48 | [[1/1] Night of the Hunted 2023 1080p WEB-DL DD] ffmpeg | frame=73452 fps= 47 q=18.2 size=  639744kB time=00:51:05.56 bitrate=1709.6kbits/s speed=1.95x
+2026-12-18 01:01:16 | [1/1] Night of the Hunted 2023 1080p WEB-DL DD FAILED | 10 bitrate=1700.9kbits/s speed=1.96x | frame=74871 fps= 47 q=27.0 size=  648448kB time=00:52:04.64 bitrate=1700.1kbits/s speed=1.96x | frame=74897 fps= 47 q=24.8 size=  648448kB time=00:52:05.63 bitrate=1699.5kbits/s speed=1.96x | frame=74922 fps= 47 q=23.1 size=  648448kB time=00:52:06.68 bitrate=1698.9kbits/s speed=1.96x | frame=74946 fps= 47 q=19.4 size=  648448kB time=00:52:07.64 bitrate=1698.4kbits/s speed=1.96x | frame=74978 fps= 47 q=23.8 size=  648448kB time=00:52:09.12 bitrate=1697.6kbits/s speed=1.96x | frame=75010 fps= 47 q=24.7 size=  648448kB time=00:52:10.43 bitrate=1696.9kbits/s speed=1.96x | frame=75046 fps= 47 q=24.0 size=  648448kB time=00:52:11.87 bitrate=1696.1kbits/s speed=1.96x | frame=75081 fps= 47 q=19.1 size=  649984kB time=00:52:13.40 bitrate=1699.3kbits/s speed=1.96x | frame=75112 fps= 47 q=21.9 size=  650240kB time=00:52:14.65 bitrate=1699.3kbits/s speed=1.96x
+2026-12-18 01:01:16 | [1/1] Night of the Hunted 2023 1080p WEB-DL DD SYSTEM | total        used        free      shared  buff/cache   available // Mem:           15992         878       12477          46        2961       15113 // Swap:           4094           0        4094
+2026-12-18 01:01:16 | [1/1] Night of the Hunted 2023 1080p WEB-DL DD SYSTEM | Filesystem      Size  Used Avail Use% Mounted on // /dev/root       145G   61G   84G  43% /
+2026-12-18 01:01:16 | ALL DONE | FAILED: encode Night of the Hunted 2023 1080p WEB-DL DDP5 1 H 264-NoRBiT.mkv
+2026-12-18 01:01:16 | UPLOAD START run50193281762_20261218_010116_encode.txt (0.02 MB)
+2026-12-18 01:01:17 | UPLOADED run50193281762_20261218_010116_encode.txt | {"success":true,"message":"","data":{"url":"https:\/\/filemirage.com\/file\/lkvneved"}}
+2026-12-18 01:01:17 | UPLOAD START run50193281762_20261218_010116_events.txt (0.00 MB)
+2026-12-18 01:01:17 | UPLOADED run50193281762_20261218_010116_events.txt | {"success":true,"message":"","data":{"url":"https:\/\/filemirage.com\/file\/0osstpsz"}}
+2026-12-18 01:01:17 | UPLOAD START run50193281762_20261218_010116_dates.json (0.00 MB)
+2026-12-18 01:01:18 | UPLOADED run50193281762_20261218_010116_dates.json | {"success":true,"message":"","data":{"url":"https:\/\/filemirage.com\/file\/y4w5p3qd"}}
