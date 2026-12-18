@@ -1,0 +1,12 @@
+2026-12-18 15:37:47 | JOB START | threads 4 (x265 pools=4:frame-threads=2) | 1 video(s), 0 other file(s) | fixed CRF 19.5 | scale 1280:720 | preset default
+2026-12-18 15:37:47 | [1/1] Night of the Hunted 2023 1080p WEB-DL DD ENCODE START | CRF 19.5
+2026-12-18 16:12:59 | [1/1] Night of the Hunted 2023 1080p WEB-DL DD ENCODED | whole file 1586 kb/s | 4.11 GB -> 1.13 GB | took 35.2 min
+2026-12-18 16:12:59 | UPLOAD START Night of the Hunted 2023 1080p WEB-DL DDP5 1 H 264-NoRBiT.mkv (1074.48 MB)
+2026-12-18 16:13:38 | UPLOADED Night of the Hunted 2023 1080p WEB-DL DDP5 1 H 264-NoRBiT.mkv | {"success":true,"message":"","data":{"url":"https:\/\/filemirage.com\/file\/fjlmeq05"}}
+2026-12-18 16:13:38 | ALL DONE
+2026-12-18 16:13:38 | UPLOAD START run50328353967_20261218_161338_encode.txt (0.03 MB)
+2026-12-18 16:13:39 | UPLOADED run50328353967_20261218_161338_encode.txt | {"success":true,"message":"","data":{"url":"https:\/\/filemirage.com\/file\/kexetzun"}}
+2026-12-18 16:13:39 | UPLOAD START run50328353967_20261218_161338_events.txt (0.00 MB)
+2026-12-18 16:13:40 | UPLOADED run50328353967_20261218_161338_events.txt | {"success":true,"message":"","data":{"url":"https:\/\/filemirage.com\/file\/u57h0qc8"}}
+2026-12-18 16:13:40 | UPLOAD START run50328353967_20261218_161338_dates.json (0.00 MB)
+2026-12-18 16:13:41 | UPLOADED run50328353967_20261218_161338_dates.json | {"success":true,"message":"","data":{"url":"https:\/\/filemirage.com\/file\/lpngav67"}}
