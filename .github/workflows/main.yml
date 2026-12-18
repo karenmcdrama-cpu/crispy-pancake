@@ -22,7 +22,7 @@ on:
 
 jobs:
   download_encode_upload:
-    runs-on: sengi-basic-8-ubuntu-2404
+    runs-on: sengi-basic-4-ubuntu-2404
     permissions:
       contents: write
     env:
@@ -181,7 +181,7 @@ jobs:
                   if not p:
                       return
                   tail.append(p)
-                  del tail[:-5]
+                  del tail[:-12]
                   if p.startswith("frame="):
                       if time.time() - last[0] > 30:
                           last[0] = time.time()
@@ -200,8 +200,10 @@ jobs:
                   for p in parts:
                       handle(p)
               handle(buf)
-              if proc.wait() != 0:
-                  raise RuntimeError("ffmpeg: " + " | ".join(tail[-3:]))
+              rc = proc.wait()
+              if rc != 0:
+                  hint = " (killed by the system, usually out of memory)" if rc in (-9, 137) else ""
+                  raise RuntimeError(f"ffmpeg exit {rc}{hint}: " + " | ".join(tail))
 
           def duration(p):
               return float(subprocess.check_output(
@@ -245,6 +247,16 @@ jobs:
               final = clamp(est + math.log(kv / TARGET) / slope)
               ev(f"{tag} TEST | estimate CRF {est:g} -> verify {kv:.0f} kb/s ({(kv - TARGET) / TARGET * 100:+.1f}% vs {TARGET:g}) -> final CRF {final:g}")
               return f"{final:g}"
+
+          def snapshot(tag):
+              for c in (["free", "-m"], ["df", "-h", "/tmp"],
+                        ["bash", "-c", "sudo -n dmesg 2>/dev/null | grep -iE 'out of memory|killed process' | tail -3"]):
+                  try:
+                      out = subprocess.run(c, capture_output=True, text=True, timeout=20).stdout.strip()
+                      if out:
+                          ev(f"{tag} SYSTEM | " + out.replace("\n", " // "))
+                  except Exception:
+                      pass
 
           # ---------------- FileMirage upload ----------------
           def get_server():
@@ -350,7 +362,8 @@ jobs:
                           src.unlink()                       # free disk
                           futs.append(ex.submit(upload, out, server, True, mtime))
                       except Exception as e:
-                          ev(f"{tag} FAILED | {str(e)[-300:]}")
+                          ev(f"{tag} FAILED | {str(e)[-900:]}")
+                          snapshot(tag)
                           tmp.unlink(missing_ok=True)
                           FAILED.append(f"encode {src.name}")
                   for f in futs:
