@@ -1,0 +1,16 @@
+2026-12-18 22:09:39 | JOB START | threads 3 (x265 pools=3:frame-threads=2) | 1 video(s), 0 other file(s) | per-video CRF test, target 990 kb/s | scale 1280:720 | preset default
+2026-12-18 22:24:53 | [1/1] The.Santa.Clause.3.The.Escape.Clause.200 TEST | CRF 23: 1655 kb/s | CRF 26: 1101 kb/s | 12.69% less bitrate per CRF point
+2026-12-18 22:31:02 | [1/1] The.Santa.Clause.3.The.Escape.Clause.200 TEST | estimate CRF 26.8 -> verify 996 kb/s (+0.6% vs 990) -> final CRF 26.8
+2026-12-18 22:31:02 | [1/1] The.Santa.Clause.3.The.Escape.Clause.200 ENCODE START | CRF 26.8
+2026-12-18 23:25:51 | [1/1] The.Santa.Clause.3.The.Escape.Clause.200 ENCODED | whole file 1699 kb/s | 4.39 GB -> 1.17 GB | took 54.8 min
+2026-12-18 23:25:51 | UPLOAD START The.Santa.Clause.3.The.Escape.Clause.2006.1080p.BluRay.DDP.5.1.x265-EDGE2020.mkv (1117.53 MB)
+2026-12-18 23:26:39 | UPLOADED The.Santa.Clause.3.The.Escape.Clause.2006.1080p.BluRay.DDP.5.1.x265-EDGE2020.mkv (1117.53 MB)
+2026-12-18 23:26:39 | ALL DONE
+2026-12-18 23:26:39 | UPLOAD START logs/run50398518964_20261218_232639_encode.txt (0.05 MB)
+2026-12-18 23:26:40 | UPLOADED logs/run50398518964_20261218_232639_encode.txt (0.05 MB)
+2026-12-18 23:26:40 | UPLOAD START logs/run50398518964_20261218_232639_events.txt (0.00 MB)
+2026-12-18 23:26:40 | UPLOADED logs/run50398518964_20261218_232639_events.txt (0.00 MB)
+2026-12-18 23:26:40 | UPLOAD START logs/run50398518964_20261218_232639_test.txt (2.13 MB)
+2026-12-18 23:26:41 | UPLOADED logs/run50398518964_20261218_232639_test.txt (2.13 MB)
+2026-12-18 23:26:41 | UPLOAD START logs/run50398518964_20261218_232639_dates.json (0.00 MB)
+2026-12-18 23:26:42 | UPLOADED logs/run50398518964_20261218_232639_dates.json (0.00 MB)

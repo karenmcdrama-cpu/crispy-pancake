@@ -1,0 +1,347 @@
+2026-12-18 22:09:39 | JOB START | threads 3 (x265 pools=3:frame-threads=2) | 1 video(s), 0 other file(s) | per-video CRF test, target 990 kb/s | scale 1280:720 | preset default
+2026-12-18 22:24:53 | [1/1] The.Santa.Clause.3.The.Escape.Clause.200 TEST | CRF 23: 1655 kb/s | CRF 26: 1101 kb/s | 12.69% less bitrate per CRF point
+2026-12-18 22:31:02 | [1/1] The.Santa.Clause.3.The.Escape.Clause.200 TEST | estimate CRF 26.8 -> verify 996 kb/s (+0.6% vs 990) -> final CRF 26.8
+2026-12-18 22:31:02 | [1/1] The.Santa.Clause.3.The.Escape.Clause.200 ENCODE START | CRF 26.8
+2026-12-18 22:31:03 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | [matroska,webm @ 0x55f31ec4af80] Could not find codec parameters for stream 2 (Subtitle: hdmv_pgs_subtitle (pgssub)): unspecified size
+2026-12-18 22:31:03 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | Consider increasing the value for the 'analyzeduration' (0) and 'probesize' (5000000) options
+2026-12-18 22:31:03 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | Input #0, matroska,webm, from '/tmp/filemirage_work/extracted/The.Santa.Clause.3.The.Escape.Clause.2006.1080p.BluRay.DDP.5.1.x265-EDGE2020.mkv':
+2026-12-18 22:31:03 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | Metadata:
+2026-12-18 22:31:03 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | encoder         : libebml v1.4.5 + libmatroska v1.7.1
+2026-12-18 22:31:03 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | creation_time   : 2024-03-31T00:25:39.000000Z
+2026-12-18 22:31:03 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | Duration: 01:31:56.77, start: 0.000000, bitrate: 6367 kb/s
+2026-12-18 22:31:03 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | Chapters:
+2026-12-18 22:31:03 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | Chapter #0:0: start 0.000000, end 351.810000
+2026-12-18 22:31:03 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | Metadata:
+2026-12-18 22:31:03 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | title           : False Alarm
+2026-12-18 22:31:03 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | Chapter #0:1: start 351.810000, end 561.519000
+2026-12-18 22:31:03 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | Metadata:
+2026-12-18 22:31:03 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | title           : The Secret of Santa
+2026-12-18 22:31:03 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | Chapter #0:2: start 561.519000, end 879.545000
+2026-12-18 22:31:03 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | Metadata:
+2026-12-18 22:31:03 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | title           : Council Meeting
+2026-12-18 22:31:03 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | Chapter #0:3: start 879.545000, end 1093.175000
+2026-12-18 22:31:03 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | Metadata:
+2026-12-18 22:31:03 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | title           : Visit From Uncle Scott
+2026-12-18 22:31:03 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | Chapter #0:4: start 1093.175000, end 1299.423000
+2026-12-18 22:31:03 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | Metadata:
+2026-12-18 22:31:03 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | title           : The Escape Clause
+2026-12-18 22:31:03 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | Chapter #0:5: start 1299.423000, end 1586.293000
+2026-12-18 22:31:03 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | Metadata:
+2026-12-18 22:31:03 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | title           : The in-Laws
+2026-12-18 22:31:03 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | Chapter #0:6: start 1586.293000, end 1802.801000
+2026-12-18 22:31:03 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | Metadata:
+2026-12-18 22:31:03 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | title           : "Welcome to Canada, Eh!"
+2026-12-18 22:31:03 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | Chapter #0:7: start 1802.801000, end 1977.392000
+2026-12-18 22:31:03 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | Metadata:
+2026-12-18 22:31:03 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | title           : Lucy Meets Jack Frost
+2026-12-18 22:31:03 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | Chapter #0:8: start 1977.392000, end 2623.412000
+2026-12-18 22:31:03 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | Metadata:
+2026-12-18 22:31:03 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | title           : Jack Stirring Up Trouble
+2026-12-18 22:31:03 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | Chapter #0:9: start 2623.412000, end 2922.670000
+2026-12-18 22:31:03 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | Metadata:
+2026-12-18 22:31:03 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | title           : The Hall of Snow Globes
+2026-12-18 22:31:03 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | Chapter #0:10: start 2922.670000, end 3025.105000
+2026-12-18 22:31:03 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | Metadata:
+2026-12-18 22:31:03 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | title           : Lucy Catches Jack
+2026-12-18 22:31:03 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | Chapter #0:11: start 3025.105000, end 3269.933000
+2026-12-18 22:31:03 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | Metadata:
+2026-12-18 22:31:03 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | title           : Tree Topper
+2026-12-18 22:31:03 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | Chapter #0:12: start 3269.933000, end 3456.912000
+2026-12-18 22:31:03 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | Metadata:
+2026-12-18 22:31:03 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | title           : Jack's Gift to Santa
+2026-12-18 22:31:03 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | Chapter #0:13: start 3456.912000, end 3637.634000
+2026-12-18 22:31:03 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | Metadata:
+2026-12-18 22:31:03 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | title           : Christmas Eve...Now
+2026-12-18 22:31:03 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | Chapter #0:14: start 3637.634000, end 4000.747000
+2026-12-18 22:31:03 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | Metadata:
+2026-12-18 22:31:03 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | title           : The North Pole Resort
+2026-12-18 22:31:03 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | Chapter #0:15: start 4000.747000, end 4231.853000
+2026-12-18 22:31:03 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | Metadata:
+2026-12-18 22:31:03 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | title           : Lucy Helps Scott
+2026-12-18 22:31:03 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | Chapter #0:16: start 4231.853000, end 4488.901000
+2026-12-18 22:31:03 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | Metadata:
+2026-12-18 22:31:03 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | title           : Scott Crashes Santa's Show
+2026-12-18 22:31:03 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | Chapter #0:17: start 4488.901000, end 4741.111000
+2026-12-18 22:31:03 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | Metadata:
+2026-12-18 22:31:03 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | title           : Secret Disclosed
+2026-12-18 22:31:03 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | Chapter #0:18: start 4741.111000, end 5017.554000
+2026-12-18 22:31:03 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | Metadata:
+2026-12-18 22:31:03 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | title           : Warm Hugs
+2026-12-18 22:31:03 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | Chapter #0:19: start 5017.554000, end 5516.768000
+2026-12-18 22:31:03 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | Metadata:
+2026-12-18 22:31:03 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | title           : Baby Claus Is Coming / End Credits
+2026-12-18 22:31:03 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | Stream #0:0: Video: hevc (Main 10), yuv420p10le(tv), 1920x1040, SAR 1:1 DAR 24:13, 23.98 fps, 23.98 tbr, 1k tbn (default)
+2026-12-18 22:31:03 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | Metadata:
+2026-12-18 22:31:03 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | BPS             : 5711970
+2026-12-18 22:31:03 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | DURATION        : 01:31:56.761000000
+2026-12-18 22:31:03 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | NUMBER_OF_FRAMES: 132270
+2026-12-18 22:31:03 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | NUMBER_OF_BYTES : 3938946859
+2026-12-18 22:31:03 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | _STATISTICS_WRITING_APP: mkvmerge v83.0 ('Circle Of Friends') 64-bit
+2026-12-18 22:31:03 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | _STATISTICS_WRITING_DATE_UTC: 2024-03-31 00:25:39
+2026-12-18 22:31:03 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | _STATISTICS_TAGS: BPS DURATION NUMBER_OF_FRAMES NUMBER_OF_BYTES
+2026-12-18 22:31:03 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | Stream #0:1(eng): Audio: eac3, 48000 Hz, 5.1(side), fltp, 640 kb/s (default)
+2026-12-18 22:31:03 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | Metadata:
+2026-12-18 22:31:03 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | title           : Dolby Digital Plus / 5.1 / 48 kHz / 640 kbps
+2026-12-18 22:31:03 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | BPS             : 640000
+2026-12-18 22:31:03 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | DURATION        : 01:31:56.768000000
+2026-12-18 22:31:03 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | NUMBER_OF_FRAMES: 172399
+2026-12-18 22:31:03 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | NUMBER_OF_BYTES : 441341440
+2026-12-18 22:31:03 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | _STATISTICS_WRITING_APP: mkvmerge v83.0 ('Circle Of Friends') 64-bit
+2026-12-18 22:31:03 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | _STATISTICS_WRITING_DATE_UTC: 2024-03-31 00:25:39
+2026-12-18 22:31:03 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | _STATISTICS_TAGS: BPS DURATION NUMBER_OF_FRAMES NUMBER_OF_BYTES
+2026-12-18 22:31:03 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | Stream #0:2(eng): Subtitle: hdmv_pgs_subtitle (default) (hearing impaired)
+2026-12-18 22:31:03 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | Metadata:
+2026-12-18 22:31:03 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | title           : SHD
+2026-12-18 22:31:03 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | BPS             : 45194
+2026-12-18 22:31:03 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | DURATION        : 01:31:11.550000000
+2026-12-18 22:31:03 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | NUMBER_OF_FRAMES: 3268
+2026-12-18 22:31:03 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | NUMBER_OF_BYTES : 30910464
+2026-12-18 22:31:03 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | _STATISTICS_WRITING_APP: mkvmerge v83.0 ('Circle Of Friends') 64-bit
+2026-12-18 22:31:03 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | _STATISTICS_WRITING_DATE_UTC: 2024-03-31 00:25:39
+2026-12-18 22:31:03 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | _STATISTICS_TAGS: BPS DURATION NUMBER_OF_FRAMES NUMBER_OF_BYTES
+2026-12-18 22:31:03 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | Stream mapping:
+2026-12-18 22:31:03 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | Stream #0:0 -> #0:0 (hevc (native) -> hevc (libx265))
+2026-12-18 22:31:03 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | Stream #0:1 -> #0:1 (copy)
+2026-12-18 22:31:03 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | Stream #0:2 -> #0:2 (copy)
+2026-12-18 22:31:03 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | x265 [info]: HEVC encoder version 3.5+1-f0c1022b6
+2026-12-18 22:31:03 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | x265 [info]: build info [Linux][GCC 13.2.0][64 bit] 10bit
+2026-12-18 22:31:03 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | x265 [info]: using cpu capabilities: MMX2 SSE2Fast LZCNT SSSE3 SSE4.2 AVX FMA3 BMI2 AVX2
+2026-12-18 22:31:03 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | x265 [info]: Main 10 profile, Level-3.1 (Main tier)
+2026-12-18 22:31:03 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | x265 [info]: Thread pool created using 3 threads
+2026-12-18 22:31:03 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | x265 [info]: Slices                              : 1
+2026-12-18 22:31:03 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | x265 [info]: frame threads / pool features       : 2 / wpp(12 rows)
+2026-12-18 22:31:03 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | x265 [info]: Coding QT: max CU size, min CU size : 64 / 8
+2026-12-18 22:31:03 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | x265 [info]: Residual QT: max TU size, max depth : 32 / 1 inter / 1 intra
+2026-12-18 22:31:03 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | x265 [info]: ME / range / subpel / merge         : hex / 57 / 2 / 3
+2026-12-18 22:31:03 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | x265 [info]: Keyframe min / max / scenecut / bias  : 23 / 250 / 40 / 5.00
+2026-12-18 22:31:03 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | x265 [info]: Lookahead / bframes / badapt        : 20 / 4 / 2
+2026-12-18 22:31:03 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | x265 [info]: b-pyramid / weightp / weightb       : 1 / 1 / 0
+2026-12-18 22:31:03 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | x265 [info]: References / ref-limit  cu / depth  : 3 / off / on
+2026-12-18 22:31:03 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | x265 [info]: AQ: mode / str / qg-size / cu-tree  : 2 / 1.0 / 32 / 1
+2026-12-18 22:31:03 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | x265 [info]: Rate Control / qCompress            : CRF-26.8 / 0.60
+2026-12-18 22:31:03 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | x265 [info]: tools: rd=3 psy-rd=2.00 early-skip rskip mode=1 signhide tmvp
+2026-12-18 22:31:03 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | x265 [info]: tools: b-intra strong-intra-smoothing lslices=4 deblock sao
+2026-12-18 22:31:03 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | Output #0, matroska, to '/tmp/filemirage_work/tmp/The.Santa.Clause.3.The.Escape.Clause.2006.1080p.BluRay.DDP.5.1.x265-EDGE2020.mkv':
+2026-12-18 22:31:03 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | Metadata:
+2026-12-18 22:31:03 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | encoder         : Lavf60.16.100
+2026-12-18 22:31:03 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | Chapters:
+2026-12-18 22:31:03 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | Chapter #0:0: start 0.000000, end 351.810000
+2026-12-18 22:31:03 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | Metadata:
+2026-12-18 22:31:03 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | title           : False Alarm
+2026-12-18 22:31:03 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | Chapter #0:1: start 351.810000, end 561.519000
+2026-12-18 22:31:03 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | Metadata:
+2026-12-18 22:31:03 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | title           : The Secret of Santa
+2026-12-18 22:31:03 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | Chapter #0:2: start 561.519000, end 879.545000
+2026-12-18 22:31:03 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | Metadata:
+2026-12-18 22:31:03 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | title           : Council Meeting
+2026-12-18 22:31:03 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | Chapter #0:3: start 879.545000, end 1093.175000
+2026-12-18 22:31:03 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | Metadata:
+2026-12-18 22:31:03 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | title           : Visit From Uncle Scott
+2026-12-18 22:31:03 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | Chapter #0:4: start 1093.175000, end 1299.423000
+2026-12-18 22:31:03 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | Metadata:
+2026-12-18 22:31:03 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | title           : The Escape Clause
+2026-12-18 22:31:03 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | Chapter #0:5: start 1299.423000, end 1586.293000
+2026-12-18 22:31:03 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | Metadata:
+2026-12-18 22:31:03 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | title           : The in-Laws
+2026-12-18 22:31:03 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | Chapter #0:6: start 1586.293000, end 1802.801000
+2026-12-18 22:31:03 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | Metadata:
+2026-12-18 22:31:03 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | title           : "Welcome to Canada, Eh!"
+2026-12-18 22:31:03 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | Chapter #0:7: start 1802.801000, end 1977.392000
+2026-12-18 22:31:03 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | Metadata:
+2026-12-18 22:31:03 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | title           : Lucy Meets Jack Frost
+2026-12-18 22:31:03 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | Chapter #0:8: start 1977.392000, end 2623.412000
+2026-12-18 22:31:03 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | Metadata:
+2026-12-18 22:31:03 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | title           : Jack Stirring Up Trouble
+2026-12-18 22:31:03 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | Chapter #0:9: start 2623.412000, end 2922.670000
+2026-12-18 22:31:03 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | Metadata:
+2026-12-18 22:31:03 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | title           : The Hall of Snow Globes
+2026-12-18 22:31:03 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | Chapter #0:10: start 2922.670000, end 3025.105000
+2026-12-18 22:31:03 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | Metadata:
+2026-12-18 22:31:03 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | title           : Lucy Catches Jack
+2026-12-18 22:31:03 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | Chapter #0:11: start 3025.105000, end 3269.933000
+2026-12-18 22:31:03 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | Metadata:
+2026-12-18 22:31:03 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | title           : Tree Topper
+2026-12-18 22:31:03 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | Chapter #0:12: start 3269.933000, end 3456.912000
+2026-12-18 22:31:03 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | Metadata:
+2026-12-18 22:31:03 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | title           : Jack's Gift to Santa
+2026-12-18 22:31:03 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | Chapter #0:13: start 3456.912000, end 3637.634000
+2026-12-18 22:31:03 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | Metadata:
+2026-12-18 22:31:03 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | title           : Christmas Eve...Now
+2026-12-18 22:31:03 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | Chapter #0:14: start 3637.634000, end 4000.747000
+2026-12-18 22:31:03 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | Metadata:
+2026-12-18 22:31:03 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | title           : The North Pole Resort
+2026-12-18 22:31:03 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | Chapter #0:15: start 4000.747000, end 4231.853000
+2026-12-18 22:31:03 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | Metadata:
+2026-12-18 22:31:03 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | title           : Lucy Helps Scott
+2026-12-18 22:31:03 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | Chapter #0:16: start 4231.853000, end 4488.901000
+2026-12-18 22:31:03 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | Metadata:
+2026-12-18 22:31:03 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | title           : Scott Crashes Santa's Show
+2026-12-18 22:31:03 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | Chapter #0:17: start 4488.901000, end 4741.111000
+2026-12-18 22:31:03 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | Metadata:
+2026-12-18 22:31:03 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | title           : Secret Disclosed
+2026-12-18 22:31:03 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | Chapter #0:18: start 4741.111000, end 5017.554000
+2026-12-18 22:31:03 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | Metadata:
+2026-12-18 22:31:03 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | title           : Warm Hugs
+2026-12-18 22:31:03 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | Chapter #0:19: start 5017.554000, end 5516.768000
+2026-12-18 22:31:03 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | Metadata:
+2026-12-18 22:31:03 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | title           : Baby Claus Is Coming / End Credits
+2026-12-18 22:31:03 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | Stream #0:0: Video: hevc, yuv420p10le(tv, progressive), 1280x720 [SAR 27:26 DAR 24:13], q=2-31, 23.98 fps, 1k tbn (default)
+2026-12-18 22:31:03 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | Metadata:
+2026-12-18 22:31:03 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | BPS             : 5711970
+2026-12-18 22:31:03 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | DURATION        : 01:31:56.761000000
+2026-12-18 22:31:03 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | NUMBER_OF_FRAMES: 132270
+2026-12-18 22:31:03 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | NUMBER_OF_BYTES : 3938946859
+2026-12-18 22:31:03 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | _STATISTICS_WRITING_APP: mkvmerge v83.0 ('Circle Of Friends') 64-bit
+2026-12-18 22:31:03 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | _STATISTICS_WRITING_DATE_UTC: 2024-03-31 00:25:39
+2026-12-18 22:31:03 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | _STATISTICS_TAGS: BPS DURATION NUMBER_OF_FRAMES NUMBER_OF_BYTES
+2026-12-18 22:31:03 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | encoder         : Lavc60.31.102 libx265
+2026-12-18 22:31:03 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | Side data:
+2026-12-18 22:31:03 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | cpb: bitrate max/min/avg: 0/0/0 buffer size: 0 vbv_delay: N/A
+2026-12-18 22:31:03 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | Stream #0:1(eng): Audio: eac3 ([0] [0][0] / 0x2000), 48000 Hz, 5.1(side), fltp, 640 kb/s (default)
+2026-12-18 22:31:03 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | Metadata:
+2026-12-18 22:31:03 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | title           : Dolby Digital Plus / 5.1 / 48 kHz / 640 kbps
+2026-12-18 22:31:03 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | BPS             : 640000
+2026-12-18 22:31:03 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | DURATION        : 01:31:56.768000000
+2026-12-18 22:31:03 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | NUMBER_OF_FRAMES: 172399
+2026-12-18 22:31:03 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | NUMBER_OF_BYTES : 441341440
+2026-12-18 22:31:03 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | _STATISTICS_WRITING_APP: mkvmerge v83.0 ('Circle Of Friends') 64-bit
+2026-12-18 22:31:03 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | _STATISTICS_WRITING_DATE_UTC: 2024-03-31 00:25:39
+2026-12-18 22:31:03 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | _STATISTICS_TAGS: BPS DURATION NUMBER_OF_FRAMES NUMBER_OF_BYTES
+2026-12-18 22:31:03 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | Stream #0:2(eng): Subtitle: hdmv_pgs_subtitle ([255][255][255][255] / 0xFFFFFFFF) (default) (hearing impaired)
+2026-12-18 22:31:03 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | Metadata:
+2026-12-18 22:31:03 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | title           : SHD
+2026-12-18 22:31:03 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | BPS             : 45194
+2026-12-18 22:31:03 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | DURATION        : 01:31:11.550000000
+2026-12-18 22:31:03 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | NUMBER_OF_FRAMES: 3268
+2026-12-18 22:31:03 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | NUMBER_OF_BYTES : 30910464
+2026-12-18 22:31:03 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | _STATISTICS_WRITING_APP: mkvmerge v83.0 ('Circle Of Friends') 64-bit
+2026-12-18 22:31:03 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | _STATISTICS_WRITING_DATE_UTC: 2024-03-31 00:25:39
+2026-12-18 22:31:03 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | _STATISTICS_TAGS: BPS DURATION NUMBER_OF_FRAMES NUMBER_OF_BYTES
+2026-12-18 22:31:03 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | frame=    0 fps=0.0 q=0.0 size=       5kB time=00:00:00.48 bitrate=  89.2kbits/s speed=41.8x rss=141MB
+2026-12-18 22:31:33 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | frame= 1067 fps= 36 q=33.3 size=    7424kB time=00:00:45.95 bitrate=1323.5kbits/s speed=1.53x rss=563MB
+2026-12-18 22:32:03 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | frame= 2411 fps= 40 q=31.7 size=   22272kB time=00:01:42.08 bitrate=1787.3kbits/s speed=1.69x rss=575MB
+2026-12-18 22:32:33 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | frame= 3378 fps= 37 q=30.5 size=   33536kB time=00:02:22.40 bitrate=1929.3kbits/s speed=1.57x rss=580MB
+2026-12-18 22:33:03 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | frame= 4255 fps= 35 q=29.9 size=   43008kB time=00:02:58.97 bitrate=1968.5kbits/s speed=1.48x rss=585MB
+2026-12-18 22:33:34 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | frame= 5505 fps= 36 q=26.9 size=   53504kB time=00:03:51.10 bitrate=1896.6kbits/s speed=1.53x rss=590MB
+2026-12-18 22:34:04 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | frame= 6773 fps= 37 q=28.8 size=   64256kB time=00:04:43.90 bitrate=1854.1kbits/s speed=1.57x rss=592MB
+2026-12-18 22:34:34 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | frame= 8043 fps= 38 q=28.1 size=   75520kB time=00:05:36.99 bitrate=1835.8kbits/s speed= 1.6x rss=595MB
+2026-12-18 22:35:04 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | frame= 8955 fps= 37 q=33.0 size=   84992kB time=00:06:15.04 bitrate=1856.5kbits/s speed=1.55x rss=602MB
+2026-12-18 22:35:34 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | frame= 9915 fps= 37 q=24.3 size=   96256kB time=00:06:55.07 bitrate=1899.7kbits/s speed=1.53x rss=610MB
+2026-12-18 22:36:04 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | frame=11009 fps= 36 q=26.6 size=  107264kB time=00:07:40.67 bitrate=1907.4kbits/s speed=1.53x rss=610MB
+2026-12-18 22:36:35 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | frame=12255 fps= 37 q=33.6 size=  116992kB time=00:08:32.73 bitrate=1869.2kbits/s speed=1.54x rss=610MB
+2026-12-18 22:37:05 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | frame=13294 fps= 37 q=26.0 size=  125696kB time=00:09:15.93 bitrate=1852.2kbits/s speed=1.53x rss=610MB
+2026-12-18 22:37:35 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | frame=14399 fps= 37 q=33.7 size=  135680kB time=00:10:02.04 bitrate=1846.2kbits/s speed=1.53x rss=610MB
+2026-12-18 22:38:05 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | frame=15403 fps= 36 q=33.3 size=  146432kB time=00:10:43.90 bitrate=1863.0kbits/s speed=1.52x rss=612MB
+2026-12-18 22:38:35 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | frame=16530 fps= 36 q=26.1 size=  156416kB time=00:11:31.07 bitrate=1854.2kbits/s speed=1.53x rss=612MB
+2026-12-18 22:39:06 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | frame=17733 fps= 37 q=28.2 size=  168192kB time=00:12:21.18 bitrate=1859.0kbits/s speed=1.53x rss=612MB
+2026-12-18 22:39:36 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | frame=18771 fps= 37 q=33.1 size=  177664kB time=00:13:04.35 bitrate=1855.6kbits/s speed=1.53x rss=612MB
+2026-12-18 22:40:06 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | frame=20012 fps= 37 q=33.2 size=  188672kB time=00:13:56.25 bitrate=1848.2kbits/s speed=1.54x rss=612MB
+2026-12-18 22:40:37 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | frame=21419 fps= 37 q=33.4 size=  199680kB time=00:14:54.78 bitrate=1828.1kbits/s speed=1.56x rss=612MB
+2026-12-18 22:41:07 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | frame=22533 fps= 37 q=33.4 size=  209408kB time=00:15:41.21 bitrate=1822.6kbits/s speed=1.56x rss=612MB
+2026-12-18 22:41:37 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | frame=23856 fps= 38 q=25.5 size=  219648kB time=00:16:36.51 bitrate=1805.7kbits/s speed=1.57x rss=612MB
+2026-12-18 22:42:07 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | frame=25257 fps= 38 q=32.9 size=  229888kB time=00:17:35.04 bitrate=1785.0kbits/s speed=1.59x rss=612MB
+2026-12-18 22:42:37 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | frame=26720 fps= 38 q=28.4 size=  239360kB time=00:18:36.06 bitrate=1756.9kbits/s speed=1.61x rss=612MB
+2026-12-18 22:43:08 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | frame=27815 fps= 38 q=33.3 size=  252928kB time=00:19:21.69 bitrate=1783.6kbits/s speed= 1.6x rss=612MB
+2026-12-18 22:43:38 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | frame=29111 fps= 39 q=33.6 size=  263168kB time=00:20:15.80 bitrate=1773.2kbits/s speed=1.61x rss=612MB
+2026-12-18 22:44:08 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | frame=30386 fps= 39 q=30.7 size=  273920kB time=00:21:08.83 bitrate=1768.5kbits/s speed=1.61x rss=612MB
+2026-12-18 22:44:39 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | frame=31523 fps= 39 q=33.6 size=  283392kB time=00:21:56.19 bitrate=1763.8kbits/s speed=1.61x rss=612MB
+2026-12-18 22:45:09 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | frame=32807 fps= 39 q=29.9 size=  293888kB time=00:22:49.88 bitrate=1757.5kbits/s speed=1.62x rss=612MB
+2026-12-18 22:45:39 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | frame=34027 fps= 39 q=30.8 size=  303616kB time=00:23:40.60 bitrate=1750.8kbits/s speed=1.62x rss=612MB
+2026-12-18 22:46:09 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | frame=35198 fps= 39 q=32.2 size=  313088kB time=00:24:29.53 bitrate=1745.3kbits/s speed=1.62x rss=612MB
+2026-12-18 22:46:39 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | frame=36559 fps= 39 q=25.6 size=  323328kB time=00:25:26.36 bitrate=1735.3kbits/s speed=1.63x rss=612MB
+2026-12-18 22:47:09 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | frame=37734 fps= 39 q=33.6 size=  335360kB time=00:26:15.39 bitrate=1743.9kbits/s speed=1.63x rss=612MB
+2026-12-18 22:47:39 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | frame=38706 fps= 39 q=33.0 size=  346112kB time=00:26:55.77 bitrate=1754.8kbits/s speed=1.62x rss=614MB
+2026-12-18 22:48:09 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | frame=39787 fps= 39 q=27.6 size=  356608kB time=00:27:41.15 bitrate=1758.6kbits/s speed=1.62x rss=614MB
+2026-12-18 22:48:40 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | frame=40940 fps= 39 q=25.1 size=  365824kB time=00:28:28.99 bitrate=1753.6kbits/s speed=1.62x rss=614MB
+2026-12-18 22:49:10 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | frame=42029 fps= 39 q=33.0 size=  377088kB time=00:29:14.46 bitrate=1760.7kbits/s speed=1.61x rss=614MB
+2026-12-18 22:49:41 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | frame=43198 fps= 39 q=31.2 size=  387072kB time=00:30:03.32 bitrate=1758.4kbits/s speed=1.61x rss=614MB
+2026-12-18 22:50:11 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | frame=44266 fps= 39 q=25.8 size=  398592kB time=00:30:47.80 bitrate=1767.1kbits/s speed=1.61x rss=614MB
+2026-12-18 22:50:41 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | frame=45367 fps= 38 q=30.4 size=  409088kB time=00:31:33.76 bitrate=1769.6kbits/s speed=1.61x rss=614MB
+2026-12-18 22:51:11 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | frame=46294 fps= 38 q=33.8 size=  416768kB time=00:32:12.28 bitrate=1766.9kbits/s speed= 1.6x rss=614MB
+2026-12-18 22:51:41 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | frame=47050 fps= 38 q=32.4 size=  427776kB time=00:32:43.84 bitrate=1784.4kbits/s speed=1.59x rss=614MB
+2026-12-18 22:52:11 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | frame=47959 fps= 38 q=25.8 size=  435712kB time=00:33:21.72 bitrate=1783.1kbits/s speed=1.58x rss=614MB
+2026-12-18 22:52:42 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | frame=49022 fps= 38 q=25.5 size=  445184kB time=00:34:06.14 bitrate=1782.4kbits/s speed=1.57x rss=614MB
+2026-12-18 22:53:12 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | frame=50147 fps= 38 q=30.5 size=  456192kB time=00:34:53.08 bitrate=1785.5kbits/s speed=1.57x rss=614MB
+2026-12-18 22:53:42 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | frame=51318 fps= 38 q=22.9 size=  467200kB time=00:35:41.98 bitrate=1786.8kbits/s speed=1.58x rss=614MB
+2026-12-18 22:54:13 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | frame=52212 fps= 38 q=32.5 size=  477184kB time=00:36:19.10 bitrate=1793.9kbits/s speed=1.57x rss=614MB
+2026-12-18 22:54:43 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | frame=53277 fps= 38 q=26.4 size=  488448kB time=00:37:03.58 bitrate=1799.5kbits/s speed=1.57x rss=614MB
+2026-12-18 22:55:13 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | frame=54539 fps= 38 q=27.0 size=  499712kB time=00:37:56.16 bitrate=1798.5kbits/s speed=1.57x rss=615MB
+2026-12-18 22:55:43 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | frame=55618 fps= 38 q=26.4 size=  509184kB time=00:38:41.28 bitrate=1797.0kbits/s speed=1.57x rss=615MB
+2026-12-18 22:56:13 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | frame=56612 fps= 37 q=33.0 size=  518912kB time=00:39:22.81 bitrate=1799.1kbits/s speed=1.56x rss=615MB
+2026-12-18 22:56:44 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | frame=57574 fps= 37 q=33.5 size=  528640kB time=00:40:02.91 bitrate=1802.2kbits/s speed=1.56x rss=615MB
+2026-12-18 22:57:14 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | frame=58488 fps= 37 q=31.1 size=  536832kB time=00:40:41.02 bitrate=1801.6kbits/s speed=1.55x rss=615MB
+2026-12-18 22:57:44 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | frame=59330 fps= 37 q=32.6 size=  546560kB time=00:41:16.00 bitrate=1808.3kbits/s speed=1.55x rss=615MB
+2026-12-18 22:58:14 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | frame=59925 fps= 37 q=33.5 size=  553216kB time=00:41:40.92 bitrate=1812.1kbits/s speed=1.53x rss=615MB
+2026-12-18 22:58:45 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | frame=60804 fps= 37 q=33.6 size=  561664kB time=00:42:17.50 bitrate=1813.3kbits/s speed=1.53x rss=615MB
+2026-12-18 22:59:15 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | frame=61865 fps= 37 q=27.6 size=  570880kB time=00:43:01.85 bitrate=1811.4kbits/s speed=1.53x rss=615MB
+2026-12-18 22:59:45 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | frame=62926 fps= 37 q=32.3 size=  581376kB time=00:43:46.04 bitrate=1813.6kbits/s speed=1.52x rss=615MB
+2026-12-18 23:00:16 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | frame=64128 fps= 37 q=25.9 size=  590336kB time=00:44:36.16 bitrate=1807.1kbits/s speed=1.53x rss=615MB
+2026-12-18 23:00:46 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | frame=65593 fps= 37 q=26.4 size=  601856kB time=00:45:37.28 bitrate=1801.2kbits/s speed=1.53x rss=616MB
+2026-12-18 23:01:16 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | frame=66773 fps= 37 q=33.4 size=  612864kB time=00:46:26.56 bitrate=1801.7kbits/s speed=1.54x rss=616MB
+2026-12-18 23:01:47 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | frame=68258 fps= 37 q=33.5 size=  625408kB time=00:47:28.54 bitrate=1798.6kbits/s speed=1.54x rss=616MB
+2026-12-18 23:02:17 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | frame=69588 fps= 37 q=31.5 size=  636160kB time=00:48:24.03 bitrate=1794.5kbits/s speed=1.55x rss=616MB
+2026-12-18 23:02:47 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | frame=70881 fps= 37 q=26.9 size=  646656kB time=00:49:17.72 bitrate=1791.0kbits/s speed=1.55x rss=616MB
+2026-12-18 23:03:18 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | frame=72061 fps= 37 q=30.9 size=  655360kB time=00:50:07.10 bitrate=1785.3kbits/s speed=1.55x rss=616MB
+2026-12-18 23:03:48 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | frame=73398 fps= 37 q=33.4 size=  666880kB time=00:51:02.84 bitrate=1783.7kbits/s speed=1.56x rss=616MB
+2026-12-18 23:04:18 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | frame=74557 fps= 37 q=26.6 size=  678656kB time=00:51:51.13 bitrate=1787.0kbits/s speed=1.56x rss=616MB
+2026-12-18 23:04:48 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | frame=75667 fps= 37 q=33.6 size=  689152kB time=00:52:37.34 bitrate=1788.1kbits/s speed=1.56x rss=616MB
+2026-12-18 23:05:18 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | frame=76998 fps= 37 q=31.0 size=  700928kB time=00:53:32.92 bitrate=1787.2kbits/s speed=1.56x rss=616MB
+2026-12-18 23:05:49 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | frame=78330 fps= 38 q=25.1 size=  712192kB time=00:54:28.57 bitrate=1785.0kbits/s speed=1.57x rss=616MB
+2026-12-18 23:06:19 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | frame=79799 fps= 38 q=27.3 size=  722944kB time=00:55:29.69 bitrate=1778.6kbits/s speed=1.57x rss=616MB
+2026-12-18 23:06:49 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | frame=81201 fps= 38 q=33.9 size=  732672kB time=00:56:28.16 bitrate=1771.5kbits/s speed=1.58x rss=617MB
+2026-12-18 23:07:19 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | frame=82207 fps= 38 q=29.9 size=  742400kB time=00:57:10.24 bitrate=1773.0kbits/s speed=1.58x rss=617MB
+2026-12-18 23:07:50 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | frame=83697 fps= 38 q=33.2 size=  752128kB time=00:58:12.35 bitrate=1764.3kbits/s speed=1.58x rss=617MB
+2026-12-18 23:08:20 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | frame=85371 fps= 38 q=32.6 size=  762368kB time=00:59:22.14 bitrate=1753.2kbits/s speed=1.59x rss=617MB
+2026-12-18 23:08:50 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | frame=87130 fps= 38 q=26.2 size=  772096kB time=01:00:35.55 bitrate=1739.8kbits/s speed= 1.6x rss=617MB
+2026-12-18 23:09:20 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | frame=88353 fps= 38 q=33.3 size=  783616kB time=01:01:26.46 bitrate=1741.3kbits/s speed= 1.6x rss=617MB
+2026-12-18 23:09:51 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | frame=89278 fps= 38 q=30.4 size=  793600kB time=01:02:05.05 bitrate=1745.3kbits/s speed= 1.6x rss=617MB
+2026-12-18 23:10:21 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | frame=90351 fps= 38 q=27.6 size=  802816kB time=01:02:49.79 bitrate=1744.6kbits/s speed= 1.6x rss=617MB
+2026-12-18 23:10:51 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | frame=91736 fps= 38 q=29.4 size=  812544kB time=01:03:47.68 bitrate=1739.0kbits/s speed= 1.6x rss=617MB
+2026-12-18 23:11:21 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | frame=93030 fps= 38 q=29.7 size=  822272kB time=01:04:41.76 bitrate=1735.3kbits/s speed= 1.6x rss=617MB
+2026-12-18 23:11:51 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | frame=94122 fps= 38 q=27.4 size=  834048kB time=01:05:27.04 bitrate=1739.9kbits/s speed= 1.6x rss=617MB
+2026-12-18 23:12:22 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | frame=95323 fps= 38 q=33.9 size=  844288kB time=01:06:17.34 bitrate=1739.0kbits/s speed= 1.6x rss=617MB
+2026-12-18 23:12:52 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | frame=96734 fps= 39 q=27.9 size=  853760kB time=01:07:16.09 bitrate=1732.9kbits/s speed=1.61x rss=617MB
+2026-12-18 23:13:22 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | frame=98160 fps= 39 q=28.6 size=  863744kB time=01:08:15.64 bitrate=1727.6kbits/s speed=1.61x rss=617MB
+2026-12-18 23:13:52 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | frame=99309 fps= 39 q=28.6 size=  875776kB time=01:09:03.55 bitrate=1731.5kbits/s speed=1.61x rss=617MB
+2026-12-18 23:14:23 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | frame=100566 fps= 39 q=33.9 size=  888064kB time=01:09:55.93 bitrate=1733.8kbits/s speed=1.61x rss=618MB
+2026-12-18 23:14:53 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | frame=101422 fps= 39 q=33.7 size=  900096kB time=01:10:31.55 bitrate=1742.5kbits/s speed=1.61x rss=618MB
+2026-12-18 23:15:23 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | frame=102309 fps= 38 q=33.6 size=  910336kB time=01:11:08.57 bitrate=1747.1kbits/s speed= 1.6x rss=618MB
+2026-12-18 23:15:53 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | frame=103813 fps= 39 q=33.8 size=  919552kB time=01:12:11.29 bitrate=1739.2kbits/s speed=1.61x rss=618MB
+2026-12-18 23:16:23 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | frame=105074 fps= 39 q=24.4 size=  931584kB time=01:13:04.12 bitrate=1740.7kbits/s speed=1.61x rss=618MB
+2026-12-18 23:16:54 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | frame=106353 fps= 39 q=26.3 size=  941056kB time=01:13:57.40 bitrate=1737.3kbits/s speed=1.61x rss=618MB
+2026-12-18 23:17:24 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | frame=107605 fps= 39 q=25.0 size=  951552kB time=01:14:49.66 bitrate=1736.2kbits/s speed=1.61x rss=618MB
+2026-12-18 23:17:54 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | frame=108690 fps= 39 q=33.9 size=  960512kB time=01:15:34.78 bitrate=1735.1kbits/s speed=1.61x rss=618MB
+2026-12-18 23:18:24 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | frame=109957 fps= 39 q=27.4 size=  972800kB time=01:16:27.61 bitrate=1737.1kbits/s speed=1.61x rss=618MB
+2026-12-18 23:18:55 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | frame=111094 fps= 39 q=33.7 size=  985344kB time=01:17:15.04 bitrate=1741.5kbits/s speed=1.61x rss=618MB
+2026-12-18 23:19:25 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | frame=112336 fps= 39 q=27.6 size=  996352kB time=01:18:06.78 bitrate=1741.5kbits/s speed=1.61x rss=618MB
+2026-12-18 23:19:55 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | frame=113379 fps= 39 q=33.2 size= 1007616kB time=01:18:50.46 bitrate=1744.9kbits/s speed=1.61x rss=618MB
+2026-12-18 23:20:26 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | frame=114322 fps= 39 q=23.9 size= 1018624kB time=01:19:29.69 bitrate=1749.5kbits/s speed=1.61x rss=619MB
+2026-12-18 23:20:56 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | frame=115690 fps= 39 q=26.1 size= 1028352kB time=01:20:26.78 bitrate=1745.3kbits/s speed=1.61x rss=619MB
+2026-12-18 23:21:26 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | frame=117265 fps= 39 q=33.0 size= 1040640kB time=01:21:32.38 bitrate=1742.5kbits/s speed=1.62x rss=619MB
+2026-12-18 23:21:56 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | frame=118689 fps= 39 q=27.2 size= 1051136kB time=01:22:31.71 bitrate=1739.0kbits/s speed=1.62x rss=619MB
+2026-12-18 23:22:27 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | frame=119775 fps= 39 q=33.2 size= 1062144kB time=01:23:17.18 bitrate=1741.2kbits/s speed=1.62x rss=619MB
+2026-12-18 23:22:57 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | frame=120850 fps= 39 q=31.2 size= 1073664kB time=01:24:01.85 bitrate=1744.5kbits/s speed=1.62x rss=619MB
+2026-12-18 23:23:27 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | frame=122170 fps= 39 q=33.8 size= 1084160kB time=01:24:56.92 bitrate=1742.5kbits/s speed=1.62x rss=620MB
+2026-12-18 23:23:57 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | frame=123976 fps= 39 q=33.5 size= 1096192kB time=01:26:12.44 bitrate=1736.1kbits/s speed=1.63x rss=620MB
+2026-12-18 23:24:28 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | frame=125945 fps= 39 q=25.6 size= 1108480kB time=01:27:34.46 bitrate=1728.2kbits/s speed=1.64x rss=621MB
+2026-12-18 23:24:58 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | frame=128330 fps= 40 q=33.9 size= 1121536kB time=01:29:13.98 bitrate=1716.0kbits/s speed=1.65x rss=621MB
+2026-12-18 23:25:28 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | frame=130563 fps= 40 q=33.9 size= 1134080kB time=01:30:47.04 bitrate=1705.6kbits/s speed=1.67x rss=621MB
+2026-12-18 23:25:51 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | [out#0/matroska @ 0x55f31ec81f80] video:680904kB audio:430998kB subtitle:30186kB other streams:0kB global headers:2kB muxing overhead: 0.197753%
+2026-12-18 23:25:51 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | x265 [info]: frame I:   1649, Avg QP:24.86  kb/s: 9142.51
+2026-12-18 23:25:51 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | x265 [info]: frame P:  34674, Avg QP:26.83  kb/s: 2288.24
+2026-12-18 23:25:51 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | x265 [info]: frame B:  95947, Avg QP:32.73  kb/s: 408.74
+2026-12-18 23:25:51 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | x265 [info]: Weighted P-Frames: Y:2.1% UV:1.6%
+2026-12-18 23:25:51 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | x265 [info]: consecutive B-frames: 6.7% 10.1% 8.2% 62.1% 12.8%
+2026-12-18 23:25:51 | [[1/1] The.Santa.Clause.3.The.Escape.Clause.200] ffmpeg | encoded 132270 frames in 3288.47s (40.22 fps), 1010.33 kb/s, Avg QP:31.08
+2026-12-18 23:25:51 | [1/1] The.Santa.Clause.3.The.Escape.Clause.200 ENCODED | whole file 1699 kb/s | 4.39 GB -> 1.17 GB | took 54.8 min
+2026-12-18 23:25:51 | UPLOAD START The.Santa.Clause.3.The.Escape.Clause.2006.1080p.BluRay.DDP.5.1.x265-EDGE2020.mkv (1117.53 MB)
+2026-12-18 23:26:39 | UPLOADED The.Santa.Clause.3.The.Escape.Clause.2006.1080p.BluRay.DDP.5.1.x265-EDGE2020.mkv (1117.53 MB)
+2026-12-18 23:26:39 | ALL DONE
+2026-12-18 23:26:39 | UPLOAD START logs/run50398518964_20261218_232639_encode.txt (0.05 MB)
+2026-12-18 23:26:40 | UPLOADED logs/run50398518964_20261218_232639_encode.txt (0.05 MB)
+2026-12-18 23:26:40 | UPLOAD START logs/run50398518964_20261218_232639_events.txt (0.00 MB)
+2026-12-18 23:26:40 | UPLOADED logs/run50398518964_20261218_232639_events.txt (0.00 MB)
+2026-12-18 23:26:40 | UPLOAD START logs/run50398518964_20261218_232639_test.txt (2.13 MB)
+2026-12-18 23:26:41 | UPLOADED logs/run50398518964_20261218_232639_test.txt (2.13 MB)
+2026-12-18 23:26:41 | UPLOAD START logs/run50398518964_20261218_232639_dates.json (0.00 MB)
+2026-12-18 23:26:42 | UPLOADED logs/run50398518964_20261218_232639_dates.json (0.00 MB)
