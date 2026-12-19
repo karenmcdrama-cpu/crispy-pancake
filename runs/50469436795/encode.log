@@ -1,0 +1,220 @@
+2026-12-19 09:15:04 | JOB START | threads 3 (x265 pools=3:frame-threads=2) | 1 video(s), 0 other file(s) | per-video CRF test, target 990 kb/s | scale 1280:720 | preset default
+2026-12-19 09:24:40 | [1/1] The Seemingly Perfect Family 2026 1080p  TEST | CRF 23: 843 kb/s | CRF 26: 564 kb/s | 12.55% less bitrate per CRF point
+2026-12-19 09:30:19 | [1/1] The Seemingly Perfect Family 2026 1080p  TEST | estimate CRF 21.8 -> verify 1001 kb/s (+1.2% vs 990) -> final CRF 21.9
+2026-12-19 09:30:19 | [1/1] The Seemingly Perfect Family 2026 1080p  ENCODE START | CRF 21.9
+2026-12-19 09:30:19 | [[1/1] The Seemingly Perfect Family 2026 1080p ] ffmpeg | Input #0, matroska,webm, from '/tmp/filemirage_work/extracted/The Seemingly Perfect Family 2026 1080p WEB-DL DDP2 0 H 264-NoRBiT.mkv':
+2026-12-19 09:30:19 | [[1/1] The Seemingly Perfect Family 2026 1080p ] ffmpeg | Metadata:
+2026-12-19 09:30:19 | [[1/1] The Seemingly Perfect Family 2026 1080p ] ffmpeg | encoder         : libebml v1.4.5 + libmatroska v1.7.1
+2026-12-19 09:30:19 | [[1/1] The Seemingly Perfect Family 2026 1080p ] ffmpeg | creation_time   : 2026-03-17T11:42:49.000000Z
+2026-12-19 09:30:19 | [[1/1] The Seemingly Perfect Family 2026 1080p ] ffmpeg | Duration: 01:27:34.30, start: 0.000000, bitrate: 9130 kb/s
+2026-12-19 09:30:19 | [[1/1] The Seemingly Perfect Family 2026 1080p ] ffmpeg | Stream #0:0(eng): Video: h264 (High), yuv420p(tv, bt709, progressive), 1920x1080 [SAR 1:1 DAR 16:9], 23.98 fps, 23.98 tbr, 1k tbn (default)
+2026-12-19 09:30:19 | [[1/1] The Seemingly Perfect Family 2026 1080p ] ffmpeg | Metadata:
+2026-12-19 09:30:19 | [[1/1] The Seemingly Perfect Family 2026 1080p ] ffmpeg | BPS             : 8904239
+2026-12-19 09:30:19 | [[1/1] The Seemingly Perfect Family 2026 1080p ] ffmpeg | DURATION        : 01:27:34.291000000
+2026-12-19 09:30:19 | [[1/1] The Seemingly Perfect Family 2026 1080p ] ffmpeg | NUMBER_OF_FRAMES: 125977
+2026-12-19 09:30:19 | [[1/1] The Seemingly Perfect Family 2026 1080p ] ffmpeg | NUMBER_OF_BYTES : 5848183187
+2026-12-19 09:30:19 | [[1/1] The Seemingly Perfect Family 2026 1080p ] ffmpeg | _STATISTICS_WRITING_APP: mkvmerge v97.0 ('You Don't Have A Clue') 64-bit
+2026-12-19 09:30:19 | [[1/1] The Seemingly Perfect Family 2026 1080p ] ffmpeg | _STATISTICS_WRITING_DATE_UTC: 2026-03-17 11:42:49
+2026-12-19 09:30:19 | [[1/1] The Seemingly Perfect Family 2026 1080p ] ffmpeg | _STATISTICS_TAGS: BPS DURATION NUMBER_OF_FRAMES NUMBER_OF_BYTES
+2026-12-19 09:30:19 | [[1/1] The Seemingly Perfect Family 2026 1080p ] ffmpeg | Stream #0:1(eng): Audio: eac3, 48000 Hz, stereo, fltp, 224 kb/s (default)
+2026-12-19 09:30:19 | [[1/1] The Seemingly Perfect Family 2026 1080p ] ffmpeg | Metadata:
+2026-12-19 09:30:19 | [[1/1] The Seemingly Perfect Family 2026 1080p ] ffmpeg | BPS             : 224000
+2026-12-19 09:30:19 | [[1/1] The Seemingly Perfect Family 2026 1080p ] ffmpeg | DURATION        : 01:27:34.304000000
+2026-12-19 09:30:19 | [[1/1] The Seemingly Perfect Family 2026 1080p ] ffmpeg | NUMBER_OF_FRAMES: 164197
+2026-12-19 09:30:19 | [[1/1] The Seemingly Perfect Family 2026 1080p ] ffmpeg | NUMBER_OF_BYTES : 147120512
+2026-12-19 09:30:19 | [[1/1] The Seemingly Perfect Family 2026 1080p ] ffmpeg | _STATISTICS_WRITING_APP: mkvmerge v97.0 ('You Don't Have A Clue') 64-bit
+2026-12-19 09:30:19 | [[1/1] The Seemingly Perfect Family 2026 1080p ] ffmpeg | _STATISTICS_WRITING_DATE_UTC: 2026-03-17 11:42:49
+2026-12-19 09:30:19 | [[1/1] The Seemingly Perfect Family 2026 1080p ] ffmpeg | _STATISTICS_TAGS: BPS DURATION NUMBER_OF_FRAMES NUMBER_OF_BYTES
+2026-12-19 09:30:19 | [[1/1] The Seemingly Perfect Family 2026 1080p ] ffmpeg | Stream #0:2(eng): Subtitle: subrip
+2026-12-19 09:30:19 | [[1/1] The Seemingly Perfect Family 2026 1080p ] ffmpeg | Metadata:
+2026-12-19 09:30:19 | [[1/1] The Seemingly Perfect Family 2026 1080p ] ffmpeg | title           : English
+2026-12-19 09:30:19 | [[1/1] The Seemingly Perfect Family 2026 1080p ] ffmpeg | BPS             : 57
+2026-12-19 09:30:19 | [[1/1] The Seemingly Perfect Family 2026 1080p ] ffmpeg | DURATION        : 01:26:19.261000000
+2026-12-19 09:30:19 | [[1/1] The Seemingly Perfect Family 2026 1080p ] ffmpeg | NUMBER_OF_FRAMES: 1536
+2026-12-19 09:30:19 | [[1/1] The Seemingly Perfect Family 2026 1080p ] ffmpeg | NUMBER_OF_BYTES : 37361
+2026-12-19 09:30:19 | [[1/1] The Seemingly Perfect Family 2026 1080p ] ffmpeg | _STATISTICS_WRITING_APP: mkvmerge v97.0 ('You Don't Have A Clue') 64-bit
+2026-12-19 09:30:19 | [[1/1] The Seemingly Perfect Family 2026 1080p ] ffmpeg | _STATISTICS_WRITING_DATE_UTC: 2026-03-17 11:42:49
+2026-12-19 09:30:19 | [[1/1] The Seemingly Perfect Family 2026 1080p ] ffmpeg | _STATISTICS_TAGS: BPS DURATION NUMBER_OF_FRAMES NUMBER_OF_BYTES
+2026-12-19 09:30:19 | [[1/1] The Seemingly Perfect Family 2026 1080p ] ffmpeg | Stream #0:3(eng): Subtitle: subrip (hearing impaired)
+2026-12-19 09:30:19 | [[1/1] The Seemingly Perfect Family 2026 1080p ] ffmpeg | Metadata:
+2026-12-19 09:30:19 | [[1/1] The Seemingly Perfect Family 2026 1080p ] ffmpeg | title           : English SDH
+2026-12-19 09:30:19 | [[1/1] The Seemingly Perfect Family 2026 1080p ] ffmpeg | BPS             : 68
+2026-12-19 09:30:19 | [[1/1] The Seemingly Perfect Family 2026 1080p ] ffmpeg | DURATION        : 01:27:19.887000000
+2026-12-19 09:30:19 | [[1/1] The Seemingly Perfect Family 2026 1080p ] ffmpeg | NUMBER_OF_FRAMES: 1762
+2026-12-19 09:30:19 | [[1/1] The Seemingly Perfect Family 2026 1080p ] ffmpeg | NUMBER_OF_BYTES : 44621
+2026-12-19 09:30:19 | [[1/1] The Seemingly Perfect Family 2026 1080p ] ffmpeg | _STATISTICS_WRITING_APP: mkvmerge v97.0 ('You Don't Have A Clue') 64-bit
+2026-12-19 09:30:19 | [[1/1] The Seemingly Perfect Family 2026 1080p ] ffmpeg | _STATISTICS_WRITING_DATE_UTC: 2026-03-17 11:42:49
+2026-12-19 09:30:19 | [[1/1] The Seemingly Perfect Family 2026 1080p ] ffmpeg | _STATISTICS_TAGS: BPS DURATION NUMBER_OF_FRAMES NUMBER_OF_BYTES
+2026-12-19 09:30:19 | [[1/1] The Seemingly Perfect Family 2026 1080p ] ffmpeg | Stream mapping:
+2026-12-19 09:30:19 | [[1/1] The Seemingly Perfect Family 2026 1080p ] ffmpeg | Stream #0:0 -> #0:0 (h264 (native) -> hevc (libx265))
+2026-12-19 09:30:19 | [[1/1] The Seemingly Perfect Family 2026 1080p ] ffmpeg | Stream #0:1 -> #0:1 (eac3 (native) -> vorbis (libvorbis))
+2026-12-19 09:30:19 | [[1/1] The Seemingly Perfect Family 2026 1080p ] ffmpeg | Stream #0:2 -> #0:2 (copy)
+2026-12-19 09:30:19 | [[1/1] The Seemingly Perfect Family 2026 1080p ] ffmpeg | Stream #0:3 -> #0:3 (copy)
+2026-12-19 09:30:19 | [[1/1] The Seemingly Perfect Family 2026 1080p ] ffmpeg | x265 [info]: HEVC encoder version 3.5+1-f0c1022b6
+2026-12-19 09:30:19 | [[1/1] The Seemingly Perfect Family 2026 1080p ] ffmpeg | x265 [info]: build info [Linux][GCC 13.2.0][64 bit] 8bit+10bit+12bit
+2026-12-19 09:30:19 | [[1/1] The Seemingly Perfect Family 2026 1080p ] ffmpeg | x265 [info]: using cpu capabilities: MMX2 SSE2Fast LZCNT SSSE3 SSE4.2 AVX FMA3 BMI2 AVX2
+2026-12-19 09:30:19 | [[1/1] The Seemingly Perfect Family 2026 1080p ] ffmpeg | x265 [info]: Main profile, Level-3.1 (Main tier)
+2026-12-19 09:30:19 | [[1/1] The Seemingly Perfect Family 2026 1080p ] ffmpeg | x265 [info]: Thread pool created using 3 threads
+2026-12-19 09:30:19 | [[1/1] The Seemingly Perfect Family 2026 1080p ] ffmpeg | x265 [info]: Slices                              : 1
+2026-12-19 09:30:19 | [[1/1] The Seemingly Perfect Family 2026 1080p ] ffmpeg | x265 [info]: frame threads / pool features       : 2 / wpp(12 rows)
+2026-12-19 09:30:19 | [[1/1] The Seemingly Perfect Family 2026 1080p ] ffmpeg | x265 [info]: Coding QT: max CU size, min CU size : 64 / 8
+2026-12-19 09:30:19 | [[1/1] The Seemingly Perfect Family 2026 1080p ] ffmpeg | x265 [info]: Residual QT: max TU size, max depth : 32 / 1 inter / 1 intra
+2026-12-19 09:30:19 | [[1/1] The Seemingly Perfect Family 2026 1080p ] ffmpeg | x265 [info]: ME / range / subpel / merge         : hex / 57 / 2 / 3
+2026-12-19 09:30:19 | [[1/1] The Seemingly Perfect Family 2026 1080p ] ffmpeg | x265 [info]: Keyframe min / max / scenecut / bias  : 23 / 250 / 40 / 5.00
+2026-12-19 09:30:19 | [[1/1] The Seemingly Perfect Family 2026 1080p ] ffmpeg | x265 [info]: Lookahead / bframes / badapt        : 20 / 4 / 2
+2026-12-19 09:30:19 | [[1/1] The Seemingly Perfect Family 2026 1080p ] ffmpeg | x265 [info]: b-pyramid / weightp / weightb       : 1 / 1 / 0
+2026-12-19 09:30:19 | [[1/1] The Seemingly Perfect Family 2026 1080p ] ffmpeg | x265 [info]: References / ref-limit  cu / depth  : 3 / off / on
+2026-12-19 09:30:19 | [[1/1] The Seemingly Perfect Family 2026 1080p ] ffmpeg | x265 [info]: AQ: mode / str / qg-size / cu-tree  : 2 / 1.0 / 32 / 1
+2026-12-19 09:30:19 | [[1/1] The Seemingly Perfect Family 2026 1080p ] ffmpeg | x265 [info]: Rate Control / qCompress            : CRF-21.9 / 0.60
+2026-12-19 09:30:19 | [[1/1] The Seemingly Perfect Family 2026 1080p ] ffmpeg | x265 [info]: tools: rd=3 psy-rd=2.00 early-skip rskip mode=1 signhide tmvp
+2026-12-19 09:30:19 | [[1/1] The Seemingly Perfect Family 2026 1080p ] ffmpeg | x265 [info]: tools: b-intra strong-intra-smoothing lslices=4 deblock sao
+2026-12-19 09:30:19 | [[1/1] The Seemingly Perfect Family 2026 1080p ] ffmpeg | Output #0, matroska, to '/tmp/filemirage_work/tmp/The Seemingly Perfect Family 2026 1080p WEB-DL DDP2 0 H 264-NoRBiT.mkv':
+2026-12-19 09:30:19 | [[1/1] The Seemingly Perfect Family 2026 1080p ] ffmpeg | Metadata:
+2026-12-19 09:30:19 | [[1/1] The Seemingly Perfect Family 2026 1080p ] ffmpeg | encoder         : Lavf60.16.100
+2026-12-19 09:30:19 | [[1/1] The Seemingly Perfect Family 2026 1080p ] ffmpeg | Stream #0:0(eng): Video: hevc, yuv420p(tv, bt709, progressive), 1280x720 [SAR 1:1 DAR 16:9], q=2-31, 23.98 fps, 1k tbn (default)
+2026-12-19 09:30:19 | [[1/1] The Seemingly Perfect Family 2026 1080p ] ffmpeg | Metadata:
+2026-12-19 09:30:19 | [[1/1] The Seemingly Perfect Family 2026 1080p ] ffmpeg | BPS             : 8904239
+2026-12-19 09:30:19 | [[1/1] The Seemingly Perfect Family 2026 1080p ] ffmpeg | DURATION        : 01:27:34.291000000
+2026-12-19 09:30:19 | [[1/1] The Seemingly Perfect Family 2026 1080p ] ffmpeg | NUMBER_OF_FRAMES: 125977
+2026-12-19 09:30:19 | [[1/1] The Seemingly Perfect Family 2026 1080p ] ffmpeg | NUMBER_OF_BYTES : 5848183187
+2026-12-19 09:30:19 | [[1/1] The Seemingly Perfect Family 2026 1080p ] ffmpeg | _STATISTICS_WRITING_APP: mkvmerge v97.0 ('You Don't Have A Clue') 64-bit
+2026-12-19 09:30:19 | [[1/1] The Seemingly Perfect Family 2026 1080p ] ffmpeg | _STATISTICS_WRITING_DATE_UTC: 2026-03-17 11:42:49
+2026-12-19 09:30:19 | [[1/1] The Seemingly Perfect Family 2026 1080p ] ffmpeg | _STATISTICS_TAGS: BPS DURATION NUMBER_OF_FRAMES NUMBER_OF_BYTES
+2026-12-19 09:30:19 | [[1/1] The Seemingly Perfect Family 2026 1080p ] ffmpeg | encoder         : Lavc60.31.102 libx265
+2026-12-19 09:30:19 | [[1/1] The Seemingly Perfect Family 2026 1080p ] ffmpeg | Side data:
+2026-12-19 09:30:19 | [[1/1] The Seemingly Perfect Family 2026 1080p ] ffmpeg | cpb: bitrate max/min/avg: 0/0/0 buffer size: 0 vbv_delay: N/A
+2026-12-19 09:30:19 | [[1/1] The Seemingly Perfect Family 2026 1080p ] ffmpeg | Stream #0:1(eng): Audio: vorbis (oV[0][0] / 0x566F), 48000 Hz, stereo, fltp (default)
+2026-12-19 09:30:19 | [[1/1] The Seemingly Perfect Family 2026 1080p ] ffmpeg | Metadata:
+2026-12-19 09:30:19 | [[1/1] The Seemingly Perfect Family 2026 1080p ] ffmpeg | BPS             : 224000
+2026-12-19 09:30:19 | [[1/1] The Seemingly Perfect Family 2026 1080p ] ffmpeg | DURATION        : 01:27:34.304000000
+2026-12-19 09:30:19 | [[1/1] The Seemingly Perfect Family 2026 1080p ] ffmpeg | NUMBER_OF_FRAMES: 164197
+2026-12-19 09:30:19 | [[1/1] The Seemingly Perfect Family 2026 1080p ] ffmpeg | NUMBER_OF_BYTES : 147120512
+2026-12-19 09:30:19 | [[1/1] The Seemingly Perfect Family 2026 1080p ] ffmpeg | _STATISTICS_WRITING_APP: mkvmerge v97.0 ('You Don't Have A Clue') 64-bit
+2026-12-19 09:30:19 | [[1/1] The Seemingly Perfect Family 2026 1080p ] ffmpeg | _STATISTICS_WRITING_DATE_UTC: 2026-03-17 11:42:49
+2026-12-19 09:30:19 | [[1/1] The Seemingly Perfect Family 2026 1080p ] ffmpeg | _STATISTICS_TAGS: BPS DURATION NUMBER_OF_FRAMES NUMBER_OF_BYTES
+2026-12-19 09:30:19 | [[1/1] The Seemingly Perfect Family 2026 1080p ] ffmpeg | encoder         : Lavc60.31.102 libvorbis
+2026-12-19 09:30:19 | [[1/1] The Seemingly Perfect Family 2026 1080p ] ffmpeg | Stream #0:2(eng): Subtitle: subrip (default)
+2026-12-19 09:30:19 | [[1/1] The Seemingly Perfect Family 2026 1080p ] ffmpeg | Metadata:
+2026-12-19 09:30:19 | [[1/1] The Seemingly Perfect Family 2026 1080p ] ffmpeg | title           : English
+2026-12-19 09:30:19 | [[1/1] The Seemingly Perfect Family 2026 1080p ] ffmpeg | BPS             : 57
+2026-12-19 09:30:19 | [[1/1] The Seemingly Perfect Family 2026 1080p ] ffmpeg | DURATION        : 01:26:19.261000000
+2026-12-19 09:30:19 | [[1/1] The Seemingly Perfect Family 2026 1080p ] ffmpeg | NUMBER_OF_FRAMES: 1536
+2026-12-19 09:30:19 | [[1/1] The Seemingly Perfect Family 2026 1080p ] ffmpeg | NUMBER_OF_BYTES : 37361
+2026-12-19 09:30:19 | [[1/1] The Seemingly Perfect Family 2026 1080p ] ffmpeg | _STATISTICS_WRITING_APP: mkvmerge v97.0 ('You Don't Have A Clue') 64-bit
+2026-12-19 09:30:19 | [[1/1] The Seemingly Perfect Family 2026 1080p ] ffmpeg | _STATISTICS_WRITING_DATE_UTC: 2026-03-17 11:42:49
+2026-12-19 09:30:19 | [[1/1] The Seemingly Perfect Family 2026 1080p ] ffmpeg | _STATISTICS_TAGS: BPS DURATION NUMBER_OF_FRAMES NUMBER_OF_BYTES
+2026-12-19 09:30:19 | [[1/1] The Seemingly Perfect Family 2026 1080p ] ffmpeg | Stream #0:3(eng): Subtitle: subrip (hearing impaired)
+2026-12-19 09:30:19 | [[1/1] The Seemingly Perfect Family 2026 1080p ] ffmpeg | Metadata:
+2026-12-19 09:30:19 | [[1/1] The Seemingly Perfect Family 2026 1080p ] ffmpeg | title           : English SDH
+2026-12-19 09:30:19 | [[1/1] The Seemingly Perfect Family 2026 1080p ] ffmpeg | BPS             : 68
+2026-12-19 09:30:19 | [[1/1] The Seemingly Perfect Family 2026 1080p ] ffmpeg | DURATION        : 01:27:19.887000000
+2026-12-19 09:30:19 | [[1/1] The Seemingly Perfect Family 2026 1080p ] ffmpeg | NUMBER_OF_FRAMES: 1762
+2026-12-19 09:30:19 | [[1/1] The Seemingly Perfect Family 2026 1080p ] ffmpeg | NUMBER_OF_BYTES : 44621
+2026-12-19 09:30:19 | [[1/1] The Seemingly Perfect Family 2026 1080p ] ffmpeg | _STATISTICS_WRITING_APP: mkvmerge v97.0 ('You Don't Have A Clue') 64-bit
+2026-12-19 09:30:19 | [[1/1] The Seemingly Perfect Family 2026 1080p ] ffmpeg | _STATISTICS_WRITING_DATE_UTC: 2026-03-17 11:42:49
+2026-12-19 09:30:19 | [[1/1] The Seemingly Perfect Family 2026 1080p ] ffmpeg | _STATISTICS_TAGS: BPS DURATION NUMBER_OF_FRAMES NUMBER_OF_BYTES
+2026-12-19 09:30:19 | [[1/1] The Seemingly Perfect Family 2026 1080p ] ffmpeg | frame=    0 fps=0.0 q=0.0 size=       8kB time=00:00:00.43 bitrate= 155.6kbits/s speed=30.6x rss=106MB
+2026-12-19 09:30:50 | [[1/1] The Seemingly Perfect Family 2026 1080p ] ffmpeg | frame= 1425 fps= 47 q=24.9 size=    9216kB time=00:01:00.88 bitrate=1240.0kbits/s speed=2.01x rss=354MB
+2026-12-19 09:31:20 | [[1/1] The Seemingly Perfect Family 2026 1080p ] ffmpeg | frame= 3143 fps= 52 q=28.5 size=   16128kB time=00:02:12.58 bitrate= 996.5kbits/s speed=2.19x rss=359MB
+2026-12-19 09:31:50 | [[1/1] The Seemingly Perfect Family 2026 1080p ] ffmpeg | frame= 4637 fps= 51 q=26.2 size=   23040kB time=00:03:14.89 bitrate= 968.5kbits/s speed=2.15x rss=364MB
+2026-12-19 09:32:21 | [[1/1] The Seemingly Perfect Family 2026 1080p ] ffmpeg | frame= 6007 fps= 50 q=28.8 size=   33280kB time=00:04:11.99 bitrate=1081.9kbits/s speed=2.08x rss=368MB
+2026-12-19 09:32:51 | [[1/1] The Seemingly Perfect Family 2026 1080p ] ffmpeg | frame= 7684 fps= 51 q=22.9 size=   40192kB time=00:05:21.80 bitrate=1023.1kbits/s speed=2.13x rss=376MB
+2026-12-19 09:33:21 | [[1/1] The Seemingly Perfect Family 2026 1080p ] ffmpeg | frame= 9368 fps= 52 q=22.2 size=   46336kB time=00:06:32.31 bitrate= 967.6kbits/s speed=2.16x rss=377MB
+2026-12-19 09:33:51 | [[1/1] The Seemingly Perfect Family 2026 1080p ] ffmpeg | frame=10886 fps= 51 q=28.2 size=   56320kB time=00:07:35.40 bitrate=1013.1kbits/s speed=2.15x rss=377MB
+2026-12-19 09:34:21 | [[1/1] The Seemingly Perfect Family 2026 1080p ] ffmpeg | frame=12047 fps= 50 q=25.7 size=   64256kB time=00:08:23.98 bitrate=1044.5kbits/s speed=2.08x rss=377MB
+2026-12-19 09:34:51 | [[1/1] The Seemingly Perfect Family 2026 1080p ] ffmpeg | frame=13276 fps= 49 q=23.2 size=   71680kB time=00:09:15.26 bitrate=1057.5kbits/s speed=2.04x rss=377MB
+2026-12-19 09:35:22 | [[1/1] The Seemingly Perfect Family 2026 1080p ] ffmpeg | frame=14994 fps= 50 q=26.7 size=   79360kB time=00:10:26.84 bitrate=1037.1kbits/s speed=2.07x rss=378MB
+2026-12-19 09:35:52 | [[1/1] The Seemingly Perfect Family 2026 1080p ] ffmpeg | frame=16422 fps= 49 q=25.4 size=   84224kB time=00:11:26.41 bitrate=1005.2kbits/s speed=2.06x rss=378MB
+2026-12-19 09:36:22 | [[1/1] The Seemingly Perfect Family 2026 1080p ] ffmpeg | frame=18293 fps= 50 q=24.6 size=   88320kB time=00:12:44.56 bitrate= 946.3kbits/s speed=2.11x rss=378MB
+2026-12-19 09:36:53 | [[1/1] The Seemingly Perfect Family 2026 1080p ] ffmpeg | frame=20160 fps= 51 q=26.3 size=   96000kB time=00:14:02.19 bitrate= 933.8kbits/s speed=2.14x rss=378MB
+2026-12-19 09:37:23 | [[1/1] The Seemingly Perfect Family 2026 1080p ] ffmpeg | frame=21588 fps= 51 q=27.9 size=  101888kB time=00:15:01.87 bitrate= 925.5kbits/s speed=2.13x rss=378MB
+2026-12-19 09:37:53 | [[1/1] The Seemingly Perfect Family 2026 1080p ] ffmpeg | frame=22976 fps= 51 q=22.9 size=  110336kB time=00:15:59.92 bitrate= 941.6kbits/s speed=2.12x rss=378MB
+2026-12-19 09:38:23 | [[1/1] The Seemingly Perfect Family 2026 1080p ] ffmpeg | frame=24795 fps= 51 q=28.9 size=  117760kB time=00:17:15.51 bitrate= 931.6kbits/s speed=2.14x rss=379MB
+2026-12-19 09:38:54 | [[1/1] The Seemingly Perfect Family 2026 1080p ] ffmpeg | frame=26529 fps= 52 q=20.5 size=  127488kB time=00:18:28.08 bitrate= 942.5kbits/s speed=2.15x rss=379MB
+2026-12-19 09:39:24 | [[1/1] The Seemingly Perfect Family 2026 1080p ] ffmpeg | frame=28246 fps= 52 q=22.1 size=  134912kB time=00:19:39.63 bitrate= 936.9kbits/s speed=2.16x rss=382MB
+2026-12-19 09:39:55 | [[1/1] The Seemingly Perfect Family 2026 1080p ] ffmpeg | frame=29524 fps= 51 q=27.8 size=  140032kB time=00:20:32.87 bitrate= 930.5kbits/s speed=2.14x rss=382MB
+2026-12-19 09:40:25 | [[1/1] The Seemingly Perfect Family 2026 1080p ] ffmpeg | frame=31241 fps= 52 q=27.2 size=  146944kB time=00:21:44.40 bitrate= 922.8kbits/s speed=2.15x rss=382MB
+2026-12-19 09:40:55 | [[1/1] The Seemingly Perfect Family 2026 1080p ] ffmpeg | frame=32641 fps= 51 q=27.7 size=  153856kB time=00:22:42.96 bitrate= 924.7kbits/s speed=2.14x rss=382MB
+2026-12-19 09:41:26 | [[1/1] The Seemingly Perfect Family 2026 1080p ] ffmpeg | frame=34362 fps= 52 q=21.0 size=  160768kB time=00:23:54.63 bitrate= 918.0kbits/s speed=2.15x rss=382MB
+2026-12-19 09:41:56 | [[1/1] The Seemingly Perfect Family 2026 1080p ] ffmpeg | frame=36289 fps= 52 q=27.6 size=  166656kB time=00:25:15.18 bitrate= 901.0kbits/s speed=2.18x rss=383MB
+2026-12-19 09:42:26 | [[1/1] The Seemingly Perfect Family 2026 1080p ] ffmpeg | frame=37704 fps= 52 q=27.7 size=  175104kB time=00:26:14.06 bitrate= 911.3kbits/s speed=2.17x rss=383MB
+2026-12-19 09:42:56 | [[1/1] The Seemingly Perfect Family 2026 1080p ] ffmpeg | frame=39413 fps= 52 q=27.2 size=  181760kB time=00:27:25.29 bitrate= 905.0kbits/s speed=2.17x rss=383MB
+2026-12-19 09:43:26 | [[1/1] The Seemingly Perfect Family 2026 1080p ] ffmpeg | frame=40984 fps= 52 q=28.8 size=  188416kB time=00:28:30.92 bitrate= 902.1kbits/s speed=2.17x rss=384MB
+2026-12-19 09:43:57 | [[1/1] The Seemingly Perfect Family 2026 1080p ] ffmpeg | frame=42241 fps= 52 q=28.9 size=  197632kB time=00:29:23.32 bitrate= 918.2kbits/s speed=2.16x rss=384MB
+2026-12-19 09:44:27 | [[1/1] The Seemingly Perfect Family 2026 1080p ] ffmpeg | frame=43441 fps= 51 q=26.2 size=  205056kB time=00:30:13.20 bitrate= 926.4kbits/s speed=2.14x rss=384MB
+2026-12-19 09:44:57 | [[1/1] The Seemingly Perfect Family 2026 1080p ] ffmpeg | frame=44704 fps= 51 q=20.8 size=  211712kB time=00:31:06.07 bitrate= 929.4kbits/s speed=2.13x rss=384MB
+2026-12-19 09:45:28 | [[1/1] The Seemingly Perfect Family 2026 1080p ] ffmpeg | frame=45916 fps= 51 q=28.5 size=  218112kB time=00:31:56.63 bitrate= 932.2kbits/s speed=2.11x rss=384MB
+2026-12-19 09:45:58 | [[1/1] The Seemingly Perfect Family 2026 1080p ] ffmpeg | frame=46816 fps= 50 q=28.6 size=  226560kB time=00:32:34.12 bitrate= 949.8kbits/s speed=2.08x rss=384MB
+2026-12-19 09:46:28 | [[1/1] The Seemingly Perfect Family 2026 1080p ] ffmpeg | frame=48117 fps= 50 q=22.9 size=  233728kB time=00:33:28.47 bitrate= 953.3kbits/s speed=2.07x rss=384MB
+2026-12-19 09:46:59 | [[1/1] The Seemingly Perfect Family 2026 1080p ] ffmpeg | frame=49090 fps= 49 q=28.2 size=  248832kB time=00:34:09.00 bitrate= 994.8kbits/s speed=2.05x rss=387MB
+2026-12-19 09:47:29 | [[1/1] The Seemingly Perfect Family 2026 1080p ] ffmpeg | frame=50313 fps= 49 q=29.1 size=  256256kB time=00:34:59.99 bitrate= 999.6kbits/s speed=2.04x rss=387MB
+2026-12-19 09:47:59 | [[1/1] The Seemingly Perfect Family 2026 1080p ] ffmpeg | frame=51608 fps= 49 q=28.2 size=  263936kB time=00:35:54.04 bitrate=1003.8kbits/s speed=2.03x rss=387MB
+2026-12-19 09:48:29 | [[1/1] The Seemingly Perfect Family 2026 1080p ] ffmpeg | frame=52818 fps= 48 q=27.9 size=  269312kB time=00:36:44.44 bitrate=1000.8kbits/s speed=2.02x rss=387MB
+2026-12-19 09:48:59 | [[1/1] The Seemingly Perfect Family 2026 1080p ] ffmpeg | frame=54067 fps= 48 q=26.3 size=  278272kB time=00:37:36.42 bitrate=1010.3kbits/s speed=2.02x rss=387MB
+2026-12-19 09:49:29 | [[1/1] The Seemingly Perfect Family 2026 1080p ] ffmpeg | frame=55485 fps= 48 q=28.9 size=  285952kB time=00:38:35.53 bitrate=1011.7kbits/s speed=2.01x rss=387MB
+2026-12-19 09:49:59 | [[1/1] The Seemingly Perfect Family 2026 1080p ] ffmpeg | frame=56996 fps= 48 q=28.6 size=  293888kB time=00:39:38.61 bitrate=1012.2kbits/s speed=2.02x rss=387MB
+2026-12-19 09:50:29 | [[1/1] The Seemingly Perfect Family 2026 1080p ] ffmpeg | frame=58488 fps= 48 q=28.8 size=  300800kB time=00:40:40.87 bitrate=1009.5kbits/s speed=2.02x rss=387MB
+2026-12-19 09:50:59 | [[1/1] The Seemingly Perfect Family 2026 1080p ] ffmpeg | frame=60074 fps= 48 q=26.4 size=  308480kB time=00:41:46.98 bitrate=1008.0kbits/s speed=2.02x rss=387MB
+2026-12-19 09:51:30 | [[1/1] The Seemingly Perfect Family 2026 1080p ] ffmpeg | frame=61913 fps= 49 q=21.7 size=  314624kB time=00:43:03.63 bitrate= 997.6kbits/s speed=2.03x rss=387MB
+2026-12-19 09:52:00 | [[1/1] The Seemingly Perfect Family 2026 1080p ] ffmpeg | frame=63348 fps= 49 q=28.2 size=  321792kB time=00:44:03.60 bitrate= 997.2kbits/s speed=2.03x rss=387MB
+2026-12-19 09:52:30 | [[1/1] The Seemingly Perfect Family 2026 1080p ] ffmpeg | frame=65021 fps= 49 q=28.8 size=  327936kB time=00:45:13.43 bitrate= 990.1kbits/s speed=2.04x rss=387MB
+2026-12-19 09:53:00 | [[1/1] The Seemingly Perfect Family 2026 1080p ] ffmpeg | frame=66512 fps= 49 q=29.5 size=  336640kB time=00:46:15.66 bitrate= 993.5kbits/s speed=2.04x rss=387MB
+2026-12-19 09:53:31 | [[1/1] The Seemingly Perfect Family 2026 1080p ] ffmpeg | frame=68434 fps= 49 q=25.0 size=  345856kB time=00:47:35.76 bitrate= 992.1kbits/s speed=2.05x rss=387MB
+2026-12-19 09:54:01 | [[1/1] The Seemingly Perfect Family 2026 1080p ] ffmpeg | frame=70295 fps= 49 q=26.8 size=  351232kB time=00:48:53.39 bitrate= 980.9kbits/s speed=2.06x rss=387MB
+2026-12-19 09:54:31 | [[1/1] The Seemingly Perfect Family 2026 1080p ] ffmpeg | frame=71960 fps= 50 q=27.9 size=  361984kB time=00:50:02.94 bitrate= 987.5kbits/s speed=2.07x rss=387MB
+2026-12-19 09:55:01 | [[1/1] The Seemingly Perfect Family 2026 1080p ] ffmpeg | frame=73709 fps= 50 q=22.0 size=  370944kB time=00:51:15.76 bitrate= 988.0kbits/s speed=2.08x rss=387MB
+2026-12-19 09:55:32 | [[1/1] The Seemingly Perfect Family 2026 1080p ] ffmpeg | frame=75125 fps= 50 q=28.3 size=  377088kB time=00:52:14.96 bitrate= 985.4kbits/s speed=2.07x rss=387MB
+2026-12-19 09:56:02 | [[1/1] The Seemingly Perfect Family 2026 1080p ] ffmpeg | frame=76592 fps= 50 q=28.5 size=  384512kB time=00:53:16.14 bitrate= 985.5kbits/s speed=2.07x rss=387MB
+2026-12-19 09:56:32 | [[1/1] The Seemingly Perfect Family 2026 1080p ] ffmpeg | frame=78034 fps= 50 q=27.8 size=  390656kB time=00:54:16.14 bitrate= 982.8kbits/s speed=2.07x rss=387MB
+2026-12-19 09:57:02 | [[1/1] The Seemingly Perfect Family 2026 1080p ] ffmpeg | frame=79531 fps= 50 q=21.3 size=  398080kB time=00:55:18.54 bitrate= 982.7kbits/s speed=2.07x rss=387MB
+2026-12-19 09:57:33 | [[1/1] The Seemingly Perfect Family 2026 1080p ] ffmpeg | frame=81306 fps= 50 q=26.8 size=  406528kB time=00:56:32.60 bitrate= 981.6kbits/s speed=2.08x rss=387MB
+2026-12-19 09:58:03 | [[1/1] The Seemingly Perfect Family 2026 1080p ] ffmpeg | frame=82901 fps= 50 q=21.9 size=  416000kB time=00:57:39.27 bitrate= 985.1kbits/s speed=2.08x rss=387MB
+2026-12-19 09:58:33 | [[1/1] The Seemingly Perfect Family 2026 1080p ] ffmpeg | frame=84727 fps= 50 q=28.9 size=  422144kB time=00:58:55.25 bitrate= 978.2kbits/s speed=2.09x rss=387MB
+2026-12-19 09:59:04 | [[1/1] The Seemingly Perfect Family 2026 1080p ] ffmpeg | frame=86592 fps= 50 q=28.3 size=  430592kB time=01:00:13.18 bitrate= 976.3kbits/s speed= 2.1x rss=390MB
+2026-12-19 09:59:34 | [[1/1] The Seemingly Perfect Family 2026 1080p ] ffmpeg | frame=88532 fps= 50 q=21.9 size=  436736kB time=01:01:34.12 bitrate= 968.5kbits/s speed=2.11x rss=390MB
+2026-12-19 10:00:04 | [[1/1] The Seemingly Perfect Family 2026 1080p ] ffmpeg | frame=90176 fps= 51 q=22.8 size=  442368kB time=01:02:42.70 bitrate= 963.1kbits/s speed=2.11x rss=391MB
+2026-12-19 10:00:34 | [[1/1] The Seemingly Perfect Family 2026 1080p ] ffmpeg | frame=91437 fps= 50 q=28.5 size=  448768kB time=01:03:35.14 bitrate= 963.6kbits/s speed= 2.1x rss=391MB
+2026-12-19 10:01:05 | [[1/1] The Seemingly Perfect Family 2026 1080p ] ffmpeg | frame=93166 fps= 50 q=28.6 size=  455680kB time=01:04:47.39 bitrate= 960.3kbits/s speed=2.11x rss=391MB
+2026-12-19 10:01:35 | [[1/1] The Seemingly Perfect Family 2026 1080p ] ffmpeg | frame=94824 fps= 51 q=27.5 size=  461568kB time=01:05:56.66 bitrate= 955.6kbits/s speed=2.11x rss=391MB
+2026-12-19 10:02:05 | [[1/1] The Seemingly Perfect Family 2026 1080p ] ffmpeg | frame=96041 fps= 50 q=25.6 size=  466688kB time=01:06:47.21 bitrate= 954.1kbits/s speed= 2.1x rss=391MB
+2026-12-19 10:02:35 | [[1/1] The Seemingly Perfect Family 2026 1080p ] ffmpeg | frame=97199 fps= 50 q=20.4 size=  470784kB time=01:07:35.54 bitrate= 951.0kbits/s speed= 2.1x rss=391MB
+2026-12-19 10:03:06 | [[1/1] The Seemingly Perfect Family 2026 1080p ] ffmpeg | frame=98615 fps= 50 q=28.8 size=  476416kB time=01:08:34.54 bitrate= 948.5kbits/s speed=2.09x rss=391MB
+2026-12-19 10:03:36 | [[1/1] The Seemingly Perfect Family 2026 1080p ] ffmpeg | frame=100287 fps= 50 q=22.1 size=  482304kB time=01:09:44.38 bitrate= 944.2kbits/s speed= 2.1x rss=391MB
+2026-12-19 10:04:06 | [[1/1] The Seemingly Perfect Family 2026 1080p ] ffmpeg | frame=101722 fps= 50 q=26.0 size=  490752kB time=01:10:44.07 bitrate= 947.3kbits/s speed=2.09x rss=391MB
+2026-12-19 10:04:36 | [[1/1] The Seemingly Perfect Family 2026 1080p ] ffmpeg | frame=103055 fps= 50 q=28.7 size=  496384kB time=01:11:39.92 bitrate= 945.7kbits/s speed=2.09x rss=391MB
+2026-12-19 10:05:06 | [[1/1] The Seemingly Perfect Family 2026 1080p ] ffmpeg | frame=104518 fps= 50 q=19.9 size=  501248kB time=01:12:40.81 bitrate= 941.6kbits/s speed=2.09x rss=391MB
+2026-12-19 10:05:36 | [[1/1] The Seemingly Perfect Family 2026 1080p ] ffmpeg | frame=105900 fps= 50 q=22.7 size=  514304kB time=01:13:38.35 bitrate= 953.6kbits/s speed=2.09x rss=393MB
+2026-12-19 10:06:06 | [[1/1] The Seemingly Perfect Family 2026 1080p ] ffmpeg | frame=107107 fps= 50 q=25.4 size=  522496kB time=01:14:28.92 bitrate= 957.8kbits/s speed=2.08x rss=393MB
+2026-12-19 10:06:37 | [[1/1] The Seemingly Perfect Family 2026 1080p ] ffmpeg | frame=108357 fps= 50 q=22.7 size=  531456kB time=01:15:21.00 bitrate= 963.0kbits/s speed=2.08x rss=393MB
+2026-12-19 10:07:07 | [[1/1] The Seemingly Perfect Family 2026 1080p ] ffmpeg | frame=109656 fps= 50 q=20.9 size=  540416kB time=01:16:15.29 bitrate= 967.6kbits/s speed=2.07x rss=393MB
+2026-12-19 10:07:38 | [[1/1] The Seemingly Perfect Family 2026 1080p ] ffmpeg | frame=110637 fps= 49 q=23.8 size=  550656kB time=01:16:56.12 bitrate= 977.2kbits/s speed=2.06x rss=393MB
+2026-12-19 10:08:08 | [[1/1] The Seemingly Perfect Family 2026 1080p ] ffmpeg | frame=111923 fps= 49 q=24.9 size=  558336kB time=01:17:49.61 bitrate= 979.5kbits/s speed=2.06x rss=393MB
+2026-12-19 10:08:38 | [[1/1] The Seemingly Perfect Family 2026 1080p ] ffmpeg | frame=113329 fps= 49 q=27.3 size=  564992kB time=01:18:48.36 bitrate= 978.9kbits/s speed=2.06x rss=393MB
+2026-12-19 10:09:09 | [[1/1] The Seemingly Perfect Family 2026 1080p ] ffmpeg | frame=113939 fps= 49 q=26.7 size=  576768kB time=01:19:13.72 bitrate= 993.9kbits/s speed=2.04x rss=394MB
+2026-12-19 10:09:39 | [[1/1] The Seemingly Perfect Family 2026 1080p ] ffmpeg | frame=115364 fps= 49 q=28.1 size=  583680kB time=01:20:13.27 bitrate= 993.4kbits/s speed=2.04x rss=394MB
+2026-12-19 10:10:09 | [[1/1] The Seemingly Perfect Family 2026 1080p ] ffmpeg | frame=116656 fps= 49 q=26.5 size=  596224kB time=01:21:07.06 bitrate=1003.5kbits/s speed=2.04x rss=394MB
+2026-12-19 10:10:39 | [[1/1] The Seemingly Perfect Family 2026 1080p ] ffmpeg | frame=118074 fps= 49 q=25.1 size=  604928kB time=01:22:06.30 bitrate=1005.9kbits/s speed=2.04x rss=394MB
+2026-12-19 10:11:09 | [[1/1] The Seemingly Perfect Family 2026 1080p ] ffmpeg | frame=119376 fps= 49 q=22.5 size=  614400kB time=01:23:00.43 bitrate=1010.6kbits/s speed=2.03x rss=395MB
+2026-12-19 10:11:39 | [[1/1] The Seemingly Perfect Family 2026 1080p ] ffmpeg | frame=120492 fps= 49 q=23.5 size=  626432kB time=01:23:46.96 bitrate=1020.8kbits/s speed=2.03x rss=395MB
+2026-12-19 10:12:09 | [[1/1] The Seemingly Perfect Family 2026 1080p ] ffmpeg | frame=121502 fps= 48 q=23.2 size=  636416kB time=01:24:29.26 bitrate=1028.5kbits/s speed=2.02x rss=395MB
+2026-12-19 10:12:39 | [[1/1] The Seemingly Perfect Family 2026 1080p ] ffmpeg | frame=122600 fps= 48 q=28.7 size=  645376kB time=01:25:14.90 bitrate=1033.6kbits/s speed=2.01x rss=395MB
+2026-12-19 10:13:10 | [[1/1] The Seemingly Perfect Family 2026 1080p ] ffmpeg | frame=124115 fps= 48 q=28.9 size=  658688kB time=01:26:18.15 bitrate=1042.1kbits/s speed=2.01x rss=395MB
+2026-12-19 10:13:32 | [[1/1] The Seemingly Perfect Family 2026 1080p ] ffmpeg | [out#0/matroska @ 0x557f4a853800] video:601911kB audio:59585kB subtitle:80kB other streams:0kB global headers:6kB muxing overhead: 0.465992%
+2026-12-19 10:13:32 | [[1/1] The Seemingly Perfect Family 2026 1080p ] ffmpeg | x265 [info]: frame I:   1569, Avg QP:19.74  kb/s: 9665.03
+2026-12-19 10:13:32 | [[1/1] The Seemingly Perfect Family 2026 1080p ] ffmpeg | x265 [info]: frame P:  31897, Avg QP:22.26  kb/s: 2340.61
+2026-12-19 10:13:32 | [[1/1] The Seemingly Perfect Family 2026 1080p ] ffmpeg | x265 [info]: frame B:  92511, Avg QP:27.62  kb/s: 305.94
+2026-12-19 10:13:32 | [[1/1] The Seemingly Perfect Family 2026 1080p ] ffmpeg | x265 [info]: Weighted P-Frames: Y:1.6% UV:1.1%
+2026-12-19 10:13:32 | [[1/1] The Seemingly Perfect Family 2026 1080p ] ffmpeg | x265 [info]: consecutive B-frames: 7.5% 3.5% 11.6% 59.8% 17.6%
+2026-12-19 10:13:32 | [[1/1] The Seemingly Perfect Family 2026 1080p ] ffmpeg | encoded 125977 frames in 2592.29s (48.60 fps), 937.68 kb/s, Avg QP:26.16
+2026-12-19 10:13:32 | [1/1] The Seemingly Perfect Family 2026 1080p  ENCODED | whole file 1036 kb/s | 6.00 GB -> 0.68 GB | took 43.2 min
+2026-12-19 10:13:32 | UPLOAD START The Seemingly Perfect Family 2026 1080p WEB-DL DDP2 0 H 264-NoRBiT.mkv (649.08 MB)
+2026-12-19 10:13:53 | UPLOADED The Seemingly Perfect Family 2026 1080p WEB-DL DDP2 0 H 264-NoRBiT.mkv (649.08 MB)
+2026-12-19 10:13:53 | ALL DONE
+2026-12-19 10:13:53 | UPLOAD START logs/run50469436795_20261219_101353_encode.txt (0.03 MB)
+2026-12-19 10:13:54 | UPLOADED logs/run50469436795_20261219_101353_encode.txt (0.03 MB)
+2026-12-19 10:13:54 | UPLOAD START logs/run50469436795_20261219_101353_events.txt (0.00 MB)
+2026-12-19 10:13:54 | UPLOADED logs/run50469436795_20261219_101353_events.txt (0.00 MB)
+2026-12-19 10:13:54 | UPLOAD START logs/run50469436795_20261219_101353_test.txt (0.99 MB)
+2026-12-19 10:13:55 | UPLOADED logs/run50469436795_20261219_101353_test.txt (0.99 MB)
+2026-12-19 10:13:55 | UPLOAD START logs/run50469436795_20261219_101353_dates.json (0.00 MB)
+2026-12-19 10:13:55 | UPLOADED logs/run50469436795_20261219_101353_dates.json (0.00 MB)
