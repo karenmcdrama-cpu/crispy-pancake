@@ -402,7 +402,7 @@ jobs:
                       try:
                           cmd = ["ffmpeg", "-nostdin", "-y", "-hide_banner", "-loglevel", "info", "-stats",
                                  "-i", str(src), "-c:v", "libx265", *PRESET_OPT, "-map", "0", "-crf", crf,
-                                 "-scodec", "copy", "-vf", f"scale={SCALE}", "-c:a", "copy",
+                                 "-scodec", "copy", "-vf", f"scale={SCALE}",
                                  "-threads", THREADS, "-x265-params", X265P, str(tmp)]
                           ev(f"{tag} ENCODE START | CRF {crf}")
                           t0 = time.time()
