@@ -1,0 +1,821 @@
+2026-12-21 22:12:58 | JOB START | threads 3 (x265 pools=3:frame-threads=2) | 1 video(s), 0 other file(s) | per-video CRF test, target 1030 kb/s | scale 1280:720 | preset default
+2026-12-21 22:22:39 | [1/1] The Cat In The Hat 2026 2026 1080p AMZN  TEST | CRF 23: 1018 kb/s | CRF 26: 708 kb/s | 11.40% less bitrate per CRF point
+2026-12-21 22:28:11 | [1/1] The Cat In The Hat 2026 2026 1080p AMZN  TEST | estimate CRF 22.9 -> verify 1034 kb/s (+0.3% vs 1030) -> final CRF 22.9
+2026-12-21 22:28:11 | [1/1] The Cat In The Hat 2026 2026 1080p AMZN  ENCODE START | CRF 22.9
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | Input #0, matroska,webm, from '/tmp/filemirage_work/extracted/The Cat In The Hat 2026 2026 1080p AMZN WEB-DL DD 5 1 H 264-playWEB.mkv':
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | Metadata:
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | encoder         : libebml v1.4.5 + libmatroska v1.7.1
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | Duration: 01:48:50.50, start: 0.000000, bitrate: 9169 kb/s
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | Stream #0:0: Video: h264 (High), yuv420p(tv, bt709, progressive), 1920x960 [SAR 1:1 DAR 2:1], 23.98 fps, 23.98 tbr, 1k tbn (default)
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | Metadata:
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | BPS             : 7881954
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | DURATION        : 01:48:50.441000000
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | NUMBER_OF_FRAMES: 156574
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | NUMBER_OF_BYTES : 6434079672
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | _STATISTICS_WRITING_APP: mkvmerge v97.0 ('You Don't Have A Clue') 64-bit
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | _STATISTICS_TAGS: BPS DURATION NUMBER_OF_FRAMES NUMBER_OF_BYTES
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | Stream #0:1(eng): Audio: eac3, 48000 Hz, 5.1(side), fltp, 640 kb/s (default)
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | Metadata:
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | BPS             : 640000
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | DURATION        : 01:48:50.496000000
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | NUMBER_OF_FRAMES: 204078
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | NUMBER_OF_BYTES : 522439680
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | _STATISTICS_WRITING_APP: mkvmerge v97.0 ('You Don't Have A Clue') 64-bit
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | _STATISTICS_TAGS: BPS DURATION NUMBER_OF_FRAMES NUMBER_OF_BYTES
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | Stream #0:2(rum): Audio: eac3, 48000 Hz, 5.1(side), fltp, 640 kb/s
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | Metadata:
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | BPS             : 640000
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | DURATION        : 01:48:50.464000000
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | NUMBER_OF_FRAMES: 204077
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | NUMBER_OF_BYTES : 522437120
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | _STATISTICS_WRITING_APP: mkvmerge v97.0 ('You Don't Have A Clue') 64-bit
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | _STATISTICS_TAGS: BPS DURATION NUMBER_OF_FRAMES NUMBER_OF_BYTES
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | Stream #0:3(eng): Subtitle: subrip (original)
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | Metadata:
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | BPS             : 66
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | DURATION        : 01:46:28.555000000
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | NUMBER_OF_FRAMES: 1841
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | NUMBER_OF_BYTES : 52984
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | _STATISTICS_WRITING_APP: mkvmerge v97.0 ('You Don't Have A Clue') 64-bit
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | _STATISTICS_TAGS: BPS DURATION NUMBER_OF_FRAMES NUMBER_OF_BYTES
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | Stream #0:4(eng): Subtitle: subrip (original) (hearing impaired)
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | Metadata:
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | title           : SDH
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | BPS             : 89
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | DURATION        : 01:46:31.627000000
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | NUMBER_OF_FRAMES: 2349
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | NUMBER_OF_BYTES : 71668
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | _STATISTICS_WRITING_APP: mkvmerge v97.0 ('You Don't Have A Clue') 64-bit
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | _STATISTICS_TAGS: BPS DURATION NUMBER_OF_FRAMES NUMBER_OF_BYTES
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | Stream #0:5(rum): Subtitle: subrip (dub) (forced)
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | Metadata:
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | title           : Forced
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | BPS             : 0
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | DURATION        : 01:40:06.042000000
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | NUMBER_OF_FRAMES: 30
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | NUMBER_OF_BYTES : 665
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | _STATISTICS_WRITING_APP: mkvmerge v97.0 ('You Don't Have A Clue') 64-bit
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | _STATISTICS_TAGS: BPS DURATION NUMBER_OF_FRAMES NUMBER_OF_BYTES
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | Stream #0:6(ara): Subtitle: subrip (dub)
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | Metadata:
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | BPS             : 84
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | DURATION        : 01:46:29.800000000
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | NUMBER_OF_FRAMES: 1642
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | NUMBER_OF_BYTES : 67439
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | _STATISTICS_WRITING_APP: mkvmerge v97.0 ('You Don't Have A Clue') 64-bit
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | _STATISTICS_TAGS: BPS DURATION NUMBER_OF_FRAMES NUMBER_OF_BYTES
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | Stream #0:7(bul): Subtitle: subrip (dub)
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | Metadata:
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | BPS             : 93
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | DURATION        : 01:46:28.257000000
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | NUMBER_OF_FRAMES: 1653
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | NUMBER_OF_BYTES : 74708
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | _STATISTICS_WRITING_APP: mkvmerge v97.0 ('You Don't Have A Clue') 64-bit
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | _STATISTICS_TAGS: BPS DURATION NUMBER_OF_FRAMES NUMBER_OF_BYTES
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | Stream #0:8(cze): Subtitle: subrip (dub)
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | Metadata:
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | BPS             : 57
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | DURATION        : 01:46:29.759000000
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | NUMBER_OF_FRAMES: 1650
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | NUMBER_OF_BYTES : 45625
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | _STATISTICS_WRITING_APP: mkvmerge v97.0 ('You Don't Have A Clue') 64-bit
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | _STATISTICS_TAGS: BPS DURATION NUMBER_OF_FRAMES NUMBER_OF_BYTES
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | Stream #0:9(dan): Subtitle: subrip (dub)
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | Metadata:
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | BPS             : 56
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | DURATION        : 01:46:29.759000000
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | NUMBER_OF_FRAMES: 1652
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | NUMBER_OF_BYTES : 45444
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | _STATISTICS_WRITING_APP: mkvmerge v97.0 ('You Don't Have A Clue') 64-bit
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | _STATISTICS_TAGS: BPS DURATION NUMBER_OF_FRAMES NUMBER_OF_BYTES
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | Stream #0:10(ger): Subtitle: subrip (dub) (hearing impaired)
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | Metadata:
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | title           : SDH
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | BPS             : 78
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | DURATION        : 01:46:49.069000000
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | NUMBER_OF_FRAMES: 1471
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | NUMBER_OF_BYTES : 62608
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | _STATISTICS_WRITING_APP: mkvmerge v97.0 ('You Don't Have A Clue') 64-bit
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | _STATISTICS_TAGS: BPS DURATION NUMBER_OF_FRAMES NUMBER_OF_BYTES
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | Stream #0:11(gre): Subtitle: subrip (dub)
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | Metadata:
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | BPS             : 101
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | DURATION        : 01:46:29.759000000
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | NUMBER_OF_FRAMES: 1650
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | NUMBER_OF_BYTES : 80994
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | _STATISTICS_WRITING_APP: mkvmerge v97.0 ('You Don't Have A Clue') 64-bit
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | _STATISTICS_TAGS: BPS DURATION NUMBER_OF_FRAMES NUMBER_OF_BYTES
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | Stream #0:12(spa): Subtitle: subrip (dub)
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | Metadata:
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | BPS             : 58
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | DURATION        : 01:46:29.759000000
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | NUMBER_OF_FRAMES: 1651
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | NUMBER_OF_BYTES : 46565
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | _STATISTICS_WRITING_APP: mkvmerge v97.0 ('You Don't Have A Clue') 64-bit
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | _STATISTICS_TAGS: BPS DURATION NUMBER_OF_FRAMES NUMBER_OF_BYTES
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | Stream #0:13(spa): Subtitle: subrip (dub)
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | Metadata:
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | BPS             : 56
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | DURATION        : 01:46:29.759000000
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | NUMBER_OF_FRAMES: 1585
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | NUMBER_OF_BYTES : 45027
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | _STATISTICS_WRITING_APP: mkvmerge v97.0 ('You Don't Have A Clue') 64-bit
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | _STATISTICS_TAGS: BPS DURATION NUMBER_OF_FRAMES NUMBER_OF_BYTES
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | Stream #0:14(est): Subtitle: subrip (dub)
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | Metadata:
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | BPS             : 52
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | DURATION        : 01:46:29.800000000
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | NUMBER_OF_FRAMES: 1642
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | NUMBER_OF_BYTES : 42022
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | _STATISTICS_WRITING_APP: mkvmerge v97.0 ('You Don't Have A Clue') 64-bit
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | _STATISTICS_TAGS: BPS DURATION NUMBER_OF_FRAMES NUMBER_OF_BYTES
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | Stream #0:15(fin): Subtitle: subrip (dub)
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | Metadata:
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | BPS             : 54
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | DURATION        : 01:46:29.759000000
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | NUMBER_OF_FRAMES: 1624
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | NUMBER_OF_BYTES : 43657
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | _STATISTICS_WRITING_APP: mkvmerge v97.0 ('You Don't Have A Clue') 64-bit
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | _STATISTICS_TAGS: BPS DURATION NUMBER_OF_FRAMES NUMBER_OF_BYTES
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | Stream #0:16(fre): Subtitle: subrip (dub)
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | Metadata:
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | BPS             : 51
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | DURATION        : 01:46:28.465000000
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | NUMBER_OF_FRAMES: 1553
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | NUMBER_OF_BYTES : 41367
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | _STATISTICS_WRITING_APP: mkvmerge v97.0 ('You Don't Have A Clue') 64-bit
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | _STATISTICS_TAGS: BPS DURATION NUMBER_OF_FRAMES NUMBER_OF_BYTES
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | Stream #0:17(hrv): Subtitle: subrip (dub)
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | Metadata:
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | BPS             : 57
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | DURATION        : 01:46:31.844000000
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | NUMBER_OF_FRAMES: 1630
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | NUMBER_OF_BYTES : 45698
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | _STATISTICS_WRITING_APP: mkvmerge v97.0 ('You Don't Have A Clue') 64-bit
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | _STATISTICS_TAGS: BPS DURATION NUMBER_OF_FRAMES NUMBER_OF_BYTES
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | Stream #0:18(hun): Subtitle: subrip (dub)
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | Metadata:
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | BPS             : 58
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | DURATION        : 01:46:29.759000000
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | NUMBER_OF_FRAMES: 1653
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | NUMBER_OF_BYTES : 46535
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | _STATISTICS_WRITING_APP: mkvmerge v97.0 ('You Don't Have A Clue') 64-bit
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | _STATISTICS_TAGS: BPS DURATION NUMBER_OF_FRAMES NUMBER_OF_BYTES
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | Stream #0:19(ind): Subtitle: subrip (dub)
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | Metadata:
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | BPS             : 55
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | DURATION        : 01:46:28.257000000
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | NUMBER_OF_FRAMES: 1633
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | NUMBER_OF_BYTES : 44404
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | _STATISTICS_WRITING_APP: mkvmerge v97.0 ('You Don't Have A Clue') 64-bit
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | _STATISTICS_TAGS: BPS DURATION NUMBER_OF_FRAMES NUMBER_OF_BYTES
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | Stream #0:20(ice): Subtitle: subrip (dub)
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | Metadata:
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | BPS             : 58
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | DURATION        : 01:46:29.800000000
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | NUMBER_OF_FRAMES: 1596
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | NUMBER_OF_BYTES : 46892
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | _STATISTICS_WRITING_APP: mkvmerge v97.0 ('You Don't Have A Clue') 64-bit
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | _STATISTICS_TAGS: BPS DURATION NUMBER_OF_FRAMES NUMBER_OF_BYTES
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | Stream #0:21(ita): Subtitle: subrip (dub)
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | Metadata:
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | BPS             : 58
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | DURATION        : 01:46:29.759000000
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | NUMBER_OF_FRAMES: 1401
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | NUMBER_OF_BYTES : 46631
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | _STATISTICS_WRITING_APP: mkvmerge v97.0 ('You Don't Have A Clue') 64-bit
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | _STATISTICS_TAGS: BPS DURATION NUMBER_OF_FRAMES NUMBER_OF_BYTES
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | Stream #0:22(lit): Subtitle: subrip (dub)
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | Metadata:
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | BPS             : 59
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | DURATION        : 01:46:29.759000000
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | NUMBER_OF_FRAMES: 1643
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | NUMBER_OF_BYTES : 47498
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | _STATISTICS_WRITING_APP: mkvmerge v97.0 ('You Don't Have A Clue') 64-bit
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | _STATISTICS_TAGS: BPS DURATION NUMBER_OF_FRAMES NUMBER_OF_BYTES
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | Stream #0:23(lav): Subtitle: subrip (dub)
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | Metadata:
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | BPS             : 58
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | DURATION        : 01:46:29.550000000
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | NUMBER_OF_FRAMES: 1606
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | NUMBER_OF_BYTES : 46333
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | _STATISTICS_WRITING_APP: mkvmerge v97.0 ('You Don't Have A Clue') 64-bit
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | _STATISTICS_TAGS: BPS DURATION NUMBER_OF_FRAMES NUMBER_OF_BYTES
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | Stream #0:24(nor): Subtitle: subrip (dub)
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | Metadata:
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | BPS             : 55
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | DURATION        : 01:46:29.759000000
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | NUMBER_OF_FRAMES: 1291
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | NUMBER_OF_BYTES : 44114
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | _STATISTICS_WRITING_APP: mkvmerge v97.0 ('You Don't Have A Clue') 64-bit
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | _STATISTICS_TAGS: BPS DURATION NUMBER_OF_FRAMES NUMBER_OF_BYTES
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | Stream #0:25(dut): Subtitle: subrip (dub)
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | Metadata:
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | BPS             : 51
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | DURATION        : 01:46:29.842000000
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | NUMBER_OF_FRAMES: 1119
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | NUMBER_OF_BYTES : 41400
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | _STATISTICS_WRITING_APP: mkvmerge v97.0 ('You Don't Have A Clue') 64-bit
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | _STATISTICS_TAGS: BPS DURATION NUMBER_OF_FRAMES NUMBER_OF_BYTES
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | Stream #0:26(pol): Subtitle: subrip (dub)
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | Metadata:
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | BPS             : 55
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | DURATION        : 01:46:29.759000000
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | NUMBER_OF_FRAMES: 1620
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | NUMBER_OF_BYTES : 43942
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | _STATISTICS_WRITING_APP: mkvmerge v97.0 ('You Don't Have A Clue') 64-bit
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | _STATISTICS_TAGS: BPS DURATION NUMBER_OF_FRAMES NUMBER_OF_BYTES
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | Stream #0:27(por): Subtitle: subrip (dub)
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | Metadata:
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | BPS             : 60
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | DURATION        : 01:46:29.800000000
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | NUMBER_OF_FRAMES: 1614
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | NUMBER_OF_BYTES : 48157
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | _STATISTICS_WRITING_APP: mkvmerge v97.0 ('You Don't Have A Clue') 64-bit
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | _STATISTICS_TAGS: BPS DURATION NUMBER_OF_FRAMES NUMBER_OF_BYTES
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | Stream #0:28(por): Subtitle: subrip (dub)
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | Metadata:
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | BPS             : 63
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | DURATION        : 01:46:29.800000000
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | NUMBER_OF_FRAMES: 1622
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | NUMBER_OF_BYTES : 50613
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | _STATISTICS_WRITING_APP: mkvmerge v97.0 ('You Don't Have A Clue') 64-bit
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | _STATISTICS_TAGS: BPS DURATION NUMBER_OF_FRAMES NUMBER_OF_BYTES
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | Stream #0:29(rum): Subtitle: subrip (dub)
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | Metadata:
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | BPS             : 56
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | DURATION        : 01:46:29.800000000
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | NUMBER_OF_FRAMES: 1483
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | NUMBER_OF_BYTES : 45020
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | _STATISTICS_WRITING_APP: mkvmerge v97.0 ('You Don't Have A Clue') 64-bit
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | _STATISTICS_TAGS: BPS DURATION NUMBER_OF_FRAMES NUMBER_OF_BYTES
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | Stream #0:30(slo): Subtitle: subrip (dub)
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | Metadata:
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | BPS             : 59
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | DURATION        : 01:46:29.759000000
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | NUMBER_OF_FRAMES: 1650
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | NUMBER_OF_BYTES : 47278
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | _STATISTICS_WRITING_APP: mkvmerge v97.0 ('You Don't Have A Clue') 64-bit
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | _STATISTICS_TAGS: BPS DURATION NUMBER_OF_FRAMES NUMBER_OF_BYTES
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | Stream #0:31(slv): Subtitle: subrip (dub)
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | Metadata:
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | BPS             : 52
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | DURATION        : 01:46:28.216000000
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | NUMBER_OF_FRAMES: 1144
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | NUMBER_OF_BYTES : 42004
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | _STATISTICS_WRITING_APP: mkvmerge v97.0 ('You Don't Have A Clue') 64-bit
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | _STATISTICS_TAGS: BPS DURATION NUMBER_OF_FRAMES NUMBER_OF_BYTES
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | Stream #0:32(srp): Subtitle: subrip (dub)
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | Metadata:
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | BPS             : 49
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | DURATION        : 01:46:29.800000000
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | NUMBER_OF_FRAMES: 1597
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | NUMBER_OF_BYTES : 39593
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | _STATISTICS_WRITING_APP: mkvmerge v97.0 ('You Don't Have A Clue') 64-bit
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | _STATISTICS_TAGS: BPS DURATION NUMBER_OF_FRAMES NUMBER_OF_BYTES
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | Stream #0:33(swe): Subtitle: subrip (dub)
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | Metadata:
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | BPS             : 62
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | DURATION        : 01:46:29.759000000
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | NUMBER_OF_FRAMES: 1521
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | NUMBER_OF_BYTES : 49644
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | _STATISTICS_WRITING_APP: mkvmerge v97.0 ('You Don't Have A Clue') 64-bit
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | _STATISTICS_TAGS: BPS DURATION NUMBER_OF_FRAMES NUMBER_OF_BYTES
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | Stream #0:34(tha): Subtitle: subrip (dub)
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | Metadata:
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | BPS             : 141
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | DURATION        : 01:46:28.257000000
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | NUMBER_OF_FRAMES: 1657
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | NUMBER_OF_BYTES : 113209
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | _STATISTICS_WRITING_APP: mkvmerge v97.0 ('You Don't Have A Clue') 64-bit
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | _STATISTICS_TAGS: BPS DURATION NUMBER_OF_FRAMES NUMBER_OF_BYTES
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | Stream #0:35(tur): Subtitle: subrip (dub)
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | Metadata:
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | BPS             : 60
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | DURATION        : 01:46:29.759000000
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | NUMBER_OF_FRAMES: 1654
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | NUMBER_OF_BYTES : 48087
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | _STATISTICS_WRITING_APP: mkvmerge v97.0 ('You Don't Have A Clue') 64-bit
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | _STATISTICS_TAGS: BPS DURATION NUMBER_OF_FRAMES NUMBER_OF_BYTES
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | Stream #0:36(ukr): Subtitle: subrip (dub)
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | Metadata:
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | BPS             : 89
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | DURATION        : 01:46:29.759000000
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | NUMBER_OF_FRAMES: 1615
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | NUMBER_OF_BYTES : 71777
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | _STATISTICS_WRITING_APP: mkvmerge v97.0 ('You Don't Have A Clue') 64-bit
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | _STATISTICS_TAGS: BPS DURATION NUMBER_OF_FRAMES NUMBER_OF_BYTES
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | Stream #0:37(chi): Subtitle: subrip (dub)
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | Metadata:
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | title           : Simplified
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | BPS             : 50
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | DURATION        : 01:46:43.939000000
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | NUMBER_OF_FRAMES: 1727
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | NUMBER_OF_BYTES : 40201
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | _STATISTICS_WRITING_APP: mkvmerge v97.0 ('You Don't Have A Clue') 64-bit
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | _STATISTICS_TAGS: BPS DURATION NUMBER_OF_FRAMES NUMBER_OF_BYTES
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | Stream mapping:
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | Stream #0:0 -> #0:0 (h264 (native) -> hevc (libx265))
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | Stream #0:1 -> #0:1 (eac3 (native) -> vorbis (libvorbis))
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | Stream #0:2 -> #0:2 (eac3 (native) -> vorbis (libvorbis))
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | Stream #0:3 -> #0:3 (copy)
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | Stream #0:4 -> #0:4 (copy)
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | Stream #0:5 -> #0:5 (copy)
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | Stream #0:6 -> #0:6 (copy)
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | Stream #0:7 -> #0:7 (copy)
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | Stream #0:8 -> #0:8 (copy)
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | Stream #0:9 -> #0:9 (copy)
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | Stream #0:10 -> #0:10 (copy)
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | Stream #0:11 -> #0:11 (copy)
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | Stream #0:12 -> #0:12 (copy)
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | Stream #0:13 -> #0:13 (copy)
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | Stream #0:14 -> #0:14 (copy)
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | Stream #0:15 -> #0:15 (copy)
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | Stream #0:16 -> #0:16 (copy)
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | Stream #0:17 -> #0:17 (copy)
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | Stream #0:18 -> #0:18 (copy)
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | Stream #0:19 -> #0:19 (copy)
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | Stream #0:20 -> #0:20 (copy)
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | Stream #0:21 -> #0:21 (copy)
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | Stream #0:22 -> #0:22 (copy)
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | Stream #0:23 -> #0:23 (copy)
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | Stream #0:24 -> #0:24 (copy)
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | Stream #0:25 -> #0:25 (copy)
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | Stream #0:26 -> #0:26 (copy)
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | Stream #0:27 -> #0:27 (copy)
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | Stream #0:28 -> #0:28 (copy)
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | Stream #0:29 -> #0:29 (copy)
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | Stream #0:30 -> #0:30 (copy)
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | Stream #0:31 -> #0:31 (copy)
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | Stream #0:32 -> #0:32 (copy)
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | Stream #0:33 -> #0:33 (copy)
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | Stream #0:34 -> #0:34 (copy)
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | Stream #0:35 -> #0:35 (copy)
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | Stream #0:36 -> #0:36 (copy)
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | Stream #0:37 -> #0:37 (copy)
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | x265 [info]: HEVC encoder version 3.5+1-f0c1022b6
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | x265 [info]: build info [Linux][GCC 13.2.0][64 bit] 8bit+10bit+12bit
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | x265 [info]: using cpu capabilities: MMX2 SSE2Fast LZCNT SSSE3 SSE4.2 AVX FMA3 BMI2 AVX2
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | x265 [info]: Main profile, Level-3.1 (Main tier)
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | x265 [info]: Thread pool created using 3 threads
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | x265 [info]: Slices                              : 1
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | x265 [info]: frame threads / pool features       : 2 / wpp(12 rows)
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | x265 [info]: Coding QT: max CU size, min CU size : 64 / 8
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | x265 [info]: Residual QT: max TU size, max depth : 32 / 1 inter / 1 intra
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | x265 [info]: ME / range / subpel / merge         : hex / 57 / 2 / 3
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | x265 [info]: Keyframe min / max / scenecut / bias  : 23 / 250 / 40 / 5.00
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | x265 [info]: Lookahead / bframes / badapt        : 20 / 4 / 2
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | x265 [info]: b-pyramid / weightp / weightb       : 1 / 1 / 0
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | x265 [info]: References / ref-limit  cu / depth  : 3 / off / on
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | x265 [info]: AQ: mode / str / qg-size / cu-tree  : 2 / 1.0 / 32 / 1
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | x265 [info]: Rate Control / qCompress            : CRF-22.9 / 0.60
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | x265 [info]: tools: rd=3 psy-rd=2.00 early-skip rskip mode=1 signhide tmvp
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | x265 [info]: tools: b-intra strong-intra-smoothing lslices=4 deblock sao
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | Output #0, matroska, to '/tmp/filemirage_work/tmp/The Cat In The Hat 2026 2026 1080p AMZN WEB-DL DD 5 1 H 264-playWEB.mkv':
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | Metadata:
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | encoder         : Lavf60.16.100
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | Stream #0:0: Video: hevc, yuv420p(tv, bt709, progressive), 1280x720 [SAR 9:8 DAR 2:1], q=2-31, 23.98 fps, 1k tbn (default)
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | Metadata:
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | BPS             : 7881954
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | DURATION        : 01:48:50.441000000
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | NUMBER_OF_FRAMES: 156574
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | NUMBER_OF_BYTES : 6434079672
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | _STATISTICS_WRITING_APP: mkvmerge v97.0 ('You Don't Have A Clue') 64-bit
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | _STATISTICS_TAGS: BPS DURATION NUMBER_OF_FRAMES NUMBER_OF_BYTES
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | encoder         : Lavc60.31.102 libx265
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | Side data:
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | cpb: bitrate max/min/avg: 0/0/0 buffer size: 0 vbv_delay: N/A
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | Stream #0:1(eng): Audio: vorbis (oV[0][0] / 0x566F), 48000 Hz, 5.1(side), fltp (default)
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | Metadata:
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | BPS             : 640000
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | DURATION        : 01:48:50.496000000
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | NUMBER_OF_FRAMES: 204078
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | NUMBER_OF_BYTES : 522439680
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | _STATISTICS_WRITING_APP: mkvmerge v97.0 ('You Don't Have A Clue') 64-bit
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | _STATISTICS_TAGS: BPS DURATION NUMBER_OF_FRAMES NUMBER_OF_BYTES
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | encoder         : Lavc60.31.102 libvorbis
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | Stream #0:2(rum): Audio: vorbis (oV[0][0] / 0x566F), 48000 Hz, 5.1(side), fltp
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | Metadata:
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | BPS             : 640000
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | DURATION        : 01:48:50.464000000
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | NUMBER_OF_FRAMES: 204077
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | NUMBER_OF_BYTES : 522437120
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | _STATISTICS_WRITING_APP: mkvmerge v97.0 ('You Don't Have A Clue') 64-bit
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | _STATISTICS_TAGS: BPS DURATION NUMBER_OF_FRAMES NUMBER_OF_BYTES
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | encoder         : Lavc60.31.102 libvorbis
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | Stream #0:3(eng): Subtitle: subrip (default) (original)
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | Metadata:
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | BPS             : 66
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | DURATION        : 01:46:28.555000000
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | NUMBER_OF_FRAMES: 1841
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | NUMBER_OF_BYTES : 52984
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | _STATISTICS_WRITING_APP: mkvmerge v97.0 ('You Don't Have A Clue') 64-bit
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | _STATISTICS_TAGS: BPS DURATION NUMBER_OF_FRAMES NUMBER_OF_BYTES
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | Stream #0:4(eng): Subtitle: subrip (original) (hearing impaired)
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | Metadata:
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | title           : SDH
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | BPS             : 89
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | DURATION        : 01:46:31.627000000
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | NUMBER_OF_FRAMES: 2349
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | NUMBER_OF_BYTES : 71668
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | _STATISTICS_WRITING_APP: mkvmerge v97.0 ('You Don't Have A Clue') 64-bit
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | _STATISTICS_TAGS: BPS DURATION NUMBER_OF_FRAMES NUMBER_OF_BYTES
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | Stream #0:5(rum): Subtitle: subrip (dub) (forced)
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | Metadata:
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | title           : Forced
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | BPS             : 0
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | DURATION        : 01:40:06.042000000
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | NUMBER_OF_FRAMES: 30
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | NUMBER_OF_BYTES : 665
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | _STATISTICS_WRITING_APP: mkvmerge v97.0 ('You Don't Have A Clue') 64-bit
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | _STATISTICS_TAGS: BPS DURATION NUMBER_OF_FRAMES NUMBER_OF_BYTES
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | Stream #0:6(ara): Subtitle: subrip (dub)
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | Metadata:
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | BPS             : 84
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | DURATION        : 01:46:29.800000000
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | NUMBER_OF_FRAMES: 1642
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | NUMBER_OF_BYTES : 67439
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | _STATISTICS_WRITING_APP: mkvmerge v97.0 ('You Don't Have A Clue') 64-bit
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | _STATISTICS_TAGS: BPS DURATION NUMBER_OF_FRAMES NUMBER_OF_BYTES
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | Stream #0:7(bul): Subtitle: subrip (dub)
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | Metadata:
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | BPS             : 93
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | DURATION        : 01:46:28.257000000
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | NUMBER_OF_FRAMES: 1653
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | NUMBER_OF_BYTES : 74708
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | _STATISTICS_WRITING_APP: mkvmerge v97.0 ('You Don't Have A Clue') 64-bit
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | _STATISTICS_TAGS: BPS DURATION NUMBER_OF_FRAMES NUMBER_OF_BYTES
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | Stream #0:8(cze): Subtitle: subrip (dub)
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | Metadata:
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | BPS             : 57
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | DURATION        : 01:46:29.759000000
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | NUMBER_OF_FRAMES: 1650
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | NUMBER_OF_BYTES : 45625
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | _STATISTICS_WRITING_APP: mkvmerge v97.0 ('You Don't Have A Clue') 64-bit
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | _STATISTICS_TAGS: BPS DURATION NUMBER_OF_FRAMES NUMBER_OF_BYTES
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | Stream #0:9(dan): Subtitle: subrip (dub)
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | Metadata:
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | BPS             : 56
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | DURATION        : 01:46:29.759000000
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | NUMBER_OF_FRAMES: 1652
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | NUMBER_OF_BYTES : 45444
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | _STATISTICS_WRITING_APP: mkvmerge v97.0 ('You Don't Have A Clue') 64-bit
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | _STATISTICS_TAGS: BPS DURATION NUMBER_OF_FRAMES NUMBER_OF_BYTES
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | Stream #0:10(ger): Subtitle: subrip (dub) (hearing impaired)
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | Metadata:
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | title           : SDH
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | BPS             : 78
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | DURATION        : 01:46:49.069000000
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | NUMBER_OF_FRAMES: 1471
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | NUMBER_OF_BYTES : 62608
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | _STATISTICS_WRITING_APP: mkvmerge v97.0 ('You Don't Have A Clue') 64-bit
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | _STATISTICS_TAGS: BPS DURATION NUMBER_OF_FRAMES NUMBER_OF_BYTES
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | Stream #0:11(gre): Subtitle: subrip (dub)
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | Metadata:
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | BPS             : 101
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | DURATION        : 01:46:29.759000000
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | NUMBER_OF_FRAMES: 1650
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | NUMBER_OF_BYTES : 80994
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | _STATISTICS_WRITING_APP: mkvmerge v97.0 ('You Don't Have A Clue') 64-bit
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | _STATISTICS_TAGS: BPS DURATION NUMBER_OF_FRAMES NUMBER_OF_BYTES
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | Stream #0:12(spa): Subtitle: subrip (dub)
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | Metadata:
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | BPS             : 58
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | DURATION        : 01:46:29.759000000
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | NUMBER_OF_FRAMES: 1651
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | NUMBER_OF_BYTES : 46565
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | _STATISTICS_WRITING_APP: mkvmerge v97.0 ('You Don't Have A Clue') 64-bit
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | _STATISTICS_TAGS: BPS DURATION NUMBER_OF_FRAMES NUMBER_OF_BYTES
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | Stream #0:13(spa): Subtitle: subrip (dub)
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | Metadata:
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | BPS             : 56
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | DURATION        : 01:46:29.759000000
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | NUMBER_OF_FRAMES: 1585
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | NUMBER_OF_BYTES : 45027
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | _STATISTICS_WRITING_APP: mkvmerge v97.0 ('You Don't Have A Clue') 64-bit
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | _STATISTICS_TAGS: BPS DURATION NUMBER_OF_FRAMES NUMBER_OF_BYTES
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | Stream #0:14(est): Subtitle: subrip (dub)
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | Metadata:
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | BPS             : 52
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | DURATION        : 01:46:29.800000000
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | NUMBER_OF_FRAMES: 1642
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | NUMBER_OF_BYTES : 42022
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | _STATISTICS_WRITING_APP: mkvmerge v97.0 ('You Don't Have A Clue') 64-bit
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | _STATISTICS_TAGS: BPS DURATION NUMBER_OF_FRAMES NUMBER_OF_BYTES
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | Stream #0:15(fin): Subtitle: subrip (dub)
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | Metadata:
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | BPS             : 54
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | DURATION        : 01:46:29.759000000
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | NUMBER_OF_FRAMES: 1624
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | NUMBER_OF_BYTES : 43657
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | _STATISTICS_WRITING_APP: mkvmerge v97.0 ('You Don't Have A Clue') 64-bit
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | _STATISTICS_TAGS: BPS DURATION NUMBER_OF_FRAMES NUMBER_OF_BYTES
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | Stream #0:16(fre): Subtitle: subrip (dub)
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | Metadata:
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | BPS             : 51
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | DURATION        : 01:46:28.465000000
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | NUMBER_OF_FRAMES: 1553
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | NUMBER_OF_BYTES : 41367
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | _STATISTICS_WRITING_APP: mkvmerge v97.0 ('You Don't Have A Clue') 64-bit
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | _STATISTICS_TAGS: BPS DURATION NUMBER_OF_FRAMES NUMBER_OF_BYTES
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | Stream #0:17(hrv): Subtitle: subrip (dub)
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | Metadata:
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | BPS             : 57
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | DURATION        : 01:46:31.844000000
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | NUMBER_OF_FRAMES: 1630
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | NUMBER_OF_BYTES : 45698
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | _STATISTICS_WRITING_APP: mkvmerge v97.0 ('You Don't Have A Clue') 64-bit
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | _STATISTICS_TAGS: BPS DURATION NUMBER_OF_FRAMES NUMBER_OF_BYTES
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | Stream #0:18(hun): Subtitle: subrip (dub)
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | Metadata:
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | BPS             : 58
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | DURATION        : 01:46:29.759000000
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | NUMBER_OF_FRAMES: 1653
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | NUMBER_OF_BYTES : 46535
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | _STATISTICS_WRITING_APP: mkvmerge v97.0 ('You Don't Have A Clue') 64-bit
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | _STATISTICS_TAGS: BPS DURATION NUMBER_OF_FRAMES NUMBER_OF_BYTES
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | Stream #0:19(ind): Subtitle: subrip (dub)
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | Metadata:
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | BPS             : 55
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | DURATION        : 01:46:28.257000000
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | NUMBER_OF_FRAMES: 1633
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | NUMBER_OF_BYTES : 44404
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | _STATISTICS_WRITING_APP: mkvmerge v97.0 ('You Don't Have A Clue') 64-bit
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | _STATISTICS_TAGS: BPS DURATION NUMBER_OF_FRAMES NUMBER_OF_BYTES
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | Stream #0:20(ice): Subtitle: subrip (dub)
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | Metadata:
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | BPS             : 58
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | DURATION        : 01:46:29.800000000
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | NUMBER_OF_FRAMES: 1596
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | NUMBER_OF_BYTES : 46892
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | _STATISTICS_WRITING_APP: mkvmerge v97.0 ('You Don't Have A Clue') 64-bit
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | _STATISTICS_TAGS: BPS DURATION NUMBER_OF_FRAMES NUMBER_OF_BYTES
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | Stream #0:21(ita): Subtitle: subrip (dub)
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | Metadata:
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | BPS             : 58
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | DURATION        : 01:46:29.759000000
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | NUMBER_OF_FRAMES: 1401
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | NUMBER_OF_BYTES : 46631
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | _STATISTICS_WRITING_APP: mkvmerge v97.0 ('You Don't Have A Clue') 64-bit
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | _STATISTICS_TAGS: BPS DURATION NUMBER_OF_FRAMES NUMBER_OF_BYTES
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | Stream #0:22(lit): Subtitle: subrip (dub)
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | Metadata:
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | BPS             : 59
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | DURATION        : 01:46:29.759000000
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | NUMBER_OF_FRAMES: 1643
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | NUMBER_OF_BYTES : 47498
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | _STATISTICS_WRITING_APP: mkvmerge v97.0 ('You Don't Have A Clue') 64-bit
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | _STATISTICS_TAGS: BPS DURATION NUMBER_OF_FRAMES NUMBER_OF_BYTES
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | Stream #0:23(lav): Subtitle: subrip (dub)
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | Metadata:
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | BPS             : 58
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | DURATION        : 01:46:29.550000000
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | NUMBER_OF_FRAMES: 1606
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | NUMBER_OF_BYTES : 46333
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | _STATISTICS_WRITING_APP: mkvmerge v97.0 ('You Don't Have A Clue') 64-bit
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | _STATISTICS_TAGS: BPS DURATION NUMBER_OF_FRAMES NUMBER_OF_BYTES
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | Stream #0:24(nor): Subtitle: subrip (dub)
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | Metadata:
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | BPS             : 55
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | DURATION        : 01:46:29.759000000
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | NUMBER_OF_FRAMES: 1291
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | NUMBER_OF_BYTES : 44114
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | _STATISTICS_WRITING_APP: mkvmerge v97.0 ('You Don't Have A Clue') 64-bit
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | _STATISTICS_TAGS: BPS DURATION NUMBER_OF_FRAMES NUMBER_OF_BYTES
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | Stream #0:25(dut): Subtitle: subrip (dub)
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | Metadata:
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | BPS             : 51
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | DURATION        : 01:46:29.842000000
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | NUMBER_OF_FRAMES: 1119
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | NUMBER_OF_BYTES : 41400
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | _STATISTICS_WRITING_APP: mkvmerge v97.0 ('You Don't Have A Clue') 64-bit
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | _STATISTICS_TAGS: BPS DURATION NUMBER_OF_FRAMES NUMBER_OF_BYTES
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | Stream #0:26(pol): Subtitle: subrip (dub)
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | Metadata:
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | BPS             : 55
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | DURATION        : 01:46:29.759000000
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | NUMBER_OF_FRAMES: 1620
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | NUMBER_OF_BYTES : 43942
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | _STATISTICS_WRITING_APP: mkvmerge v97.0 ('You Don't Have A Clue') 64-bit
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | _STATISTICS_TAGS: BPS DURATION NUMBER_OF_FRAMES NUMBER_OF_BYTES
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | Stream #0:27(por): Subtitle: subrip (dub)
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | Metadata:
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | BPS             : 60
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | DURATION        : 01:46:29.800000000
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | NUMBER_OF_FRAMES: 1614
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | NUMBER_OF_BYTES : 48157
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | _STATISTICS_WRITING_APP: mkvmerge v97.0 ('You Don't Have A Clue') 64-bit
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | _STATISTICS_TAGS: BPS DURATION NUMBER_OF_FRAMES NUMBER_OF_BYTES
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | Stream #0:28(por): Subtitle: subrip (dub)
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | Metadata:
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | BPS             : 63
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | DURATION        : 01:46:29.800000000
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | NUMBER_OF_FRAMES: 1622
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | NUMBER_OF_BYTES : 50613
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | _STATISTICS_WRITING_APP: mkvmerge v97.0 ('You Don't Have A Clue') 64-bit
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | _STATISTICS_TAGS: BPS DURATION NUMBER_OF_FRAMES NUMBER_OF_BYTES
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | Stream #0:29(rum): Subtitle: subrip (dub)
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | Metadata:
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | BPS             : 56
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | DURATION        : 01:46:29.800000000
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | NUMBER_OF_FRAMES: 1483
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | NUMBER_OF_BYTES : 45020
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | _STATISTICS_WRITING_APP: mkvmerge v97.0 ('You Don't Have A Clue') 64-bit
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | _STATISTICS_TAGS: BPS DURATION NUMBER_OF_FRAMES NUMBER_OF_BYTES
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | Stream #0:30(slo): Subtitle: subrip (dub)
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | Metadata:
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | BPS             : 59
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | DURATION        : 01:46:29.759000000
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | NUMBER_OF_FRAMES: 1650
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | NUMBER_OF_BYTES : 47278
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | _STATISTICS_WRITING_APP: mkvmerge v97.0 ('You Don't Have A Clue') 64-bit
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | _STATISTICS_TAGS: BPS DURATION NUMBER_OF_FRAMES NUMBER_OF_BYTES
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | Stream #0:31(slv): Subtitle: subrip (dub)
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | Metadata:
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | BPS             : 52
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | DURATION        : 01:46:28.216000000
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | NUMBER_OF_FRAMES: 1144
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | NUMBER_OF_BYTES : 42004
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | _STATISTICS_WRITING_APP: mkvmerge v97.0 ('You Don't Have A Clue') 64-bit
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | _STATISTICS_TAGS: BPS DURATION NUMBER_OF_FRAMES NUMBER_OF_BYTES
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | Stream #0:32(srp): Subtitle: subrip (dub)
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | Metadata:
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | BPS             : 49
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | DURATION        : 01:46:29.800000000
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | NUMBER_OF_FRAMES: 1597
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | NUMBER_OF_BYTES : 39593
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | _STATISTICS_WRITING_APP: mkvmerge v97.0 ('You Don't Have A Clue') 64-bit
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | _STATISTICS_TAGS: BPS DURATION NUMBER_OF_FRAMES NUMBER_OF_BYTES
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | Stream #0:33(swe): Subtitle: subrip (dub)
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | Metadata:
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | BPS             : 62
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | DURATION        : 01:46:29.759000000
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | NUMBER_OF_FRAMES: 1521
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | NUMBER_OF_BYTES : 49644
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | _STATISTICS_WRITING_APP: mkvmerge v97.0 ('You Don't Have A Clue') 64-bit
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | _STATISTICS_TAGS: BPS DURATION NUMBER_OF_FRAMES NUMBER_OF_BYTES
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | Stream #0:34(tha): Subtitle: subrip (dub)
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | Metadata:
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | BPS             : 141
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | DURATION        : 01:46:28.257000000
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | NUMBER_OF_FRAMES: 1657
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | NUMBER_OF_BYTES : 113209
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | _STATISTICS_WRITING_APP: mkvmerge v97.0 ('You Don't Have A Clue') 64-bit
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | _STATISTICS_TAGS: BPS DURATION NUMBER_OF_FRAMES NUMBER_OF_BYTES
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | Stream #0:35(tur): Subtitle: subrip (dub)
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | Metadata:
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | BPS             : 60
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | DURATION        : 01:46:29.759000000
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | NUMBER_OF_FRAMES: 1654
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | NUMBER_OF_BYTES : 48087
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | _STATISTICS_WRITING_APP: mkvmerge v97.0 ('You Don't Have A Clue') 64-bit
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | _STATISTICS_TAGS: BPS DURATION NUMBER_OF_FRAMES NUMBER_OF_BYTES
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | Stream #0:36(ukr): Subtitle: subrip (dub)
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | Metadata:
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | BPS             : 89
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | DURATION        : 01:46:29.759000000
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | NUMBER_OF_FRAMES: 1615
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | NUMBER_OF_BYTES : 71777
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | _STATISTICS_WRITING_APP: mkvmerge v97.0 ('You Don't Have A Clue') 64-bit
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | _STATISTICS_TAGS: BPS DURATION NUMBER_OF_FRAMES NUMBER_OF_BYTES
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | Stream #0:37(chi): Subtitle: subrip (dub)
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | Metadata:
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | title           : Simplified
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | BPS             : 50
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | DURATION        : 01:46:43.939000000
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | NUMBER_OF_FRAMES: 1727
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | NUMBER_OF_BYTES : 40201
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | _STATISTICS_WRITING_APP: mkvmerge v97.0 ('You Don't Have A Clue') 64-bit
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | _STATISTICS_TAGS: BPS DURATION NUMBER_OF_FRAMES NUMBER_OF_BYTES
+2026-12-21 22:28:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | frame=    0 fps=0.0 q=0.0 size=      30kB time=00:00:00.43 bitrate= 558.0kbits/s speed=14.5x rss=115MB
+2026-12-21 22:28:42 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | frame= 1314 fps= 43 q=25.0 size=    9472kB time=00:00:56.25 bitrate=1379.3kbits/s speed=1.85x rss=346MB
+2026-12-21 22:29:12 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | frame= 2401 fps= 40 q=23.1 size=   19968kB time=00:01:41.61 bitrate=1609.7kbits/s speed=1.68x rss=353MB
+2026-12-21 22:29:42 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | frame= 3848 fps= 42 q=22.8 size=   30464kB time=00:02:41.91 bitrate=1541.3kbits/s speed=1.78x rss=363MB
+2026-12-21 22:30:12 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | frame= 4585 fps= 38 q=30.5 size=   37120kB time=00:03:12.88 bitrate=1576.5kbits/s speed= 1.6x rss=370MB
+2026-12-21 22:30:42 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | frame= 5306 fps= 35 q=25.5 size=   51200kB time=00:03:42.94 bitrate=1881.3kbits/s speed=1.48x rss=377MB
+2026-12-21 22:31:13 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | frame= 6760 fps= 37 q=24.9 size=   69120kB time=00:04:43.56 bitrate=1996.8kbits/s speed=1.56x rss=379MB
+2026-12-21 22:31:43 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | frame= 8405 fps= 40 q=24.7 size=   86272kB time=00:05:52.03 bitrate=2007.6kbits/s speed=1.66x rss=379MB
+2026-12-21 22:32:13 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | frame= 9781 fps= 40 q=29.8 size=   99072kB time=00:06:49.37 bitrate=1982.5kbits/s speed=1.69x rss=380MB
+2026-12-21 22:32:44 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | frame=11165 fps= 41 q=24.7 size=  112384kB time=00:07:47.22 bitrate=1970.5kbits/s speed=1.71x rss=384MB
+2026-12-21 22:33:14 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | frame=12471 fps= 41 q=20.3 size=  125696kB time=00:08:41.75 bitrate=1973.5kbits/s speed=1.73x rss=384MB
+2026-12-21 22:33:44 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | frame=13894 fps= 42 q=23.4 size=  138240kB time=00:09:41.10 bitrate=1948.8kbits/s speed=1.75x rss=384MB
+2026-12-21 22:34:14 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | frame=15820 fps= 44 q=29.6 size=  153344kB time=00:11:01.37 bitrate=1899.4kbits/s speed=1.82x rss=384MB
+2026-12-21 22:34:44 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | frame=17710 fps= 45 q=23.4 size=  167936kB time=00:12:20.21 bitrate=1858.6kbits/s speed=1.88x rss=384MB
+2026-12-21 22:35:15 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | frame=19158 fps= 45 q=23.3 size=  177152kB time=00:13:20.61 bitrate=1812.7kbits/s speed=1.89x rss=385MB
+2026-12-21 22:35:45 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | frame=20783 fps= 46 q=29.0 size=  194048kB time=00:14:28.40 bitrate=1830.5kbits/s speed=1.91x rss=385MB
+2026-12-21 22:36:15 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | frame=22547 fps= 47 q=27.4 size=  206592kB time=00:15:41.94 bitrate=1796.7kbits/s speed=1.95x rss=385MB
+2026-12-21 22:36:45 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | frame=24253 fps= 47 q=29.6 size=  214784kB time=00:16:52.94 bitrate=1737.0kbits/s speed=1.97x rss=385MB
+2026-12-21 22:37:15 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | frame=26184 fps= 48 q=28.1 size=  226304kB time=00:18:13.55 bitrate=1695.3kbits/s speed=2.01x rss=385MB
+2026-12-21 22:37:46 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | frame=27980 fps= 49 q=28.1 size=  235008kB time=00:19:28.56 bitrate=1647.5kbits/s speed=2.03x rss=385MB
+2026-12-21 22:38:16 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | frame=29399 fps= 49 q=27.7 size=  245248kB time=00:20:27.67 bitrate=1636.5kbits/s speed=2.03x rss=385MB
+2026-12-21 22:38:46 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | frame=30504 fps= 48 q=28.6 size=  256000kB time=00:21:13.72 bitrate=1646.5kbits/s speed=2.01x rss=385MB
+2026-12-21 22:39:17 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | frame=31719 fps= 48 q=28.4 size=  265728kB time=00:22:04.44 bitrate=1643.6kbits/s speed=1.99x rss=385MB
+2026-12-21 22:39:47 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | frame=32974 fps= 47 q=25.0 size=  275456kB time=00:22:56.71 bitrate=1639.1kbits/s speed=1.98x rss=385MB
+2026-12-21 22:40:17 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | frame=33983 fps= 47 q=27.1 size=  285696kB time=00:23:38.78 bitrate=1649.6kbits/s speed=1.95x rss=385MB
+2026-12-21 22:40:48 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | frame=35187 fps= 46 q=23.9 size=  296192kB time=00:24:29.27 bitrate=1651.4kbits/s speed=1.94x rss=386MB
+2026-12-21 22:41:18 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | frame=36149 fps= 46 q=29.9 size=  306432kB time=00:25:09.24 bitrate=1663.3kbits/s speed=1.92x rss=386MB
+2026-12-21 22:41:49 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | frame=37440 fps= 46 q=23.8 size=  315136kB time=00:26:03.08 bitrate=1651.6kbits/s speed=1.91x rss=386MB
+2026-12-21 22:42:19 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | frame=38557 fps= 45 q=27.3 size=  327936kB time=00:26:49.56 bitrate=1669.1kbits/s speed= 1.9x rss=386MB
+2026-12-21 22:42:49 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | frame=40282 fps= 46 q=23.1 size=  337920kB time=00:28:01.56 bitrate=1646.2kbits/s speed=1.92x rss=386MB
+2026-12-21 22:43:20 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | frame=41504 fps= 46 q=27.8 size=  348672kB time=00:28:52.70 bitrate=1648.5kbits/s speed=1.91x rss=387MB
+2026-12-21 22:43:50 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | frame=43004 fps= 46 q=29.7 size=  360704kB time=00:29:55.19 bitrate=1646.0kbits/s speed=1.91x rss=387MB
+2026-12-21 22:44:20 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | frame=44400 fps= 46 q=22.2 size=  369152kB time=00:30:53.50 bitrate=1631.6kbits/s speed=1.91x rss=387MB
+2026-12-21 22:44:50 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | frame=45489 fps= 46 q=26.2 size=  379392kB time=00:31:38.88 bitrate=1636.7kbits/s speed= 1.9x rss=388MB
+2026-12-21 22:45:21 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | frame=46652 fps= 45 q=24.7 size=  388608kB time=00:32:27.43 bitrate=1634.7kbits/s speed=1.89x rss=388MB
+2026-12-21 22:45:51 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | frame=47669 fps= 45 q=26.0 size=  398592kB time=00:33:09.64 bitrate=1641.1kbits/s speed=1.88x rss=388MB
+2026-12-21 22:46:22 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | frame=48592 fps= 45 q=28.8 size=  412928kB time=00:33:48.22 bitrate=1667.8kbits/s speed=1.86x rss=389MB
+2026-12-21 22:46:52 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | frame=49740 fps= 44 q=29.0 size=  426752kB time=00:34:36.02 bitrate=1684.0kbits/s speed=1.85x rss=389MB
+2026-12-21 22:47:22 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | frame=51381 fps= 45 q=23.1 size=  437248kB time=00:35:44.60 bitrate=1670.2kbits/s speed=1.86x rss=389MB
+2026-12-21 22:47:53 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | frame=52869 fps= 45 q=28.9 size=  448768kB time=00:36:46.65 bitrate=1666.0kbits/s speed=1.87x rss=389MB
+2026-12-21 22:48:23 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | frame=54440 fps= 45 q=21.8 size=  460032kB time=00:37:52.19 bitrate=1658.6kbits/s speed=1.87x rss=389MB
+2026-12-21 22:48:53 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | frame=56235 fps= 45 q=27.9 size=  468480kB time=00:39:07.06 bitrate=1635.1kbits/s speed=1.89x rss=389MB
+2026-12-21 22:49:24 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | frame=57435 fps= 45 q=27.1 size=  478976kB time=00:39:57.11 bitrate=1636.9kbits/s speed=1.88x rss=389MB
+2026-12-21 22:49:54 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | frame=58675 fps= 45 q=28.1 size=  487424kB time=00:40:48.92 bitrate=1630.5kbits/s speed=1.88x rss=389MB
+2026-12-21 22:50:24 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | frame=59825 fps= 45 q=20.9 size=  500480kB time=00:41:36.73 bitrate=1642.1kbits/s speed=1.87x rss=389MB
+2026-12-21 22:50:55 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | frame=61336 fps= 45 q=29.8 size=  510208kB time=00:42:39.81 bitrate=1632.8kbits/s speed=1.88x rss=389MB
+2026-12-21 22:51:25 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | frame=62753 fps= 45 q=23.0 size=  518400kB time=00:43:38.80 bitrate=1621.6kbits/s speed=1.88x rss=389MB
+2026-12-21 22:51:55 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | frame=64151 fps= 45 q=27.2 size=  527872kB time=00:44:37.14 bitrate=1615.3kbits/s speed=1.88x rss=389MB
+2026-12-21 22:52:26 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | frame=65591 fps= 45 q=29.1 size=  537088kB time=00:45:37.16 bitrate=1607.4kbits/s speed=1.88x rss=389MB
+2026-12-21 22:52:56 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | frame=67048 fps= 45 q=25.1 size=  545792kB time=00:46:38.00 bitrate=1598.0kbits/s speed=1.88x rss=389MB
+2026-12-21 22:53:26 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | frame=68129 fps= 45 q=29.9 size=  554752kB time=00:47:23.12 bitrate=1598.4kbits/s speed=1.88x rss=389MB
+2026-12-21 22:53:57 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | frame=69816 fps= 45 q=29.6 size=  564992kB time=00:48:33.40 bitrate=1588.7kbits/s speed=1.89x rss=389MB
+2026-12-21 22:54:27 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | frame=70939 fps= 45 q=28.8 size=  573696kB time=00:49:20.31 bitrate=1587.6kbits/s speed=1.88x rss=389MB
+2026-12-21 22:54:57 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | frame=71936 fps= 45 q=29.0 size=  587264kB time=00:50:01.73 bitrate=1602.7kbits/s speed=1.87x rss=390MB
+2026-12-21 22:55:27 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | frame=73040 fps= 45 q=29.8 size=  604160kB time=00:50:47.79 bitrate=1623.9kbits/s speed=1.86x rss=390MB
+2026-12-21 22:55:58 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | frame=74269 fps= 45 q=29.4 size=  617216kB time=00:51:39.05 bitrate=1631.5kbits/s speed=1.86x rss=391MB
+2026-12-21 22:56:28 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | frame=75450 fps= 44 q=29.3 size=  630016kB time=00:52:28.42 bitrate=1639.3kbits/s speed=1.86x rss=391MB
+2026-12-21 22:56:58 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | frame=76496 fps= 44 q=26.0 size=  638464kB time=00:53:12.09 bitrate=1638.5kbits/s speed=1.85x rss=391MB
+2026-12-21 22:57:29 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | frame=77185 fps= 44 q=27.8 size=  649472kB time=00:53:40.74 bitrate=1651.9kbits/s speed=1.83x rss=391MB
+2026-12-21 22:57:59 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | frame=78507 fps= 44 q=27.6 size=  659968kB time=00:54:36.03 bitrate=1650.3kbits/s speed=1.83x rss=391MB
+2026-12-21 22:58:29 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | frame=80040 fps= 44 q=26.4 size=  667648kB time=00:55:40.04 bitrate=1637.5kbits/s speed=1.84x rss=391MB
+2026-12-21 22:59:00 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | frame=81297 fps= 44 q=27.9 size=  677376kB time=00:56:32.18 bitrate=1635.8kbits/s speed=1.83x rss=391MB
+2026-12-21 22:59:30 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | frame=82273 fps= 44 q=27.0 size=  686848kB time=00:57:12.94 bitrate=1639.0kbits/s speed=1.83x rss=391MB
+2026-12-21 23:00:01 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | frame=83313 fps= 44 q=28.3 size=  695040kB time=00:57:56.37 bitrate=1637.8kbits/s speed=1.82x rss=391MB
+2026-12-21 23:00:31 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | frame=84652 fps= 44 q=27.2 size=  706816kB time=00:58:52.24 bitrate=1639.3kbits/s speed=1.82x rss=391MB
+2026-12-21 23:01:01 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | frame=86268 fps= 44 q=29.8 size=  717824kB time=00:59:59.53 bitrate=1633.7kbits/s speed=1.83x rss=391MB
+2026-12-21 23:01:32 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | frame=88024 fps= 44 q=29.9 size=  729344kB time=01:01:12.89 bitrate=1626.7kbits/s speed=1.84x rss=391MB
+2026-12-21 23:02:02 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | frame=88988 fps= 44 q=28.0 size=  738560kB time=01:01:53.04 bitrate=1629.5kbits/s speed=1.83x rss=391MB
+2026-12-21 23:02:33 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | frame=89879 fps= 44 q=27.4 size=  749056kB time=01:02:30.19 bitrate=1636.3kbits/s speed=1.82x rss=391MB
+2026-12-21 23:03:03 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | frame=91151 fps= 44 q=28.6 size=  758528kB time=01:03:23.30 bitrate=1633.8kbits/s speed=1.82x rss=391MB
+2026-12-21 23:03:33 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | frame=92308 fps= 43 q=24.9 size=  770304kB time=01:04:11.62 bitrate=1638.4kbits/s speed=1.82x rss=391MB
+2026-12-21 23:04:04 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | frame=93389 fps= 43 q=26.9 size=  781568kB time=01:04:56.60 bitrate=1643.1kbits/s speed=1.81x rss=391MB
+2026-12-21 23:04:34 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | frame=94673 fps= 43 q=29.2 size=  792832kB time=01:05:50.38 bitrate=1644.1kbits/s speed=1.81x rss=391MB
+2026-12-21 23:05:04 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | frame=96113 fps= 43 q=29.5 size=  803840kB time=01:06:50.22 bitrate=1642.1kbits/s speed=1.81x rss=391MB
+2026-12-21 23:05:34 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | frame=97497 fps= 43 q=24.7 size=  816128kB time=01:07:47.85 bitrate=1643.5kbits/s speed=1.81x rss=391MB
+2026-12-21 23:06:04 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | frame=98772 fps= 43 q=29.0 size=  826880kB time=01:08:41.12 bitrate=1643.7kbits/s speed=1.81x rss=391MB
+2026-12-21 23:06:35 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | frame=100193 fps= 43 q=28.7 size=  841216kB time=01:09:40.38 bitrate=1648.5kbits/s speed=1.81x rss=392MB
+2026-12-21 23:07:05 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | frame=101437 fps= 43 q=26.5 size=  850432kB time=01:10:32.23 bitrate=1646.1kbits/s speed=1.81x rss=392MB
+2026-12-21 23:07:36 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | frame=102252 fps= 43 q=24.6 size=  860160kB time=01:11:06.20 bitrate=1651.7kbits/s speed= 1.8x rss=392MB
+2026-12-21 23:08:06 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | frame=103535 fps= 43 q=29.4 size=  870656kB time=01:11:59.83 bitrate=1651.1kbits/s speed= 1.8x rss=392MB
+2026-12-21 23:08:36 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | frame=104594 fps= 43 q=24.3 size=  879104kB time=01:12:44.17 bitrate=1650.2kbits/s speed= 1.8x rss=392MB
+2026-12-21 23:09:07 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | frame=106179 fps= 43 q=28.1 size=  887808kB time=01:13:50.22 bitrate=1641.7kbits/s speed= 1.8x rss=392MB
+2026-12-21 23:09:37 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | frame=107808 fps= 43 q=22.9 size=  895232kB time=01:14:57.98 bitrate=1630.5kbits/s speed=1.81x rss=392MB
+2026-12-21 23:10:07 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | frame=108962 fps= 43 q=28.8 size=  904448kB time=01:15:46.13 bitrate=1629.8kbits/s speed=1.81x rss=392MB
+2026-12-21 23:10:37 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | frame=110488 fps= 43 q=28.3 size=  913920kB time=01:16:49.86 bitrate=1624.1kbits/s speed=1.81x rss=392MB
+2026-12-21 23:11:08 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | frame=111806 fps= 43 q=23.6 size=  922880kB time=01:17:44.85 bitrate=1620.7kbits/s speed=1.81x rss=392MB
+2026-12-21 23:11:38 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | frame=112926 fps= 43 q=23.2 size=  931840kB time=01:18:31.44 bitrate=1620.2kbits/s speed=1.81x rss=392MB
+2026-12-21 23:12:08 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | frame=113973 fps= 43 q=29.2 size=  944384kB time=01:19:15.18 bitrate=1626.9kbits/s speed= 1.8x rss=392MB
+2026-12-21 23:12:38 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | frame=115182 fps= 43 q=28.4 size=  958464kB time=01:20:05.50 bitrate=1633.9kbits/s speed= 1.8x rss=392MB
+2026-12-21 23:13:08 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | frame=116845 fps= 43 q=29.4 size=  970240kB time=01:21:14.82 bitrate=1630.5kbits/s speed=1.81x rss=392MB
+2026-12-21 23:13:38 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | frame=118087 fps= 43 q=26.7 size=  979456kB time=01:22:06.86 bitrate=1628.6kbits/s speed=1.81x rss=392MB
+2026-12-21 23:14:09 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | frame=118891 fps= 43 q=25.1 size=  993024kB time=01:22:40.37 bitrate=1640.0kbits/s speed= 1.8x rss=392MB
+2026-12-21 23:14:39 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | frame=119890 fps= 43 q=26.0 size= 1008128kB time=01:23:21.98 bitrate=1651.1kbits/s speed=1.79x rss=392MB
+2026-12-21 23:15:09 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | frame=120702 fps= 43 q=29.2 size= 1021952kB time=01:23:55.79 bitrate=1662.5kbits/s speed=1.79x rss=392MB
+2026-12-21 23:15:40 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | frame=121852 fps= 43 q=28.9 size= 1034496kB time=01:24:43.79 bitrate=1667.0kbits/s speed=1.78x rss=392MB
+2026-12-21 23:16:10 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | frame=123202 fps= 43 q=29.0 size= 1051136kB time=01:25:40.12 bitrate=1675.2kbits/s speed=1.79x rss=392MB
+2026-12-21 23:16:40 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | frame=124565 fps= 43 q=29.2 size= 1066496kB time=01:26:37.00 bitrate=1681.1kbits/s speed=1.79x rss=392MB
+2026-12-21 23:17:10 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | frame=126087 fps= 43 q=23.1 size= 1080320kB time=01:27:40.43 bitrate=1682.4kbits/s speed=1.79x rss=392MB
+2026-12-21 23:17:40 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | frame=127255 fps= 43 q=27.6 size= 1094144kB time=01:28:29.14 bitrate=1688.3kbits/s speed=1.79x rss=392MB
+2026-12-21 23:18:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | frame=128444 fps= 43 q=28.2 size= 1104896kB time=01:29:18.71 bitrate=1689.1kbits/s speed=1.79x rss=392MB
+2026-12-21 23:18:41 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | frame=129598 fps= 43 q=28.4 size= 1116928kB time=01:30:06.80 bitrate=1692.3kbits/s speed=1.78x rss=392MB
+2026-12-21 23:19:11 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | frame=131071 fps= 43 q=28.7 size= 1131264kB time=01:31:08.19 bitrate=1694.8kbits/s speed=1.79x rss=392MB
+2026-12-21 23:19:42 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | frame=132625 fps= 43 q=28.7 size= 1146880kB time=01:32:13.00 bitrate=1698.0kbits/s speed=1.79x rss=393MB
+2026-12-21 23:20:12 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | frame=134700 fps= 43 q=29.0 size= 1158400kB time=01:33:39.54 bitrate=1688.7kbits/s speed= 1.8x rss=393MB
+2026-12-21 23:20:43 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | frame=137053 fps= 43 q=23.8 size= 1170432kB time=01:35:17.71 bitrate=1676.9kbits/s speed=1.81x rss=393MB
+2026-12-21 23:21:13 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | frame=138696 fps= 44 q=29.8 size= 1182976kB time=01:36:26.25 bitrate=1674.8kbits/s speed=1.82x rss=393MB
+2026-12-21 23:21:43 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | frame=140619 fps= 44 q=29.9 size= 1193984kB time=01:37:46.57 bitrate=1667.3kbits/s speed=1.83x rss=393MB
+2026-12-21 23:22:13 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | frame=142504 fps= 44 q=29.8 size= 1204224kB time=01:39:05.16 bitrate=1659.3kbits/s speed=1.83x rss=393MB
+2026-12-21 23:22:44 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | frame=144174 fps= 44 q=28.3 size= 1217536kB time=01:40:14.96 bitrate=1658.2kbits/s speed=1.84x rss=393MB
+2026-12-21 23:23:14 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | frame=146306 fps= 44 q=28.5 size= 1230336kB time=01:41:43.83 bitrate=1651.2kbits/s speed=1.85x rss=393MB
+2026-12-21 23:23:44 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | frame=148790 fps= 45 q=28.6 size= 1244672kB time=01:43:27.42 bitrate=1642.6kbits/s speed=1.86x rss=394MB
+2026-12-21 23:24:14 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | frame=151139 fps= 45 q=29.7 size= 1262592kB time=01:45:05.26 bitrate=1640.4kbits/s speed=1.87x rss=394MB
+2026-12-21 23:24:44 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | frame=153371 fps= 45 q=26.9 size= 1275392kB time=01:46:38.30 bitrate=1632.9kbits/s speed=1.89x rss=395MB
+2026-12-21 23:25:14 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | [out#0/matroska @ 0x55de27ea9bc0] video:888387kB audio:387622kB subtitle:1728kB other streams:0kB global headers:17kB muxing overhead: 0.764198%
+2026-12-21 23:25:14 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | x265 [info]: frame I:   1840, Avg QP:21.24  kb/s: 6781.30
+2026-12-21 23:25:14 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | x265 [info]: frame P:  45168, Avg QP:23.74  kb/s: 2292.51
+2026-12-21 23:25:14 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | x265 [info]: frame B: 109566, Avg QP:28.52  kb/s: 532.50
+2026-12-21 23:25:14 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | x265 [info]: Weighted P-Frames: Y:3.3% UV:2.3%
+2026-12-21 23:25:14 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | x265 [info]: consecutive B-frames: 14.6% 10.3% 12.1% 53.6% 9.5%
+2026-12-21 23:25:14 | [[1/1] The Cat In The Hat 2026 2026 1080p AMZN ] ffmpeg | encoded 156574 frames in 3423.00s (45.74 fps), 1113.65 kb/s, Avg QP:27.05
+2026-12-21 23:25:14 | [1/1] The Cat In The Hat 2026 2026 1080p AMZN  ENCODED | whole file 1615 kb/s | 7.48 GB -> 1.32 GB | took 57.1 min
+2026-12-21 23:25:14 | UPLOAD START The Cat In The Hat 2026 2026 1080p AMZN WEB-DL DD 5 1 H 264-playWEB.mkv (1257.33 MB)
+2026-12-21 23:25:56 | UPLOADED The Cat In The Hat 2026 2026 1080p AMZN WEB-DL DD 5 1 H 264-playWEB.mkv (1257.33 MB)
+2026-12-21 23:25:56 | ALL DONE
+2026-12-21 23:25:56 | UPLOAD START logs/run50911311779_20261221_232556_encode.txt (0.10 MB)
+2026-12-21 23:25:57 | UPLOADED logs/run50911311779_20261221_232556_encode.txt (0.10 MB)
+2026-12-21 23:25:57 | UPLOAD START logs/run50911311779_20261221_232556_events.txt (0.00 MB)
+2026-12-21 23:25:58 | UPLOADED logs/run50911311779_20261221_232556_events.txt (0.00 MB)
+2026-12-21 23:25:58 | UPLOAD START logs/run50911311779_20261221_232556_test.txt (6.62 MB)
+2026-12-21 23:25:59 | UPLOADED logs/run50911311779_20261221_232556_test.txt (6.62 MB)
+2026-12-21 23:25:59 | UPLOAD START logs/run50911311779_20261221_232556_dates.json (0.00 MB)
+2026-12-21 23:25:59 | UPLOADED logs/run50911311779_20261221_232556_dates.json (0.00 MB)
