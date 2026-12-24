@@ -3,7 +3,7 @@ name: Sengi - Download, Encode & Upload to Oracle
 on:
   push:
     branches:
-      - onsn
+      - onsbn
   workflow_dispatch:
     inputs:
       runner:
@@ -249,6 +249,30 @@ jobs:
                   ["ffprobe", "-v", "error", "-show_entries", "format=duration",
                    "-of", "default=noprint_wrappers=1:nokey=1", str(p)]).decode().strip())
 
+          # ---------------- audio: keep English tracks only ----------------
+          def audio_maps(src, tag):
+              info = json.loads(subprocess.check_output(
+                  ["ffprobe", "-v", "error", "-select_streams", "a",
+                   "-show_entries", "stream=index:stream_tags=language,title",
+                   "-of", "json", str(src)]))
+              streams = info.get("streams", [])
+              keep = []
+              for s in streams:
+                  tags = {k.lower(): v.lower() for k, v in s.get("tags", {}).items()}
+                  lang = tags.get("language", "und").split("-")[0]
+                  titled = lang == "und" and re.search(r"\b(eng|english)\b", tags.get("title", ""))
+                  if lang in ("eng", "en", "english") or titled:
+                      keep.append(s["index"])
+              if not keep:
+                  if streams:
+                      ev(f"{tag} AUDIO | no English track found, keeping all {len(streams)}")
+                  return ["-map", "0:a?"]
+              ev(f"{tag} AUDIO | keeping {len(keep)} English of {len(streams)} track(s)")
+              maps = []
+              for i in keep:
+                  maps += ["-map", f"0:{i}"]
+              return maps + ["-disposition:a:0", "default"]
+
           # ---------------- per-video CRF test ----------------
           def sample_kbps(src, starts, clip, crf, tag):
               out = TMP / f"t{crf:g}.mkv"
@@ -401,8 +425,10 @@ jobs:
                           crf = FALLBACK
                       try:
                           cmd = ["ffmpeg", "-nostdin", "-y", "-hide_banner", "-loglevel", "info", "-stats",
-                                 "-i", str(src), "-c:v", "libx265", *PRESET_OPT, "-map", "0", "-crf", crf,
-                                 "-scodec", "copy", "-vf", f"scale={SCALE}",
+                                 "-i", str(src),
+                                 "-map", "0:v", *audio_maps(src, tag), "-map", "0:s?", "-map", "0:t?",
+                                 "-c:v", "libx265", *PRESET_OPT, "-crf", crf,
+                                 "-c:s", "copy", "-vf", f"scale={SCALE}",
                                  "-threads", THREADS, "-x265-params", X265P, str(tmp)]
                           ev(f"{tag} ENCODE START | CRF {crf}")
                           t0 = time.time()
