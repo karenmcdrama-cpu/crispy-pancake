@@ -1,0 +1,223 @@
+2026-12-24 02:33:55 | JOB START | threads 3 (x265 pools=3:frame-threads=2) | 1 video(s), 0 other file(s) | per-video CRF test, target 990 kb/s | scale 1280:720 | preset default
+2026-12-24 02:41:46 | [1/1] Daniel e a Fornalha Ardente.2026.1080p.W TEST | CRF 23: 652 kb/s | CRF 26: 433 kb/s | 12.75% less bitrate per CRF point
+2026-12-24 02:46:29 | [1/1] Daniel e a Fornalha Ardente.2026.1080p.W TEST | estimate CRF 19.9 -> verify 1023 kb/s (+3.3% vs 990) -> final CRF 20.1
+2026-12-24 02:46:29 | [1/1] Daniel e a Fornalha Ardente.2026.1080p.W AUDIO | keeping 1 English of 2 track(s)
+2026-12-24 02:46:29 | [1/1] Daniel e a Fornalha Ardente.2026.1080p.W ENCODE START | CRF 20.1
+2026-12-24 02:46:29 | [[1/1] Daniel e a Fornalha Ardente.2026.1080p.W] ffmpeg | Input #0, matroska,webm, from '/tmp/filemirage_work/extracted/Daniel e a Fornalha Ardente.2026.1080p.WEB-DL.x264.DUAL.5.1.mkv':
+2026-12-24 02:46:29 | [[1/1] Daniel e a Fornalha Ardente.2026.1080p.W] ffmpeg | Metadata:
+2026-12-24 02:46:29 | [[1/1] Daniel e a Fornalha Ardente.2026.1080p.W] ffmpeg | title           : COMANDO1.COM
+2026-12-24 02:46:29 | [[1/1] Daniel e a Fornalha Ardente.2026.1080p.W] ffmpeg | encoder         : libebml v1.4.1 + libmatroska v1.6.2
+2026-12-24 02:46:29 | [[1/1] Daniel e a Fornalha Ardente.2026.1080p.W] ffmpeg | creation_time   : 2026-12-10T10:32:21.000000Z
+2026-12-24 02:46:29 | [[1/1] Daniel e a Fornalha Ardente.2026.1080p.W] ffmpeg | Duration: 01:47:59.04, start: 0.000000, bitrate: 3469 kb/s
+2026-12-24 02:46:29 | [[1/1] Daniel e a Fornalha Ardente.2026.1080p.W] ffmpeg | Stream #0:0: Video: h264 (Main), yuv420p(tv, bt709, progressive), 1920x800 [SAR 1:1 DAR 12:5], 24 fps, 24 tbr, 1k tbn (default)
+2026-12-24 02:46:29 | [[1/1] Daniel e a Fornalha Ardente.2026.1080p.W] ffmpeg | Metadata:
+2026-12-24 02:46:29 | [[1/1] Daniel e a Fornalha Ardente.2026.1080p.W] ffmpeg | BPS-eng         : 2698088
+2026-12-24 02:46:29 | [[1/1] Daniel e a Fornalha Ardente.2026.1080p.W] ffmpeg | DURATION-eng    : 01:47:59.000000000
+2026-12-24 02:46:29 | [[1/1] Daniel e a Fornalha Ardente.2026.1080p.W] ffmpeg | NUMBER_OF_FRAMES-eng: 155496
+2026-12-24 02:46:29 | [[1/1] Daniel e a Fornalha Ardente.2026.1080p.W] ffmpeg | NUMBER_OF_BYTES-eng: 2185114486
+2026-12-24 02:46:29 | [[1/1] Daniel e a Fornalha Ardente.2026.1080p.W] ffmpeg | _STATISTICS_WRITING_APP-eng: mkvmerge v53.0.0 ('Fool's Gold') 64-bit
+2026-12-24 02:46:29 | [[1/1] Daniel e a Fornalha Ardente.2026.1080p.W] ffmpeg | _STATISTICS_WRITING_DATE_UTC-eng: 2026-12-10 10:32:21
+2026-12-24 02:46:29 | [[1/1] Daniel e a Fornalha Ardente.2026.1080p.W] ffmpeg | _STATISTICS_TAGS-eng: BPS DURATION NUMBER_OF_FRAMES NUMBER_OF_BYTES
+2026-12-24 02:46:29 | [[1/1] Daniel e a Fornalha Ardente.2026.1080p.W] ffmpeg | Stream #0:1(por): Audio: aac (LC), 48000 Hz, 5.1, fltp (default)
+2026-12-24 02:46:29 | [[1/1] Daniel e a Fornalha Ardente.2026.1080p.W] ffmpeg | Metadata:
+2026-12-24 02:46:29 | [[1/1] Daniel e a Fornalha Ardente.2026.1080p.W] ffmpeg | BPS-eng         : 384009
+2026-12-24 02:46:29 | [[1/1] Daniel e a Fornalha Ardente.2026.1080p.W] ffmpeg | DURATION-eng    : 01:47:58.976000000
+2026-12-24 02:46:29 | [[1/1] Daniel e a Fornalha Ardente.2026.1080p.W] ffmpeg | NUMBER_OF_FRAMES-eng: 303702
+2026-12-24 02:46:29 | [[1/1] Daniel e a Fornalha Ardente.2026.1080p.W] ffmpeg | NUMBER_OF_BYTES-eng: 310998414
+2026-12-24 02:46:29 | [[1/1] Daniel e a Fornalha Ardente.2026.1080p.W] ffmpeg | _STATISTICS_WRITING_APP-eng: mkvmerge v53.0.0 ('Fool's Gold') 64-bit
+2026-12-24 02:46:29 | [[1/1] Daniel e a Fornalha Ardente.2026.1080p.W] ffmpeg | _STATISTICS_WRITING_DATE_UTC-eng: 2026-12-10 10:32:21
+2026-12-24 02:46:29 | [[1/1] Daniel e a Fornalha Ardente.2026.1080p.W] ffmpeg | _STATISTICS_TAGS-eng: BPS DURATION NUMBER_OF_FRAMES NUMBER_OF_BYTES
+2026-12-24 02:46:29 | [[1/1] Daniel e a Fornalha Ardente.2026.1080p.W] ffmpeg | Stream #0:2(eng): Audio: aac (LC), 48000 Hz, 5.1, fltp
+2026-12-24 02:46:29 | [[1/1] Daniel e a Fornalha Ardente.2026.1080p.W] ffmpeg | Metadata:
+2026-12-24 02:46:29 | [[1/1] Daniel e a Fornalha Ardente.2026.1080p.W] ffmpeg | BPS-eng         : 384041
+2026-12-24 02:46:29 | [[1/1] Daniel e a Fornalha Ardente.2026.1080p.W] ffmpeg | DURATION-eng    : 01:47:59.040000000
+2026-12-24 02:46:29 | [[1/1] Daniel e a Fornalha Ardente.2026.1080p.W] ffmpeg | NUMBER_OF_FRAMES-eng: 303705
+2026-12-24 02:46:29 | [[1/1] Daniel e a Fornalha Ardente.2026.1080p.W] ffmpeg | NUMBER_OF_BYTES-eng: 311027158
+2026-12-24 02:46:29 | [[1/1] Daniel e a Fornalha Ardente.2026.1080p.W] ffmpeg | _STATISTICS_WRITING_APP-eng: mkvmerge v53.0.0 ('Fool's Gold') 64-bit
+2026-12-24 02:46:29 | [[1/1] Daniel e a Fornalha Ardente.2026.1080p.W] ffmpeg | _STATISTICS_WRITING_DATE_UTC-eng: 2026-12-10 10:32:21
+2026-12-24 02:46:29 | [[1/1] Daniel e a Fornalha Ardente.2026.1080p.W] ffmpeg | _STATISTICS_TAGS-eng: BPS DURATION NUMBER_OF_FRAMES NUMBER_OF_BYTES
+2026-12-24 02:46:29 | [[1/1] Daniel e a Fornalha Ardente.2026.1080p.W] ffmpeg | Stream #0:3(por): Subtitle: subrip (default)
+2026-12-24 02:46:29 | [[1/1] Daniel e a Fornalha Ardente.2026.1080p.W] ffmpeg | Metadata:
+2026-12-24 02:46:29 | [[1/1] Daniel e a Fornalha Ardente.2026.1080p.W] ffmpeg | BPS-eng         : 41
+2026-12-24 02:46:29 | [[1/1] Daniel e a Fornalha Ardente.2026.1080p.W] ffmpeg | DURATION-eng    : 01:46:30.625000000
+2026-12-24 02:46:29 | [[1/1] Daniel e a Fornalha Ardente.2026.1080p.W] ffmpeg | NUMBER_OF_FRAMES-eng: 1032
+2026-12-24 02:46:29 | [[1/1] Daniel e a Fornalha Ardente.2026.1080p.W] ffmpeg | NUMBER_OF_BYTES-eng: 33497
+2026-12-24 02:46:29 | [[1/1] Daniel e a Fornalha Ardente.2026.1080p.W] ffmpeg | _STATISTICS_WRITING_APP-eng: mkvmerge v53.0.0 ('Fool's Gold') 64-bit
+2026-12-24 02:46:29 | [[1/1] Daniel e a Fornalha Ardente.2026.1080p.W] ffmpeg | _STATISTICS_WRITING_DATE_UTC-eng: 2026-12-10 10:32:21
+2026-12-24 02:46:29 | [[1/1] Daniel e a Fornalha Ardente.2026.1080p.W] ffmpeg | _STATISTICS_TAGS-eng: BPS DURATION NUMBER_OF_FRAMES NUMBER_OF_BYTES
+2026-12-24 02:46:29 | [[1/1] Daniel e a Fornalha Ardente.2026.1080p.W] ffmpeg | Stream mapping:
+2026-12-24 02:46:29 | [[1/1] Daniel e a Fornalha Ardente.2026.1080p.W] ffmpeg | Stream #0:0 -> #0:0 (h264 (native) -> hevc (libx265))
+2026-12-24 02:46:29 | [[1/1] Daniel e a Fornalha Ardente.2026.1080p.W] ffmpeg | Stream #0:2 -> #0:1 (aac (native) -> vorbis (libvorbis))
+2026-12-24 02:46:29 | [[1/1] Daniel e a Fornalha Ardente.2026.1080p.W] ffmpeg | Stream #0:3 -> #0:2 (copy)
+2026-12-24 02:46:29 | [[1/1] Daniel e a Fornalha Ardente.2026.1080p.W] ffmpeg | x265 [info]: HEVC encoder version 3.5+1-f0c1022b6
+2026-12-24 02:46:29 | [[1/1] Daniel e a Fornalha Ardente.2026.1080p.W] ffmpeg | x265 [info]: build info [Linux][GCC 13.2.0][64 bit] 8bit+10bit+12bit
+2026-12-24 02:46:29 | [[1/1] Daniel e a Fornalha Ardente.2026.1080p.W] ffmpeg | x265 [info]: using cpu capabilities: MMX2 SSE2Fast LZCNT SSSE3 SSE4.2 AVX FMA3 BMI2 AVX2
+2026-12-24 02:46:29 | [[1/1] Daniel e a Fornalha Ardente.2026.1080p.W] ffmpeg | x265 [info]: Main profile, Level-3.1 (Main tier)
+2026-12-24 02:46:29 | [[1/1] Daniel e a Fornalha Ardente.2026.1080p.W] ffmpeg | x265 [info]: Thread pool created using 3 threads
+2026-12-24 02:46:29 | [[1/1] Daniel e a Fornalha Ardente.2026.1080p.W] ffmpeg | x265 [info]: Slices                              : 1
+2026-12-24 02:46:29 | [[1/1] Daniel e a Fornalha Ardente.2026.1080p.W] ffmpeg | x265 [info]: frame threads / pool features       : 2 / wpp(12 rows)
+2026-12-24 02:46:29 | [[1/1] Daniel e a Fornalha Ardente.2026.1080p.W] ffmpeg | x265 [info]: Coding QT: max CU size, min CU size : 64 / 8
+2026-12-24 02:46:29 | [[1/1] Daniel e a Fornalha Ardente.2026.1080p.W] ffmpeg | x265 [info]: Residual QT: max TU size, max depth : 32 / 1 inter / 1 intra
+2026-12-24 02:46:29 | [[1/1] Daniel e a Fornalha Ardente.2026.1080p.W] ffmpeg | x265 [info]: ME / range / subpel / merge         : hex / 57 / 2 / 3
+2026-12-24 02:46:29 | [[1/1] Daniel e a Fornalha Ardente.2026.1080p.W] ffmpeg | x265 [info]: Keyframe min / max / scenecut / bias  : 24 / 250 / 40 / 5.00
+2026-12-24 02:46:29 | [[1/1] Daniel e a Fornalha Ardente.2026.1080p.W] ffmpeg | x265 [info]: Lookahead / bframes / badapt        : 20 / 4 / 2
+2026-12-24 02:46:29 | [[1/1] Daniel e a Fornalha Ardente.2026.1080p.W] ffmpeg | x265 [info]: b-pyramid / weightp / weightb       : 1 / 1 / 0
+2026-12-24 02:46:29 | [[1/1] Daniel e a Fornalha Ardente.2026.1080p.W] ffmpeg | x265 [info]: References / ref-limit  cu / depth  : 3 / off / on
+2026-12-24 02:46:29 | [[1/1] Daniel e a Fornalha Ardente.2026.1080p.W] ffmpeg | x265 [info]: AQ: mode / str / qg-size / cu-tree  : 2 / 1.0 / 32 / 1
+2026-12-24 02:46:29 | [[1/1] Daniel e a Fornalha Ardente.2026.1080p.W] ffmpeg | x265 [info]: Rate Control / qCompress            : CRF-20.1 / 0.60
+2026-12-24 02:46:29 | [[1/1] Daniel e a Fornalha Ardente.2026.1080p.W] ffmpeg | x265 [info]: tools: rd=3 psy-rd=2.00 early-skip rskip mode=1 signhide tmvp
+2026-12-24 02:46:29 | [[1/1] Daniel e a Fornalha Ardente.2026.1080p.W] ffmpeg | x265 [info]: tools: b-intra strong-intra-smoothing lslices=4 deblock sao
+2026-12-24 02:46:29 | [[1/1] Daniel e a Fornalha Ardente.2026.1080p.W] ffmpeg | Output #0, matroska, to '/tmp/filemirage_work/tmp/Daniel e a Fornalha Ardente.2026.1080p.WEB-DL.x264.DUAL.5.1.mkv':
+2026-12-24 02:46:29 | [[1/1] Daniel e a Fornalha Ardente.2026.1080p.W] ffmpeg | Metadata:
+2026-12-24 02:46:29 | [[1/1] Daniel e a Fornalha Ardente.2026.1080p.W] ffmpeg | title           : COMANDO1.COM
+2026-12-24 02:46:29 | [[1/1] Daniel e a Fornalha Ardente.2026.1080p.W] ffmpeg | encoder         : Lavf60.16.100
+2026-12-24 02:46:29 | [[1/1] Daniel e a Fornalha Ardente.2026.1080p.W] ffmpeg | Stream #0:0: Video: hevc, yuv420p(tv, bt709, progressive), 1280x720 [SAR 27:20 DAR 12:5], q=2-31, 24 fps, 1k tbn (default)
+2026-12-24 02:46:29 | [[1/1] Daniel e a Fornalha Ardente.2026.1080p.W] ffmpeg | Metadata:
+2026-12-24 02:46:29 | [[1/1] Daniel e a Fornalha Ardente.2026.1080p.W] ffmpeg | BPS-eng         : 2698088
+2026-12-24 02:46:29 | [[1/1] Daniel e a Fornalha Ardente.2026.1080p.W] ffmpeg | DURATION-eng    : 01:47:59.000000000
+2026-12-24 02:46:29 | [[1/1] Daniel e a Fornalha Ardente.2026.1080p.W] ffmpeg | NUMBER_OF_FRAMES-eng: 155496
+2026-12-24 02:46:29 | [[1/1] Daniel e a Fornalha Ardente.2026.1080p.W] ffmpeg | NUMBER_OF_BYTES-eng: 2185114486
+2026-12-24 02:46:29 | [[1/1] Daniel e a Fornalha Ardente.2026.1080p.W] ffmpeg | _STATISTICS_WRITING_APP-eng: mkvmerge v53.0.0 ('Fool's Gold') 64-bit
+2026-12-24 02:46:29 | [[1/1] Daniel e a Fornalha Ardente.2026.1080p.W] ffmpeg | _STATISTICS_WRITING_DATE_UTC-eng: 2026-12-10 10:32:21
+2026-12-24 02:46:29 | [[1/1] Daniel e a Fornalha Ardente.2026.1080p.W] ffmpeg | _STATISTICS_TAGS-eng: BPS DURATION NUMBER_OF_FRAMES NUMBER_OF_BYTES
+2026-12-24 02:46:29 | [[1/1] Daniel e a Fornalha Ardente.2026.1080p.W] ffmpeg | encoder         : Lavc60.31.102 libx265
+2026-12-24 02:46:29 | [[1/1] Daniel e a Fornalha Ardente.2026.1080p.W] ffmpeg | Side data:
+2026-12-24 02:46:29 | [[1/1] Daniel e a Fornalha Ardente.2026.1080p.W] ffmpeg | cpb: bitrate max/min/avg: 0/0/0 buffer size: 0 vbv_delay: N/A
+2026-12-24 02:46:29 | [[1/1] Daniel e a Fornalha Ardente.2026.1080p.W] ffmpeg | Stream #0:1(eng): Audio: vorbis (oV[0][0] / 0x566F), 48000 Hz, 5.1, fltp (default)
+2026-12-24 02:46:29 | [[1/1] Daniel e a Fornalha Ardente.2026.1080p.W] ffmpeg | Metadata:
+2026-12-24 02:46:29 | [[1/1] Daniel e a Fornalha Ardente.2026.1080p.W] ffmpeg | BPS-eng         : 384041
+2026-12-24 02:46:29 | [[1/1] Daniel e a Fornalha Ardente.2026.1080p.W] ffmpeg | DURATION-eng    : 01:47:59.040000000
+2026-12-24 02:46:29 | [[1/1] Daniel e a Fornalha Ardente.2026.1080p.W] ffmpeg | NUMBER_OF_FRAMES-eng: 303705
+2026-12-24 02:46:29 | [[1/1] Daniel e a Fornalha Ardente.2026.1080p.W] ffmpeg | NUMBER_OF_BYTES-eng: 311027158
+2026-12-24 02:46:29 | [[1/1] Daniel e a Fornalha Ardente.2026.1080p.W] ffmpeg | _STATISTICS_WRITING_APP-eng: mkvmerge v53.0.0 ('Fool's Gold') 64-bit
+2026-12-24 02:46:29 | [[1/1] Daniel e a Fornalha Ardente.2026.1080p.W] ffmpeg | _STATISTICS_WRITING_DATE_UTC-eng: 2026-12-10 10:32:21
+2026-12-24 02:46:29 | [[1/1] Daniel e a Fornalha Ardente.2026.1080p.W] ffmpeg | _STATISTICS_TAGS-eng: BPS DURATION NUMBER_OF_FRAMES NUMBER_OF_BYTES
+2026-12-24 02:46:29 | [[1/1] Daniel e a Fornalha Ardente.2026.1080p.W] ffmpeg | encoder         : Lavc60.31.102 libvorbis
+2026-12-24 02:46:29 | [[1/1] Daniel e a Fornalha Ardente.2026.1080p.W] ffmpeg | Stream #0:2(por): Subtitle: subrip (default)
+2026-12-24 02:46:29 | [[1/1] Daniel e a Fornalha Ardente.2026.1080p.W] ffmpeg | Metadata:
+2026-12-24 02:46:29 | [[1/1] Daniel e a Fornalha Ardente.2026.1080p.W] ffmpeg | BPS-eng         : 41
+2026-12-24 02:46:29 | [[1/1] Daniel e a Fornalha Ardente.2026.1080p.W] ffmpeg | DURATION-eng    : 01:46:30.625000000
+2026-12-24 02:46:29 | [[1/1] Daniel e a Fornalha Ardente.2026.1080p.W] ffmpeg | NUMBER_OF_FRAMES-eng: 1032
+2026-12-24 02:46:29 | [[1/1] Daniel e a Fornalha Ardente.2026.1080p.W] ffmpeg | NUMBER_OF_BYTES-eng: 33497
+2026-12-24 02:46:29 | [[1/1] Daniel e a Fornalha Ardente.2026.1080p.W] ffmpeg | _STATISTICS_WRITING_APP-eng: mkvmerge v53.0.0 ('Fool's Gold') 64-bit
+2026-12-24 02:46:29 | [[1/1] Daniel e a Fornalha Ardente.2026.1080p.W] ffmpeg | _STATISTICS_WRITING_DATE_UTC-eng: 2026-12-10 10:32:21
+2026-12-24 02:46:29 | [[1/1] Daniel e a Fornalha Ardente.2026.1080p.W] ffmpeg | _STATISTICS_TAGS-eng: BPS DURATION NUMBER_OF_FRAMES NUMBER_OF_BYTES
+2026-12-24 02:46:29 | [[1/1] Daniel e a Fornalha Ardente.2026.1080p.W] ffmpeg | frame=    0 fps=0.0 q=0.0 size=      12kB time=00:00:00.43 bitrate= 215.3kbits/s speed=18.4x rss=102MB
+2026-12-24 02:46:59 | [[1/1] Daniel e a Fornalha Ardente.2026.1080p.W] ffmpeg | frame= 1602 fps= 53 q=22.6 size=    7680kB time=00:01:08.22 bitrate= 922.1kbits/s speed=2.26x rss=343MB
+2026-12-24 02:47:29 | [[1/1] Daniel e a Fornalha Ardente.2026.1080p.W] ffmpeg | frame= 3133 fps= 52 q=23.3 size=   16896kB time=00:02:11.97 bitrate=1048.8kbits/s speed=2.19x rss=352MB
+2026-12-24 02:48:00 | [[1/1] Daniel e a Fornalha Ardente.2026.1080p.W] ffmpeg | frame= 4328 fps= 48 q=18.0 size=   26880kB time=00:03:01.74 bitrate=1211.6kbits/s speed=   2x rss=356MB
+2026-12-24 02:48:30 | [[1/1] Daniel e a Fornalha Ardente.2026.1080p.W] ffmpeg | frame= 5766 fps= 48 q=22.9 size=   36608kB time=00:04:01.67 bitrate=1240.9kbits/s speed=   2x rss=360MB
+2026-12-24 02:49:00 | [[1/1] Daniel e a Fornalha Ardente.2026.1080p.W] ffmpeg | frame= 7469 fps= 49 q=25.1 size=   46336kB time=00:05:12.60 bitrate=1214.3kbits/s speed=2.06x rss=366MB
+2026-12-24 02:49:31 | [[1/1] Daniel e a Fornalha Ardente.2026.1080p.W] ffmpeg | frame= 9312 fps= 51 q=19.7 size=   55040kB time=00:06:29.46 bitrate=1157.7kbits/s speed=2.14x rss=367MB
+2026-12-24 02:50:01 | [[1/1] Daniel e a Fornalha Ardente.2026.1080p.W] ffmpeg | frame=10477 fps= 49 q=21.7 size=   66816kB time=00:07:17.94 bitrate=1249.8kbits/s speed=2.07x rss=367MB
+2026-12-24 02:50:31 | [[1/1] Daniel e a Fornalha Ardente.2026.1080p.W] ffmpeg | frame=11302 fps= 47 q=26.3 size=   76032kB time=00:07:52.28 bitrate=1318.8kbits/s speed=1.95x rss=368MB
+2026-12-24 02:51:01 | [[1/1] Daniel e a Fornalha Ardente.2026.1080p.W] ffmpeg | frame=12203 fps= 45 q=25.5 size=   89088kB time=00:08:29.84 bitrate=1431.4kbits/s speed=1.87x rss=370MB
+2026-12-24 02:51:32 | [[1/1] Daniel e a Fornalha Ardente.2026.1080p.W] ffmpeg | frame=12982 fps= 43 q=25.5 size=  100352kB time=00:09:02.29 bitrate=1515.9kbits/s speed=1.79x rss=370MB
+2026-12-24 02:52:02 | [[1/1] Daniel e a Fornalha Ardente.2026.1080p.W] ffmpeg | frame=13990 fps= 42 q=21.2 size=  110080kB time=00:09:44.35 bitrate=1543.2kbits/s speed=1.75x rss=370MB
+2026-12-24 02:52:32 | [[1/1] Daniel e a Fornalha Ardente.2026.1080p.W] ffmpeg | frame=15071 fps= 41 q=25.6 size=  121344kB time=00:10:29.46 bitrate=1579.2kbits/s speed=1.73x rss=370MB
+2026-12-24 02:53:03 | [[1/1] Daniel e a Fornalha Ardente.2026.1080p.W] ffmpeg | frame=16462 fps= 42 q=23.0 size=  131328kB time=00:11:27.32 bitrate=1565.3kbits/s speed=1.75x rss=370MB
+2026-12-24 02:53:33 | [[1/1] Daniel e a Fornalha Ardente.2026.1080p.W] ffmpeg | frame=17666 fps= 42 q=20.4 size=  141312kB time=00:12:17.68 bitrate=1569.3kbits/s speed=1.74x rss=370MB
+2026-12-24 02:54:03 | [[1/1] Daniel e a Fornalha Ardente.2026.1080p.W] ffmpeg | frame=19136 fps= 42 q=20.4 size=  153600kB time=00:13:18.69 bitrate=1575.4kbits/s speed=1.76x rss=370MB
+2026-12-24 02:54:33 | [[1/1] Daniel e a Fornalha Ardente.2026.1080p.W] ffmpeg | frame=20988 fps= 43 q=26.4 size=  162304kB time=00:14:35.97 bitrate=1517.9kbits/s speed=1.81x rss=370MB
+2026-12-24 02:55:04 | [[1/1] Daniel e a Fornalha Ardente.2026.1080p.W] ffmpeg | frame=22883 fps= 44 q=27.5 size=  168704kB time=00:15:54.80 bitrate=1447.4kbits/s speed=1.86x rss=370MB
+2026-12-24 02:55:34 | [[1/1] Daniel e a Fornalha Ardente.2026.1080p.W] ffmpeg | frame=24979 fps= 46 q=27.8 size=  174848kB time=00:17:22.19 bitrate=1374.4kbits/s speed=1.91x rss=370MB
+2026-12-24 02:56:04 | [[1/1] Daniel e a Fornalha Ardente.2026.1080p.W] ffmpeg | frame=26726 fps= 46 q=19.8 size=  180736kB time=00:18:35.00 bitrate=1327.9kbits/s speed=1.94x rss=370MB
+2026-12-24 02:56:35 | [[1/1] Daniel e a Fornalha Ardente.2026.1080p.W] ffmpeg | frame=28146 fps= 46 q=19.2 size=  190464kB time=00:19:34.16 bitrate=1328.8kbits/s speed=1.94x rss=370MB
+2026-12-24 02:57:05 | [[1/1] Daniel e a Fornalha Ardente.2026.1080p.W] ffmpeg | frame=29978 fps= 47 q=19.5 size=  198400kB time=00:20:50.42 bitrate=1299.8kbits/s speed=1.97x rss=370MB
+2026-12-24 02:57:35 | [[1/1] Daniel e a Fornalha Ardente.2026.1080p.W] ffmpeg | frame=30907 fps= 46 q=19.6 size=  210688kB time=00:21:29.25 bitrate=1338.7kbits/s speed=1.94x rss=371MB
+2026-12-24 02:58:05 | [[1/1] Daniel e a Fornalha Ardente.2026.1080p.W] ffmpeg | frame=32305 fps= 46 q=26.6 size=  220672kB time=00:22:27.39 bitrate=1341.7kbits/s speed=1.93x rss=371MB
+2026-12-24 02:58:35 | [[1/1] Daniel e a Fornalha Ardente.2026.1080p.W] ffmpeg | frame=33470 fps= 46 q=26.3 size=  229888kB time=00:23:16.02 bitrate=1349.0kbits/s speed=1.92x rss=371MB
+2026-12-24 02:59:06 | [[1/1] Daniel e a Fornalha Ardente.2026.1080p.W] ffmpeg | frame=34408 fps= 45 q=25.2 size=  242432kB time=00:23:55.03 bitrate=1383.9kbits/s speed= 1.9x rss=372MB
+2026-12-24 02:59:36 | [[1/1] Daniel e a Fornalha Ardente.2026.1080p.W] ffmpeg | frame=36284 fps= 46 q=27.3 size=  251392kB time=00:25:13.19 bitrate=1361.0kbits/s speed=1.92x rss=372MB
+2026-12-24 03:00:07 | [[1/1] Daniel e a Fornalha Ardente.2026.1080p.W] ffmpeg | frame=37839 fps= 46 q=26.1 size=  259072kB time=00:26:17.96 bitrate=1345.0kbits/s speed=1.93x rss=372MB
+2026-12-24 03:00:37 | [[1/1] Daniel e a Fornalha Ardente.2026.1080p.W] ffmpeg | frame=39635 fps= 47 q=24.1 size=  268032kB time=00:27:32.87 bitrate=1328.4kbits/s speed=1.95x rss=372MB
+2026-12-24 03:01:07 | [[1/1] Daniel e a Fornalha Ardente.2026.1080p.W] ffmpeg | frame=41355 fps= 47 q=19.4 size=  276736kB time=00:28:44.50 bitrate=1314.6kbits/s speed=1.96x rss=372MB
+2026-12-24 03:01:38 | [[1/1] Daniel e a Fornalha Ardente.2026.1080p.W] ffmpeg | frame=43321 fps= 48 q=22.4 size=  283648kB time=00:30:06.47 bitrate=1286.3kbits/s speed=1.99x rss=372MB
+2026-12-24 03:02:08 | [[1/1] Daniel e a Fornalha Ardente.2026.1080p.W] ffmpeg | frame=44429 fps= 47 q=25.4 size=  294912kB time=00:30:52.60 bitrate=1304.1kbits/s speed=1.97x rss=372MB
+2026-12-24 03:02:38 | [[1/1] Daniel e a Fornalha Ardente.2026.1080p.W] ffmpeg | frame=45516 fps= 47 q=21.0 size=  306944kB time=00:31:37.96 bitrate=1324.8kbits/s speed=1.96x rss=372MB
+2026-12-24 03:03:08 | [[1/1] Daniel e a Fornalha Ardente.2026.1080p.W] ffmpeg | frame=47520 fps= 48 q=23.0 size=  317440kB time=00:33:01.41 bitrate=1312.4kbits/s speed=1.98x rss=372MB
+2026-12-24 03:03:38 | [[1/1] Daniel e a Fornalha Ardente.2026.1080p.W] ffmpeg | frame=48738 fps= 47 q=24.1 size=  325632kB time=00:33:52.09 bitrate=1312.7kbits/s speed=1.97x rss=372MB
+2026-12-24 03:04:08 | [[1/1] Daniel e a Fornalha Ardente.2026.1080p.W] ffmpeg | frame=49843 fps= 47 q=20.4 size=  334336kB time=00:34:38.19 bitrate=1317.9kbits/s speed=1.96x rss=372MB
+2026-12-24 03:04:39 | [[1/1] Daniel e a Fornalha Ardente.2026.1080p.W] ffmpeg | frame=51185 fps= 47 q=24.6 size=  343552kB time=00:35:34.10 bitrate=1318.8kbits/s speed=1.96x rss=372MB
+2026-12-24 03:05:09 | [[1/1] Daniel e a Fornalha Ardente.2026.1080p.W] ffmpeg | frame=52859 fps= 47 q=20.6 size=  355072kB time=00:36:43.84 bitrate=1319.9kbits/s speed=1.97x rss=372MB
+2026-12-24 03:05:40 | [[1/1] Daniel e a Fornalha Ardente.2026.1080p.W] ffmpeg | frame=54514 fps= 47 q=20.2 size=  366080kB time=00:37:52.88 bitrate=1319.4kbits/s speed=1.98x rss=372MB
+2026-12-24 03:06:10 | [[1/1] Daniel e a Fornalha Ardente.2026.1080p.W] ffmpeg | frame=56213 fps= 48 q=19.9 size=  376576kB time=00:39:03.68 bitrate=1316.3kbits/s speed=1.98x rss=372MB
+2026-12-24 03:06:40 | [[1/1] Daniel e a Fornalha Ardente.2026.1080p.W] ffmpeg | frame=57853 fps= 48 q=18.0 size=  384512kB time=00:40:11.94 bitrate=1306.0kbits/s speed=1.99x rss=372MB
+2026-12-24 03:07:10 | [[1/1] Daniel e a Fornalha Ardente.2026.1080p.W] ffmpeg | frame=59059 fps= 48 q=26.5 size=  392960kB time=00:41:02.14 bitrate=1307.4kbits/s speed=1.98x rss=372MB
+2026-12-24 03:07:41 | [[1/1] Daniel e a Fornalha Ardente.2026.1080p.W] ffmpeg | frame=61200 fps= 48 q=25.9 size=  400896kB time=00:42:31.32 bitrate=1287.2kbits/s speed=2.01x rss=372MB
+2026-12-24 03:08:11 | [[1/1] Daniel e a Fornalha Ardente.2026.1080p.W] ffmpeg | frame=62880 fps= 48 q=24.1 size=  409856kB time=00:43:41.38 bitrate=1280.8kbits/s speed=2.01x rss=373MB
+2026-12-24 03:08:41 | [[1/1] Daniel e a Fornalha Ardente.2026.1080p.W] ffmpeg | frame=64926 fps= 49 q=18.0 size=  419072kB time=00:45:06.64 bitrate=1268.4kbits/s speed=2.03x rss=373MB
+2026-12-24 03:09:12 | [[1/1] Daniel e a Fornalha Ardente.2026.1080p.W] ffmpeg | frame=66647 fps= 49 q=26.4 size=  427776kB time=00:46:18.30 bitrate=1261.3kbits/s speed=2.04x rss=373MB
+2026-12-24 03:09:42 | [[1/1] Daniel e a Fornalha Ardente.2026.1080p.W] ffmpeg | frame=68399 fps= 49 q=19.3 size=  435968kB time=00:47:31.34 bitrate=1252.6kbits/s speed=2.05x rss=373MB
+2026-12-24 03:10:12 | [[1/1] Daniel e a Fornalha Ardente.2026.1080p.W] ffmpeg | frame=69925 fps= 49 q=24.3 size=  447232kB time=00:48:35.01 bitrate=1256.8kbits/s speed=2.05x rss=373MB
+2026-12-24 03:10:43 | [[1/1] Daniel e a Fornalha Ardente.2026.1080p.W] ffmpeg | frame=71490 fps= 49 q=19.2 size=  460544kB time=00:49:40.30 bitrate=1265.9kbits/s speed=2.05x rss=373MB
+2026-12-24 03:11:13 | [[1/1] Daniel e a Fornalha Ardente.2026.1080p.W] ffmpeg | frame=73387 fps= 49 q=25.8 size=  471296kB time=00:50:59.13 bitrate=1262.1kbits/s speed=2.06x rss=373MB
+2026-12-24 03:11:43 | [[1/1] Daniel e a Fornalha Ardente.2026.1080p.W] ffmpeg | frame=75106 fps= 50 q=21.2 size=  484096kB time=00:52:10.73 bitrate=1266.7kbits/s speed=2.07x rss=373MB
+2026-12-24 03:12:13 | [[1/1] Daniel e a Fornalha Ardente.2026.1080p.W] ffmpeg | frame=76989 fps= 50 q=27.4 size=  495872kB time=00:53:29.22 bitrate=1265.8kbits/s speed=2.08x rss=373MB
+2026-12-24 03:12:44 | [[1/1] Daniel e a Fornalha Ardente.2026.1080p.W] ffmpeg | frame=78605 fps= 50 q=26.8 size=  506112kB time=00:54:36.72 bitrate=1265.3kbits/s speed=2.08x rss=373MB
+2026-12-24 03:13:14 | [[1/1] Daniel e a Fornalha Ardente.2026.1080p.W] ffmpeg | frame=80058 fps= 50 q=23.8 size=  514560kB time=00:55:37.14 bitrate=1263.1kbits/s speed=2.08x rss=373MB
+2026-12-24 03:13:44 | [[1/1] Daniel e a Fornalha Ardente.2026.1080p.W] ffmpeg | frame=81821 fps= 50 q=26.8 size=  525824kB time=00:56:50.70 bitrate=1263.0kbits/s speed=2.09x rss=373MB
+2026-12-24 03:14:14 | [[1/1] Daniel e a Fornalha Ardente.2026.1080p.W] ffmpeg | frame=83326 fps= 50 q=26.3 size=  535296kB time=00:57:53.26 bitrate=1262.5kbits/s speed=2.09x rss=373MB
+2026-12-24 03:14:45 | [[1/1] Daniel e a Fornalha Ardente.2026.1080p.W] ffmpeg | frame=84781 fps= 50 q=23.6 size=  543744kB time=00:58:53.91 bitrate=1260.5kbits/s speed=2.08x rss=373MB
+2026-12-24 03:15:15 | [[1/1] Daniel e a Fornalha Ardente.2026.1080p.W] ffmpeg | frame=86169 fps= 50 q=23.5 size=  554496kB time=00:59:51.87 bitrate=1264.6kbits/s speed=2.08x rss=373MB
+2026-12-24 03:15:45 | [[1/1] Daniel e a Fornalha Ardente.2026.1080p.W] ffmpeg | frame=87559 fps= 50 q=15.7 size=  568320kB time=01:00:49.80 bitrate=1275.6kbits/s speed=2.08x rss=373MB
+2026-12-24 03:16:16 | [[1/1] Daniel e a Fornalha Ardente.2026.1080p.W] ffmpeg | frame=89000 fps= 50 q=25.7 size=  576768kB time=01:01:49.68 bitrate=1273.7kbits/s speed=2.08x rss=373MB
+2026-12-24 03:16:46 | [[1/1] Daniel e a Fornalha Ardente.2026.1080p.W] ffmpeg | frame=90180 fps= 50 q=19.7 size=  586752kB time=01:02:39.07 bitrate=1278.7kbits/s speed=2.07x rss=373MB
+2026-12-24 03:17:16 | [[1/1] Daniel e a Fornalha Ardente.2026.1080p.W] ffmpeg | frame=91639 fps= 50 q=19.7 size=  600320kB time=01:03:39.73 bitrate=1287.5kbits/s speed=2.07x rss=373MB
+2026-12-24 03:17:47 | [[1/1] Daniel e a Fornalha Ardente.2026.1080p.W] ffmpeg | frame=93071 fps= 50 q=20.0 size=  607744kB time=01:04:39.27 bitrate=1283.4kbits/s speed=2.07x rss=373MB
+2026-12-24 03:18:17 | [[1/1] Daniel e a Fornalha Ardente.2026.1080p.W] ffmpeg | frame=94209 fps= 49 q=19.5 size=  619008kB time=01:05:26.88 bitrate=1291.3kbits/s speed=2.06x rss=373MB
+2026-12-24 03:18:47 | [[1/1] Daniel e a Fornalha Ardente.2026.1080p.W] ffmpeg | frame=95514 fps= 49 q=25.1 size=  628480kB time=01:06:21.13 bitrate=1293.2kbits/s speed=2.05x rss=373MB
+2026-12-24 03:19:18 | [[1/1] Daniel e a Fornalha Ardente.2026.1080p.W] ffmpeg | frame=97068 fps= 49 q=21.6 size=  636160kB time=01:07:25.90 bitrate=1288.1kbits/s speed=2.06x rss=373MB
+2026-12-24 03:19:48 | [[1/1] Daniel e a Fornalha Ardente.2026.1080p.W] ffmpeg | frame=98716 fps= 49 q=23.5 size=  642304kB time=01:08:34.69 bitrate=1278.8kbits/s speed=2.06x rss=373MB
+2026-12-24 03:20:18 | [[1/1] Daniel e a Fornalha Ardente.2026.1080p.W] ffmpeg | frame=100580 fps= 50 q=26.7 size=  648960kB time=01:09:52.17 bitrate=1268.1kbits/s speed=2.07x rss=373MB
+2026-12-24 03:20:49 | [[1/1] Daniel e a Fornalha Ardente.2026.1080p.W] ffmpeg | frame=102101 fps= 50 q=27.1 size=  656896kB time=01:10:55.61 bitrate=1264.5kbits/s speed=2.07x rss=373MB
+2026-12-24 03:21:19 | [[1/1] Daniel e a Fornalha Ardente.2026.1080p.W] ffmpeg | frame=103943 fps= 50 q=23.4 size=  664064kB time=01:12:12.31 bitrate=1255.7kbits/s speed=2.07x rss=373MB
+2026-12-24 03:21:49 | [[1/1] Daniel e a Fornalha Ardente.2026.1080p.W] ffmpeg | frame=105834 fps= 50 q=18.1 size=  670976kB time=01:13:31.25 bitrate=1246.0kbits/s speed=2.08x rss=373MB
+2026-12-24 03:22:19 | [[1/1] Daniel e a Fornalha Ardente.2026.1080p.W] ffmpeg | frame=107977 fps= 50 q=26.8 size=  677632kB time=01:15:00.39 bitrate=1233.5kbits/s speed=2.09x rss=373MB
+2026-12-24 03:22:50 | [[1/1] Daniel e a Fornalha Ardente.2026.1080p.W] ffmpeg | frame=110488 fps= 51 q=20.6 size=  683008kB time=01:16:45.10 bitrate=1215.0kbits/s speed=2.11x rss=373MB
+2026-12-24 03:23:20 | [[1/1] Daniel e a Fornalha Ardente.2026.1080p.W] ffmpeg | frame=112697 fps= 51 q=18.2 size=  688640kB time=01:18:17.12 bitrate=1201.0kbits/s speed=2.12x rss=373MB
+2026-12-24 03:23:50 | [[1/1] Daniel e a Fornalha Ardente.2026.1080p.W] ffmpeg | frame=114749 fps= 51 q=27.2 size=  695296kB time=01:19:42.65 bitrate=1190.9kbits/s speed=2.13x rss=373MB
+2026-12-24 03:24:20 | [[1/1] Daniel e a Fornalha Ardente.2026.1080p.W] ffmpeg | frame=116760 fps= 51 q=24.3 size=  701440kB time=01:21:06.39 bitrate=1180.8kbits/s speed=2.14x rss=373MB
+2026-12-24 03:24:51 | [[1/1] Daniel e a Fornalha Ardente.2026.1080p.W] ffmpeg | frame=118310 fps= 51 q=17.6 size=  710656kB time=01:22:10.97 bitrate=1180.6kbits/s speed=2.14x rss=373MB
+2026-12-24 03:25:21 | [[1/1] Daniel e a Fornalha Ardente.2026.1080p.W] ffmpeg | frame=119727 fps= 51 q=24.0 size=  723200kB time=01:23:10.20 bitrate=1187.2kbits/s speed=2.14x rss=374MB
+2026-12-24 03:25:51 | [[1/1] Daniel e a Fornalha Ardente.2026.1080p.W] ffmpeg | frame=121430 fps= 51 q=19.4 size=  736000kB time=01:24:21.03 bitrate=1191.3kbits/s speed=2.14x rss=374MB
+2026-12-24 03:26:21 | [[1/1] Daniel e a Fornalha Ardente.2026.1080p.W] ffmpeg | frame=123026 fps= 51 q=18.8 size=  747264kB time=01:25:27.55 bitrate=1193.9kbits/s speed=2.14x rss=374MB
+2026-12-24 03:26:52 | [[1/1] Daniel e a Fornalha Ardente.2026.1080p.W] ffmpeg | frame=124771 fps= 52 q=26.3 size=  756480kB time=01:26:40.23 bitrate=1191.7kbits/s speed=2.15x rss=374MB
+2026-12-24 03:27:22 | [[1/1] Daniel e a Fornalha Ardente.2026.1080p.W] ffmpeg | frame=126419 fps= 52 q=17.5 size=  768256kB time=01:27:48.93 bitrate=1194.5kbits/s speed=2.15x rss=374MB
+2026-12-24 03:27:52 | [[1/1] Daniel e a Fornalha Ardente.2026.1080p.W] ffmpeg | frame=127917 fps= 52 q=26.1 size=  776448kB time=01:28:51.25 bitrate=1193.1kbits/s speed=2.15x rss=374MB
+2026-12-24 03:28:23 | [[1/1] Daniel e a Fornalha Ardente.2026.1080p.W] ffmpeg | frame=129403 fps= 51 q=21.0 size=  788992kB time=01:29:53.19 bitrate=1198.4kbits/s speed=2.15x rss=374MB
+2026-12-24 03:28:53 | [[1/1] Daniel e a Fornalha Ardente.2026.1080p.W] ffmpeg | frame=130485 fps= 51 q=21.6 size=  803072kB time=01:30:38.27 bitrate=1209.7kbits/s speed=2.14x rss=374MB
+2026-12-24 03:29:23 | [[1/1] Daniel e a Fornalha Ardente.2026.1080p.W] ffmpeg | frame=131313 fps= 51 q=19.1 size=  809728kB time=01:31:12.76 bitrate=1212.1kbits/s speed=2.13x rss=374MB
+2026-12-24 03:29:53 | [[1/1] Daniel e a Fornalha Ardente.2026.1080p.W] ffmpeg | frame=132517 fps= 51 q=18.7 size=  822272kB time=01:32:02.98 bitrate=1219.6kbits/s speed=2.12x rss=374MB
+2026-12-24 03:30:23 | [[1/1] Daniel e a Fornalha Ardente.2026.1080p.W] ffmpeg | frame=133479 fps= 51 q=23.9 size=  830976kB time=01:32:42.96 bitrate=1223.7kbits/s speed=2.11x rss=374MB
+2026-12-24 03:30:53 | [[1/1] Daniel e a Fornalha Ardente.2026.1080p.W] ffmpeg | frame=134755 fps= 51 q=21.0 size=  840704kB time=01:33:36.25 bitrate=1226.3kbits/s speed=2.11x rss=374MB
+2026-12-24 03:31:24 | [[1/1] Daniel e a Fornalha Ardente.2026.1080p.W] ffmpeg | frame=135858 fps= 50 q=27.2 size=  853504kB time=01:34:22.14 bitrate=1234.9kbits/s speed= 2.1x rss=374MB
+2026-12-24 03:31:54 | [[1/1] Daniel e a Fornalha Ardente.2026.1080p.W] ffmpeg | frame=136833 fps= 50 q=22.3 size=  866304kB time=01:35:02.80 bitrate=1244.4kbits/s speed=2.09x rss=375MB
+2026-12-24 03:32:24 | [[1/1] Daniel e a Fornalha Ardente.2026.1080p.W] ffmpeg | frame=138153 fps= 50 q=27.0 size=  875776kB time=01:35:57.72 bitrate=1246.0kbits/s speed=2.09x rss=375MB
+2026-12-24 03:32:55 | [[1/1] Daniel e a Fornalha Ardente.2026.1080p.W] ffmpeg | frame=139872 fps= 50 q=17.6 size=  887552kB time=01:37:09.45 bitrate=1247.3kbits/s speed=2.09x rss=375MB
+2026-12-24 03:33:25 | [[1/1] Daniel e a Fornalha Ardente.2026.1080p.W] ffmpeg | frame=141763 fps= 50 q=27.7 size=  897536kB time=01:38:28.22 bitrate=1244.5kbits/s speed= 2.1x rss=375MB
+2026-12-24 03:33:56 | [[1/1] Daniel e a Fornalha Ardente.2026.1080p.W] ffmpeg | frame=143515 fps= 50 q=26.6 size=  904960kB time=01:39:41.27 bitrate=1239.4kbits/s speed= 2.1x rss=375MB
+2026-12-24 03:34:26 | [[1/1] Daniel e a Fornalha Ardente.2026.1080p.W] ffmpeg | frame=145278 fps= 50 q=24.1 size=  913408kB time=01:40:54.66 bitrate=1235.8kbits/s speed= 2.1x rss=375MB
+2026-12-24 03:34:56 | [[1/1] Daniel e a Fornalha Ardente.2026.1080p.W] ffmpeg | frame=147148 fps= 51 q=19.4 size=  919296kB time=01:42:12.65 bitrate=1228.0kbits/s speed=2.11x rss=375MB
+2026-12-24 03:35:26 | [[1/1] Daniel e a Fornalha Ardente.2026.1080p.W] ffmpeg | frame=149912 fps= 51 q=27.5 size=  927744kB time=01:44:07.65 bitrate=1216.5kbits/s speed=2.13x rss=375MB
+2026-12-24 03:35:57 | [[1/1] Daniel e a Fornalha Ardente.2026.1080p.W] ffmpeg | frame=151977 fps= 51 q=20.0 size=  944384kB time=01:45:33.85 bitrate=1221.4kbits/s speed=2.13x rss=376MB
+2026-12-24 03:36:27 | [[1/1] Daniel e a Fornalha Ardente.2026.1080p.W] ffmpeg | frame=153562 fps= 51 q=20.2 size=  973056kB time=01:46:39.85 bitrate=1245.5kbits/s speed=2.13x rss=376MB
+2026-12-24 03:36:56 | [[1/1] Daniel e a Fornalha Ardente.2026.1080p.W] ffmpeg | [out#0/matroska @ 0x55ae16870900] video:805074kB audio:177756kB subtitle:33kB other streams:0kB global headers:10kB muxing overhead: 0.384007%
+2026-12-24 03:36:56 | [[1/1] Daniel e a Fornalha Ardente.2026.1080p.W] ffmpeg | x265 [info]: frame I:   1379, Avg QP:17.72  kb/s: 8663.56
+2026-12-24 03:36:56 | [[1/1] Daniel e a Fornalha Ardente.2026.1080p.W] ffmpeg | x265 [info]: frame P:  42032, Avg QP:19.77  kb/s: 2534.21
+2026-12-24 03:36:56 | [[1/1] Daniel e a Fornalha Ardente.2026.1080p.W] ffmpeg | x265 [info]: frame B: 112085, Avg QP:25.67  kb/s: 354.19
+2026-12-24 03:36:56 | [[1/1] Daniel e a Fornalha Ardente.2026.1080p.W] ffmpeg | x265 [info]: Weighted P-Frames: Y:6.5% UV:4.9%
+2026-12-24 03:36:56 | [[1/1] Daniel e a Fornalha Ardente.2026.1080p.W] ffmpeg | x265 [info]: consecutive B-frames: 8.0% 6.2% 12.3% 66.6% 6.9%
+2026-12-24 03:36:56 | [[1/1] Daniel e a Fornalha Ardente.2026.1080p.W] ffmpeg | encoded 155496 frames in 3026.61s (51.38 fps), 1017.16 kb/s, Avg QP:24.00
+2026-12-24 03:36:56 | [1/1] Daniel e a Fornalha Ardente.2026.1080p.W ENCODED | whole file 1247 kb/s | 2.81 GB -> 1.01 GB | took 50.4 min
+2026-12-24 03:36:56 | UPLOAD START Daniel e a Fornalha Ardente.2026.1080p.WEB-DL.x264.DUAL.5.1.mkv (963.51 MB)
+2026-12-24 03:37:30 | UPLOADED Daniel e a Fornalha Ardente.2026.1080p.WEB-DL.x264.DUAL.5.1.mkv (963.51 MB)
+2026-12-24 03:37:30 | ALL DONE
+2026-12-24 03:37:30 | UPLOAD START logs/run51492410424_20261224_033730_encode.txt (0.03 MB)
+2026-12-24 03:37:31 | UPLOADED logs/run51492410424_20261224_033730_encode.txt (0.03 MB)
+2026-12-24 03:37:31 | UPLOAD START logs/run51492410424_20261224_033730_events.txt (0.00 MB)
+2026-12-24 03:37:31 | UPLOADED logs/run51492410424_20261224_033730_events.txt (0.00 MB)
+2026-12-24 03:37:31 | UPLOAD START logs/run51492410424_20261224_033730_test.txt (0.98 MB)
+2026-12-24 03:37:32 | UPLOADED logs/run51492410424_20261224_033730_test.txt (0.98 MB)
+2026-12-24 03:37:32 | UPLOAD START logs/run51492410424_20261224_033730_dates.json (0.00 MB)
+2026-12-24 03:37:33 | UPLOADED logs/run51492410424_20261224_033730_dates.json (0.00 MB)
